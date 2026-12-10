@@ -31,6 +31,10 @@ jobs:
       - name: Direkte TV-Datenquellen abgleichen
         run: |
           timeout 330 python3 scripts/enrich.py || echo '::warning::TV-Recherche nicht vollständig; Kalender wird weiter veröffentlicht'
+      - name: Browser für direkte Quellen installieren
+        run: |
+          python3 -m pip install playwright
+          python3 -m playwright install --with-deps chromium
       - name: KI-Nachrecherche fehlender Sender
         run: |
           if timeout 180 bash -c 'curl -fsSL https://ollama.com/install.sh -o /tmp/install-ollama.sh && sh /tmp/install-ollama.sh'; then
