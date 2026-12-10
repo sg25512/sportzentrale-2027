@@ -73,6 +73,8 @@ def refresh(prefixes=()):
                     if baseline:
                         e['areas']=sorted(set(baseline.get('areas',[])) | set(e.get('areas',[])))
                         if baseline.get('favorite'):e['favorite']=True
+                        if len(baseline.get('start',''))>10 and len(e.get('start',''))==10 and baseline['start'][:10]==e['start']:
+                            e['start']=baseline['start']
                         if baseline.get('start')==e.get('start'):
                             for field in ('location','end','zone','country'):
                                 if baseline.get(field) and not e.get(field):e[field]=baseline[field]
