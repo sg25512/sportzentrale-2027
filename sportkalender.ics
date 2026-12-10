@@ -20033,6 +20033,25 @@ URL:https://www.fiaformulae.com/en/news/races/season-13-calendar-where-will
 LOCATION:Haitang Bay Circuit
 END:VEVENT
 BEGIN:VEVENT
+UID:supergt-2027-1@sportzentrale-2027
+DTSTAMP:20261210T121916Z
+LAST-MODIFIED:20261210T121916Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270405
+SUMMARY:SUPER GT · Okayama · GT500 / GT300
+STATUS:TENTATIVE
+CATEGORIES:Motorsport,SUPER GT
+DESCRIPTION:SUPER GT\nVorläufiger Veranstaltungsrahmen\; Einzelzeiten offe
+ n.\nGanztägige Anzeige · Uhrzeit offen\nDE: Übertragung nicht verifizie
+ rt\nTR: Übertragung nicht verifiziert\nGB: Übertragung nicht verifiziert
+ \nUS: Übertragung nicht verifiziert
+URL:https://supergt.net/news_race_report/2027%E5%B9%B4%E3%81%AEsuper-gt%E3%
+ 82%AB%E3%83%AC%E3%83%B3%E3%83%80%E3%83%BC%EF%BC%88%E4%BA%88%E5%AE%9A%EF%BC
+ %89%E3%82%92%E7%99%BA%E8%A1%A8
+LOCATION:Okayama
+END:VEVENT
+BEGIN:VEVENT
 UID:wa-7244597@sportzentrale-2027
 DTSTAMP:20261210T115045Z
 LAST-MODIFIED:20261210T115045Z
@@ -22673,6 +22692,25 @@ DESCRIPTION:Formel 1\nBerlin: 02.05.2027 22:00 CEST\nDE: Übertragung nicht
  erifiziert\nUS: Übertragung nicht verifiziert
 URL:https://www.formula1.com/en/racing/2027/miami
 LOCATION:Miami Gardens
+END:VEVENT
+BEGIN:VEVENT
+UID:supergt-2027-2@sportzentrale-2027
+DTSTAMP:20261210T121916Z
+LAST-MODIFIED:20261210T121916Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270503
+DTEND;VALUE=DATE:20270505
+SUMMARY:SUPER GT · Fuji · GT500 / GT300
+STATUS:TENTATIVE
+CATEGORIES:Motorsport,SUPER GT
+DESCRIPTION:SUPER GT\nVorläufiger Veranstaltungsrahmen\; Einzelzeiten offe
+ n.\nGanztägige Anzeige · Uhrzeit offen\nDE: Übertragung nicht verifizie
+ rt\nTR: Übertragung nicht verifiziert\nGB: Übertragung nicht verifiziert
+ \nUS: Übertragung nicht verifiziert
+URL:https://supergt.net/news_race_report/2027%E5%B9%B4%E3%81%AEsuper-gt%E3%
+ 82%AB%E3%83%AC%E3%83%B3%E3%83%80%E3%83%BC%EF%BC%88%E4%BA%88%E5%AE%9A%EF%BC
+ %89%E3%82%92%E7%99%BA%E8%A1%A8
+LOCATION:Fuji
 END:VEVENT
 BEGIN:VEVENT
 UID:wa-7244343@sportzentrale-2027
@@ -25689,6 +25727,25 @@ URL:https://www.fiaformulae.com/en/news/races/season-13-calendar-where-will
 LOCATION:Circuit Zandvoort
 END:VEVENT
 BEGIN:VEVENT
+UID:supergt-2027-3@sportzentrale-2027
+DTSTAMP:20261210T121916Z
+LAST-MODIFIED:20261210T121916Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270618
+DTEND;VALUE=DATE:20270620
+SUMMARY:SUPER GT · Sepang · GT500 / GT300
+STATUS:TENTATIVE
+CATEGORIES:Motorsport,SUPER GT
+DESCRIPTION:SUPER GT\nVorläufiger Veranstaltungsrahmen\; Einzelzeiten offe
+ n.\nGanztägige Anzeige · Uhrzeit offen\nDE: Übertragung nicht verifizie
+ rt\nTR: Übertragung nicht verifiziert\nGB: Übertragung nicht verifiziert
+ \nUS: Übertragung nicht verifiziert
+URL:https://supergt.net/news_race_report/2027%E5%B9%B4%E3%81%AEsuper-gt%E3%
+ 82%AB%E3%83%AC%E3%83%B3%E3%83%80%E3%83%BC%EF%BC%88%E4%BA%88%E5%AE%9A%EF%BC
+ %89%E3%82%92%E7%99%BA%E8%A1%A8
+LOCATION:Sepang
+END:VEVENT
+BEGIN:VEVENT
 UID:wa-7240714@sportzentrale-2027
 DTSTAMP:20261210T115045Z
 LAST-MODIFIED:20261210T115045Z
@@ -27822,6 +27879,25 @@ URL:https://www.formula1.com/en/racing/2027/hungary
 LOCATION:Budapest
 END:VEVENT
 BEGIN:VEVENT
+UID:supergt-2027-4@sportzentrale-2027
+DTSTAMP:20261210T121916Z
+LAST-MODIFIED:20261210T121916Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270731
+DTEND;VALUE=DATE:20270802
+SUMMARY:SUPER GT · Suzuka · GT500 / GT300
+STATUS:TENTATIVE
+CATEGORIES:Motorsport,SUPER GT
+DESCRIPTION:SUPER GT\nVorläufiger Veranstaltungsrahmen\; Einzelzeiten offe
+ n.\nGanztägige Anzeige · Uhrzeit offen\nDE: Übertragung nicht verifizie
+ rt\nTR: Übertragung nicht verifiziert\nGB: Übertragung nicht verifiziert
+ \nUS: Übertragung nicht verifiziert
+URL:https://supergt.net/news_race_report/2027%E5%B9%B4%E3%81%AEsuper-gt%E3%
+ 82%AB%E3%83%AC%E3%83%B3%E3%83%80%E3%83%BC%EF%BC%88%E4%BA%88%E5%AE%9A%EF%BC
+ %89%E3%82%92%E7%99%BA%E8%A1%A8
+LOCATION:Suzuka
+END:VEVENT
+BEGIN:VEVENT
 UID:f1-2027-hungary-practice-3@sportzentrale-2027
 DTSTAMP:20261210T115247Z
 LAST-MODIFIED:20261210T115247Z
@@ -28790,6 +28866,25 @@ DESCRIPTION:Formel 1\nBerlin: 03.09.2027 16:30 CEST\nDE: Übertragung nicht
  erifiziert\nUS: Übertragung nicht verifiziert
 URL:https://www.formula1.com/en/racing/2027/italy
 LOCATION:Monza
+END:VEVENT
+BEGIN:VEVENT
+UID:supergt-2027-1000km@sportzentrale-2027
+DTSTAMP:20261210T121916Z
+LAST-MODIFIED:20261210T121916Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270904
+DTEND;VALUE=DATE:20270906
+SUMMARY:SUPER GT · Suzuka · GT300 / IGTC
+STATUS:TENTATIVE
+CATEGORIES:Motorsport,SUPER GT
+DESCRIPTION:SUPER GT\nVorläufiger Veranstaltungsrahmen\; Einzelzeiten offe
+ n.\nGanztägige Anzeige · Uhrzeit offen\nDE: Übertragung nicht verifizie
+ rt\nTR: Übertragung nicht verifiziert\nGB: Übertragung nicht verifiziert
+ \nUS: Übertragung nicht verifiziert
+URL:https://supergt.net/news_race_report/2027%E5%B9%B4%E3%81%AEsuper-gt%E3%
+ 82%AB%E3%83%AC%E3%83%B3%E3%83%80%E3%83%BC%EF%BC%88%E4%BA%88%E5%AE%9A%EF%BC
+ %89%E3%82%92%E7%99%BA%E8%A1%A8
+LOCATION:Suzuka
 END:VEVENT
 BEGIN:VEVENT
 UID:wa-7248830@sportzentrale-2027
@@ -30809,6 +30904,25 @@ DESCRIPTION:Leichtathletik-WM Peking\nFinal\nBerlin: 17.09.2027 16:15 CEST\
 URL:https://worldathletics.org/competitions/world-athletics-championships/b
  eijing27/timetable
 LOCATION:Peking\, China
+END:VEVENT
+BEGIN:VEVENT
+UID:supergt-2027-5@sportzentrale-2027
+DTSTAMP:20261210T121916Z
+LAST-MODIFIED:20261210T121916Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270918
+DTEND;VALUE=DATE:20270920
+SUMMARY:SUPER GT · SUGO · GT500 / GT300
+STATUS:TENTATIVE
+CATEGORIES:Motorsport,SUPER GT
+DESCRIPTION:SUPER GT\nVorläufiger Veranstaltungsrahmen\; Einzelzeiten offe
+ n.\nGanztägige Anzeige · Uhrzeit offen\nDE: Übertragung nicht verifizie
+ rt\nTR: Übertragung nicht verifiziert\nGB: Übertragung nicht verifiziert
+ \nUS: Übertragung nicht verifiziert
+URL:https://supergt.net/news_race_report/2027%E5%B9%B4%E3%81%AEsuper-gt%E3%
+ 82%AB%E3%83%AC%E3%83%B3%E3%83%80%E3%83%BC%EF%BC%88%E4%BA%88%E5%AE%9A%EF%BC
+ %89%E3%82%92%E7%99%BA%E8%A1%A8
+LOCATION:SUGO
 END:VEVENT
 BEGIN:VEVENT
 UID:wa-7250407@sportzentrale-2027
@@ -33453,6 +33567,25 @@ URL:https://api.motogp.pulselive.com/motogp/v1/events?seasonYear=2027
 LOCATION:Mobility Resort Motegi\, Motegi
 END:VEVENT
 BEGIN:VEVENT
+UID:supergt-2027-6@sportzentrale-2027
+DTSTAMP:20261210T121916Z
+LAST-MODIFIED:20261210T121916Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271016
+DTEND;VALUE=DATE:20271018
+SUMMARY:SUPER GT · Autopolis · GT500 / GT300
+STATUS:TENTATIVE
+CATEGORIES:Motorsport,SUPER GT
+DESCRIPTION:SUPER GT\nVorläufiger Veranstaltungsrahmen\; Einzelzeiten offe
+ n.\nGanztägige Anzeige · Uhrzeit offen\nDE: Übertragung nicht verifizie
+ rt\nTR: Übertragung nicht verifiziert\nGB: Übertragung nicht verifiziert
+ \nUS: Übertragung nicht verifiziert
+URL:https://supergt.net/news_race_report/2027%E5%B9%B4%E3%81%AEsuper-gt%E3%
+ 82%AB%E3%83%AC%E3%83%B3%E3%83%80%E3%83%BC%EF%BC%88%E4%BA%88%E5%AE%9A%EF%BC
+ %89%E3%82%92%E7%99%BA%E8%A1%A8
+LOCATION:Autopolis
+END:VEVENT
+BEGIN:VEVENT
 UID:nascar-5732@sportzentrale-2027
 DTSTAMP:20261210T115045Z
 LAST-MODIFIED:20261210T115045Z
@@ -33804,6 +33937,25 @@ DESCRIPTION:Formel 1\nBerlin: 05.11.2027 19:30 CET\nDE: Übertragung nicht
  rifiziert\nUS: Übertragung nicht verifiziert
 URL:https://www.formula1.com/en/racing/2027/brazil
 LOCATION:São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:supergt-2027-7@sportzentrale-2027
+DTSTAMP:20261210T121916Z
+LAST-MODIFIED:20261210T121916Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271106
+DTEND;VALUE=DATE:20271108
+SUMMARY:SUPER GT · Fuji · GT500 / GT300
+STATUS:TENTATIVE
+CATEGORIES:Motorsport,SUPER GT
+DESCRIPTION:SUPER GT\nVorläufiger Veranstaltungsrahmen\; Einzelzeiten offe
+ n.\nGanztägige Anzeige · Uhrzeit offen\nDE: Übertragung nicht verifizie
+ rt\nTR: Übertragung nicht verifiziert\nGB: Übertragung nicht verifiziert
+ \nUS: Übertragung nicht verifiziert
+URL:https://supergt.net/news_race_report/2027%E5%B9%B4%E3%81%AEsuper-gt%E3%
+ 82%AB%E3%83%AC%E3%83%B3%E3%83%80%E3%83%BC%EF%BC%88%E4%BA%88%E5%AE%9A%EF%BC
+ %89%E3%82%92%E7%99%BA%E8%A1%A8
+LOCATION:Fuji
 END:VEVENT
 BEGIN:VEVENT
 UID:f1-2027-r21-sprint@sportzentrale-2027
@@ -34755,6 +34907,25 @@ URL:https://www.formula1.com/en/racing/2027/las-vegas
 LOCATION:Las Vegas
 END:VEVENT
 BEGIN:VEVENT
+UID:supergt-2027-8@sportzentrale-2027
+DTSTAMP:20261210T121916Z
+LAST-MODIFIED:20261210T121916Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271120
+DTEND;VALUE=DATE:20271122
+SUMMARY:SUPER GT · Motegi · GT500 / GT300
+STATUS:TENTATIVE
+CATEGORIES:Motorsport,SUPER GT
+DESCRIPTION:SUPER GT\nVorläufiger Veranstaltungsrahmen\; Einzelzeiten offe
+ n.\nGanztägige Anzeige · Uhrzeit offen\nDE: Übertragung nicht verifizie
+ rt\nTR: Übertragung nicht verifiziert\nGB: Übertragung nicht verifiziert
+ \nUS: Übertragung nicht verifiziert
+URL:https://supergt.net/news_race_report/2027%E5%B9%B4%E3%81%AEsuper-gt%E3%
+ 82%AB%E3%83%AC%E3%83%B3%E3%83%80%E3%83%BC%EF%BC%88%E4%BA%88%E5%AE%9A%EF%BC
+ %89%E3%82%92%E7%99%BA%E8%A1%A8
+LOCATION:Motegi
+END:VEVENT
+BEGIN:VEVENT
 UID:wa-7249869@sportzentrale-2027
 DTSTAMP:20261210T115045Z
 LAST-MODIFIED:20261210T115045Z
@@ -35354,6 +35525,822 @@ URL:https://worldathletics.org/competition/calendar-results?startDate=2028-
 LOCATION:Stadion Śląski\, Chorzów (POL)
 END:VEVENT
 BEGIN:VEVENT
+UID:euro28-0609-nationalstadiumofwales@sportzentrale-2027
+DTSTAMP:20261210T121916Z
+LAST-MODIFIED:20261210T121916Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20280609
+SUMMARY:EM 2028 · A1-A2
+STATUS:TENTATIVE
+CATEGORIES:Fußball,UEFA EURO 2028
+DESCRIPTION:UEFA EURO 2028\nOffizieller Spielplan\; Mannschaften noch nicht
+  zugeteilt.\nGanztägige Anzeige · Uhrzeit offen\nDE: Übertragung nicht 
+ verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragung nicht ve
+ rifiziert\nUS: Übertragung nicht verifiziert
+URL:https://www.uefa.com/euro2028/news/029f-1f316a6367f1-98285072ea82-1000-
+ -euro-2028-fixtures-by-venue-which-games-take-place-where/
+LOCATION:National Stadium of Wales\, Cardiff
+END:VEVENT
+BEGIN:VEVENT
+UID:euro28-0610-dublinarena@sportzentrale-2027
+DTSTAMP:20261210T121916Z
+LAST-MODIFIED:20261210T121916Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20280610
+SUMMARY:EM 2028 · B3-B4
+STATUS:TENTATIVE
+CATEGORIES:Fußball,UEFA EURO 2028
+DESCRIPTION:UEFA EURO 2028\nOffizieller Spielplan\; Mannschaften noch nicht
+  zugeteilt.\nGanztägige Anzeige · Uhrzeit offen\nDE: Übertragung nicht 
+ verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragung nicht ve
+ rifiziert\nUS: Übertragung nicht verifiziert
+URL:https://www.uefa.com/euro2028/news/029f-1f316a6367f1-98285072ea82-1000-
+ -euro-2028-fixtures-by-venue-which-games-take-place-where/
+LOCATION:Dublin Arena\, Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:euro28-0610-hampdenpark@sportzentrale-2027
+DTSTAMP:20261210T121916Z
+LAST-MODIFIED:20261210T121916Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20280610
+SUMMARY:EM 2028 · A3-A4
+STATUS:TENTATIVE
+CATEGORIES:Fußball,UEFA EURO 2028
+DESCRIPTION:UEFA EURO 2028\nOffizieller Spielplan\; Mannschaften noch nicht
+  zugeteilt.\nGanztägige Anzeige · Uhrzeit offen\nDE: Übertragung nicht 
+ verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragung nicht ve
+ rifiziert\nUS: Übertragung nicht verifiziert
+URL:https://www.uefa.com/euro2028/news/029f-1f316a6367f1-98285072ea82-1000-
+ -euro-2028-fixtures-by-venue-which-games-take-place-where/
+LOCATION:Hampden Park\, Glasgow
+END:VEVENT
+BEGIN:VEVENT
+UID:euro28-0610-manchestercitystadium@sportzentrale-2027
+DTSTAMP:20261210T121916Z
+LAST-MODIFIED:20261210T121916Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20280610
+SUMMARY:EM 2028 · B1-B2
+STATUS:TENTATIVE
+CATEGORIES:Fußball,UEFA EURO 2028
+DESCRIPTION:UEFA EURO 2028\nOffizieller Spielplan\; Mannschaften noch nicht
+  zugeteilt.\nGanztägige Anzeige · Uhrzeit offen\nDE: Übertragung nicht 
+ verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragung nicht ve
+ rifiziert\nUS: Übertragung nicht verifiziert
+URL:https://www.uefa.com/euro2028/news/029f-1f316a6367f1-98285072ea82-1000-
+ -euro-2028-fixtures-by-venue-which-games-take-place-where/
+LOCATION:Manchester City Stadium\, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:euro28-0611-evertonstadium@sportzentrale-2027
+DTSTAMP:20261210T121916Z
+LAST-MODIFIED:20261210T121916Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20280611
+SUMMARY:EM 2028 · D3-D4
+STATUS:TENTATIVE
+CATEGORIES:Fußball,UEFA EURO 2028
+DESCRIPTION:UEFA EURO 2028\nOffizieller Spielplan\; Mannschaften noch nicht
+  zugeteilt.\nGanztägige Anzeige · Uhrzeit offen\nDE: Übertragung nicht 
+ verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragung nicht ve
+ rifiziert\nUS: Übertragung nicht verifiziert
+URL:https://www.uefa.com/euro2028/news/029f-1f316a6367f1-98285072ea82-1000-
+ -euro-2028-fixtures-by-venue-which-games-take-place-where/
+LOCATION:Everton Stadium\, Liverpool
+END:VEVENT
+BEGIN:VEVENT
+UID:euro28-0611-villapark@sportzentrale-2027
+DTSTAMP:20261210T121916Z
+LAST-MODIFIED:20261210T121916Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20280611
+SUMMARY:EM 2028 · C3-C4
+STATUS:TENTATIVE
+CATEGORIES:Fußball,UEFA EURO 2028
+DESCRIPTION:UEFA EURO 2028\nOffizieller Spielplan\; Mannschaften noch nicht
+  zugeteilt.\nGanztägige Anzeige · Uhrzeit offen\nDE: Übertragung nicht 
+ verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragung nicht ve
+ rifiziert\nUS: Übertragung nicht verifiziert
+URL:https://www.uefa.com/euro2028/news/029f-1f316a6367f1-98285072ea82-1000-
+ -euro-2028-fixtures-by-venue-which-games-take-place-where/
+LOCATION:Villa Park\, Birmingham
+END:VEVENT
+BEGIN:VEVENT
+UID:euro28-0611-wembleystadium@sportzentrale-2027
+DTSTAMP:20261210T121916Z
+LAST-MODIFIED:20261210T121916Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20280611
+SUMMARY:EM 2028 · C1-C2
+STATUS:TENTATIVE
+CATEGORIES:Fußball,UEFA EURO 2028
+DESCRIPTION:UEFA EURO 2028\nOffizieller Spielplan\; Mannschaften noch nicht
+  zugeteilt.\nGanztägige Anzeige · Uhrzeit offen\nDE: Übertragung nicht 
+ verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragung nicht ve
+ rifiziert\nUS: Übertragung nicht verifiziert
+URL:https://www.uefa.com/euro2028/news/029f-1f316a6367f1-98285072ea82-1000-
+ -euro-2028-fixtures-by-venue-which-games-take-place-where/
+LOCATION:Wembley Stadium\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:euro28-0612-dublinarena@sportzentrale-2027
+DTSTAMP:20261210T121916Z
+LAST-MODIFIED:20261210T121916Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20280612
+SUMMARY:EM 2028 · E1-E2
+STATUS:TENTATIVE
+CATEGORIES:Fußball,UEFA EURO 2028
+DESCRIPTION:UEFA EURO 2028\nOffizieller Spielplan\; Mannschaften noch nicht
+  zugeteilt.\nGanztägige Anzeige · Uhrzeit offen\nDE: Übertragung nicht 
+ verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragung nicht ve
+ rifiziert\nUS: Übertragung nicht verifiziert
+URL:https://www.uefa.com/euro2028/news/029f-1f316a6367f1-98285072ea82-1000-
+ -euro-2028-fixtures-by-venue-which-games-take-place-where/
+LOCATION:Dublin Arena\, Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:euro28-0612-stjamespark@sportzentrale-2027
+DTSTAMP:20261210T121916Z
+LAST-MODIFIED:20261210T121916Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20280612
+SUMMARY:EM 2028 · E3-E4
+STATUS:TENTATIVE
+CATEGORIES:Fußball,UEFA EURO 2028
+DESCRIPTION:UEFA EURO 2028\nOffizieller Spielplan\; Mannschaften noch nicht
+  zugeteilt.\nGanztägige Anzeige · Uhrzeit offen\nDE: Übertragung nicht 
+ verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragung nicht ve
+ rifiziert\nUS: Übertragung nicht verifiziert
+URL:https://www.uefa.com/euro2028/news/029f-1f316a6367f1-98285072ea82-1000-
+ -euro-2028-fixtures-by-venue-which-games-take-place-where/
+LOCATION:St James’ Park\, Newcastle
+END:VEVENT
+BEGIN:VEVENT
+UID:euro28-0612-tottenhamhotspurstadium@sportzentrale-2027
+DTSTAMP:20261210T121916Z
+LAST-MODIFIED:20261210T121916Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20280612
+SUMMARY:EM 2028 · D1-D2
+STATUS:TENTATIVE
+CATEGORIES:Fußball,UEFA EURO 2028
+DESCRIPTION:UEFA EURO 2028\nOffizieller Spielplan\; Mannschaften noch nicht
+  zugeteilt.\nGanztägige Anzeige · Uhrzeit offen\nDE: Übertragung nicht 
+ verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragung nicht ve
+ rifiziert\nUS: Übertragung nicht verifiziert
+URL:https://www.uefa.com/euro2028/news/029f-1f316a6367f1-98285072ea82-1000-
+ -euro-2028-fixtures-by-venue-which-games-take-place-where/
+LOCATION:Tottenham Hotspur Stadium\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:euro28-0613-hampdenpark@sportzentrale-2027
+DTSTAMP:20261210T121916Z
+LAST-MODIFIED:20261210T121916Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20280613
+SUMMARY:EM 2028 · F1-F2
+STATUS:TENTATIVE
+CATEGORIES:Fußball,UEFA EURO 2028
+DESCRIPTION:UEFA EURO 2028\nOffizieller Spielplan\; Mannschaften noch nicht
+  zugeteilt.\nGanztägige Anzeige · Uhrzeit offen\nDE: Übertragung nicht 
+ verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragung nicht ve
+ rifiziert\nUS: Übertragung nicht verifiziert
+URL:https://www.uefa.com/euro2028/news/029f-1f316a6367f1-98285072ea82-1000-
+ -euro-2028-fixtures-by-venue-which-games-take-place-where/
+LOCATION:Hampden Park\, Glasgow
+END:VEVENT
+BEGIN:VEVENT
+UID:euro28-0613-manchestercitystadium@sportzentrale-2027
+DTSTAMP:20261210T121916Z
+LAST-MODIFIED:20261210T121916Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20280613
+SUMMARY:EM 2028 · F3-F4
+STATUS:TENTATIVE
+CATEGORIES:Fußball,UEFA EURO 2028
+DESCRIPTION:UEFA EURO 2028\nOffizieller Spielplan\; Mannschaften noch nicht
+  zugeteilt.\nGanztägige Anzeige · Uhrzeit offen\nDE: Übertragung nicht 
+ verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragung nicht ve
+ rifiziert\nUS: Übertragung nicht verifiziert
+URL:https://www.uefa.com/euro2028/news/029f-1f316a6367f1-98285072ea82-1000-
+ -euro-2028-fixtures-by-venue-which-games-take-place-where/
+LOCATION:Manchester City Stadium\, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:euro28-0614-evertonstadium@sportzentrale-2027
+DTSTAMP:20261210T121916Z
+LAST-MODIFIED:20261210T121916Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20280614
+SUMMARY:EM 2028 · A2-A4
+STATUS:TENTATIVE
+CATEGORIES:Fußball,UEFA EURO 2028
+DESCRIPTION:UEFA EURO 2028\nOffizieller Spielplan\; Mannschaften noch nicht
+  zugeteilt.\nGanztägige Anzeige · Uhrzeit offen\nDE: Übertragung nicht 
+ verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragung nicht ve
+ rifiziert\nUS: Übertragung nicht verifiziert
+URL:https://www.uefa.com/euro2028/news/029f-1f316a6367f1-98285072ea82-1000-
+ -euro-2028-fixtures-by-venue-which-games-take-place-where/
+LOCATION:Everton Stadium\, Liverpool
+END:VEVENT
+BEGIN:VEVENT
+UID:euro28-0614-nationalstadiumofwales@sportzentrale-2027
+DTSTAMP:20261210T121916Z
+LAST-MODIFIED:20261210T121916Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20280614
+SUMMARY:EM 2028 · A1-A3
+STATUS:TENTATIVE
+CATEGORIES:Fußball,UEFA EURO 2028
+DESCRIPTION:UEFA EURO 2028\nOffizieller Spielplan\; Mannschaften noch nicht
+  zugeteilt.\nGanztägige Anzeige · Uhrzeit offen\nDE: Übertragung nicht 
+ verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragung nicht ve
+ rifiziert\nUS: Übertragung nicht verifiziert
+URL:https://www.uefa.com/euro2028/news/029f-1f316a6367f1-98285072ea82-1000-
+ -euro-2028-fixtures-by-venue-which-games-take-place-where/
+LOCATION:National Stadium of Wales\, Cardiff
+END:VEVENT
+BEGIN:VEVENT
+UID:euro28-0614-wembleystadium@sportzentrale-2027
+DTSTAMP:20261210T121916Z
+LAST-MODIFIED:20261210T121916Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20280614
+SUMMARY:EM 2028 · B1-B3
+STATUS:TENTATIVE
+CATEGORIES:Fußball,UEFA EURO 2028
+DESCRIPTION:UEFA EURO 2028\nOffizieller Spielplan\; Mannschaften noch nicht
+  zugeteilt.\nGanztägige Anzeige · Uhrzeit offen\nDE: Übertragung nicht 
+ verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragung nicht ve
+ rifiziert\nUS: Übertragung nicht verifiziert
+URL:https://www.uefa.com/euro2028/news/029f-1f316a6367f1-98285072ea82-1000-
+ -euro-2028-fixtures-by-venue-which-games-take-place-where/
+LOCATION:Wembley Stadium\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:euro28-0615-stjamespark@sportzentrale-2027
+DTSTAMP:20261210T121916Z
+LAST-MODIFIED:20261210T121916Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20280615
+SUMMARY:EM 2028 · C2-C4
+STATUS:TENTATIVE
+CATEGORIES:Fußball,UEFA EURO 2028
+DESCRIPTION:UEFA EURO 2028\nOffizieller Spielplan\; Mannschaften noch nicht
+  zugeteilt.\nGanztägige Anzeige · Uhrzeit offen\nDE: Übertragung nicht 
+ verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragung nicht ve
+ rifiziert\nUS: Übertragung nicht verifiziert
+URL:https://www.uefa.com/euro2028/news/029f-1f316a6367f1-98285072ea82-1000-
+ -euro-2028-fixtures-by-venue-which-games-take-place-where/
+LOCATION:St James’ Park\, Newcastle
+END:VEVENT
+BEGIN:VEVENT
+UID:euro28-0615-tottenhamhotspurstadium@sportzentrale-2027
+DTSTAMP:20261210T121916Z
+LAST-MODIFIED:20261210T121916Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20280615
+SUMMARY:EM 2028 · C1-C3
+STATUS:TENTATIVE
+CATEGORIES:Fußball,UEFA EURO 2028
+DESCRIPTION:UEFA EURO 2028\nOffizieller Spielplan\; Mannschaften noch nicht
+  zugeteilt.\nGanztägige Anzeige · Uhrzeit offen\nDE: Übertragung nicht 
+ verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragung nicht ve
+ rifiziert\nUS: Übertragung nicht verifiziert
+URL:https://www.uefa.com/euro2028/news/029f-1f316a6367f1-98285072ea82-1000-
+ -euro-2028-fixtures-by-venue-which-games-take-place-where/
+LOCATION:Tottenham Hotspur Stadium\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:euro28-0615-villapark@sportzentrale-2027
+DTSTAMP:20261210T121916Z
+LAST-MODIFIED:20261210T121916Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20280615
+SUMMARY:EM 2028 · B2-B4
+STATUS:TENTATIVE
+CATEGORIES:Fußball,UEFA EURO 2028
+DESCRIPTION:UEFA EURO 2028\nOffizieller Spielplan\; Mannschaften noch nicht
+  zugeteilt.\nGanztägige Anzeige · Uhrzeit offen\nDE: Übertragung nicht 
+ verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragung nicht ve
+ rifiziert\nUS: Übertragung nicht verifiziert
+URL:https://www.uefa.com/euro2028/news/029f-1f316a6367f1-98285072ea82-1000-
+ -euro-2028-fixtures-by-venue-which-games-take-place-where/
+LOCATION:Villa Park\, Birmingham
+END:VEVENT
+BEGIN:VEVENT
+UID:euro28-0616-dublinarena@sportzentrale-2027
+DTSTAMP:20261210T121916Z
+LAST-MODIFIED:20261210T121916Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20280616
+SUMMARY:EM 2028 · E1-E3
+STATUS:TENTATIVE
+CATEGORIES:Fußball,UEFA EURO 2028
+DESCRIPTION:UEFA EURO 2028\nOffizieller Spielplan\; Mannschaften noch nicht
+  zugeteilt.\nGanztägige Anzeige · Uhrzeit offen\nDE: Übertragung nicht 
+ verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragung nicht ve
+ rifiziert\nUS: Übertragung nicht verifiziert
+URL:https://www.uefa.com/euro2028/news/029f-1f316a6367f1-98285072ea82-1000-
+ -euro-2028-fixtures-by-venue-which-games-take-place-where/
+LOCATION:Dublin Arena\, Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:euro28-0616-manchestercitystadium@sportzentrale-2027
+DTSTAMP:20261210T121916Z
+LAST-MODIFIED:20261210T121916Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20280616
+SUMMARY:EM 2028 · D2-D4
+STATUS:TENTATIVE
+CATEGORIES:Fußball,UEFA EURO 2028
+DESCRIPTION:UEFA EURO 2028\nOffizieller Spielplan\; Mannschaften noch nicht
+  zugeteilt.\nGanztägige Anzeige · Uhrzeit offen\nDE: Übertragung nicht 
+ verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragung nicht ve
+ rifiziert\nUS: Übertragung nicht verifiziert
+URL:https://www.uefa.com/euro2028/news/029f-1f316a6367f1-98285072ea82-1000-
+ -euro-2028-fixtures-by-venue-which-games-take-place-where/
+LOCATION:Manchester City Stadium\, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:euro28-0616-wembleystadium@sportzentrale-2027
+DTSTAMP:20261210T121916Z
+LAST-MODIFIED:20261210T121916Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20280616
+SUMMARY:EM 2028 · D1-D3
+STATUS:TENTATIVE
+CATEGORIES:Fußball,UEFA EURO 2028
+DESCRIPTION:UEFA EURO 2028\nOffizieller Spielplan\; Mannschaften noch nicht
+  zugeteilt.\nGanztägige Anzeige · Uhrzeit offen\nDE: Übertragung nicht 
+ verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragung nicht ve
+ rifiziert\nUS: Übertragung nicht verifiziert
+URL:https://www.uefa.com/euro2028/news/029f-1f316a6367f1-98285072ea82-1000-
+ -euro-2028-fixtures-by-venue-which-games-take-place-where/
+LOCATION:Wembley Stadium\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:euro28-0617-evertonstadium@sportzentrale-2027
+DTSTAMP:20261210T121916Z
+LAST-MODIFIED:20261210T121916Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20280617
+SUMMARY:EM 2028 · E2-E4
+STATUS:TENTATIVE
+CATEGORIES:Fußball,UEFA EURO 2028
+DESCRIPTION:UEFA EURO 2028\nOffizieller Spielplan\; Mannschaften noch nicht
+  zugeteilt.\nGanztägige Anzeige · Uhrzeit offen\nDE: Übertragung nicht 
+ verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragung nicht ve
+ rifiziert\nUS: Übertragung nicht verifiziert
+URL:https://www.uefa.com/euro2028/news/029f-1f316a6367f1-98285072ea82-1000-
+ -euro-2028-fixtures-by-venue-which-games-take-place-where/
+LOCATION:Everton Stadium\, Liverpool
+END:VEVENT
+BEGIN:VEVENT
+UID:euro28-0617-hampdenpark@sportzentrale-2027
+DTSTAMP:20261210T121916Z
+LAST-MODIFIED:20261210T121916Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20280617
+SUMMARY:EM 2028 · F1-F3
+STATUS:TENTATIVE
+CATEGORIES:Fußball,UEFA EURO 2028
+DESCRIPTION:UEFA EURO 2028\nOffizieller Spielplan\; Mannschaften noch nicht
+  zugeteilt.\nGanztägige Anzeige · Uhrzeit offen\nDE: Übertragung nicht 
+ verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragung nicht ve
+ rifiziert\nUS: Übertragung nicht verifiziert
+URL:https://www.uefa.com/euro2028/news/029f-1f316a6367f1-98285072ea82-1000-
+ -euro-2028-fixtures-by-venue-which-games-take-place-where/
+LOCATION:Hampden Park\, Glasgow
+END:VEVENT
+BEGIN:VEVENT
+UID:euro28-0617-stjamespark@sportzentrale-2027
+DTSTAMP:20261210T121916Z
+LAST-MODIFIED:20261210T121916Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20280617
+SUMMARY:EM 2028 · F2-F4
+STATUS:TENTATIVE
+CATEGORIES:Fußball,UEFA EURO 2028
+DESCRIPTION:UEFA EURO 2028\nOffizieller Spielplan\; Mannschaften noch nicht
+  zugeteilt.\nGanztägige Anzeige · Uhrzeit offen\nDE: Übertragung nicht 
+ verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragung nicht ve
+ rifiziert\nUS: Übertragung nicht verifiziert
+URL:https://www.uefa.com/euro2028/news/029f-1f316a6367f1-98285072ea82-1000-
+ -euro-2028-fixtures-by-venue-which-games-take-place-where/
+LOCATION:St James’ Park\, Newcastle
+END:VEVENT
+BEGIN:VEVENT
+UID:euro28-0618-nationalstadiumofwales@sportzentrale-2027
+DTSTAMP:20261210T121916Z
+LAST-MODIFIED:20261210T121916Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20280618
+SUMMARY:EM 2028 · A4-A1
+STATUS:TENTATIVE
+CATEGORIES:Fußball,UEFA EURO 2028
+DESCRIPTION:UEFA EURO 2028\nOffizieller Spielplan\; Mannschaften noch nicht
+  zugeteilt.\nGanztägige Anzeige · Uhrzeit offen\nDE: Übertragung nicht 
+ verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragung nicht ve
+ rifiziert\nUS: Übertragung nicht verifiziert
+URL:https://www.uefa.com/euro2028/news/029f-1f316a6367f1-98285072ea82-1000-
+ -euro-2028-fixtures-by-venue-which-games-take-place-where/
+LOCATION:National Stadium of Wales\, Cardiff
+END:VEVENT
+BEGIN:VEVENT
+UID:euro28-0618-tottenhamhotspurstadium@sportzentrale-2027
+DTSTAMP:20261210T121916Z
+LAST-MODIFIED:20261210T121916Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20280618
+SUMMARY:EM 2028 · A2-A3
+STATUS:TENTATIVE
+CATEGORIES:Fußball,UEFA EURO 2028
+DESCRIPTION:UEFA EURO 2028\nOffizieller Spielplan\; Mannschaften noch nicht
+  zugeteilt.\nGanztägige Anzeige · Uhrzeit offen\nDE: Übertragung nicht 
+ verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragung nicht ve
+ rifiziert\nUS: Übertragung nicht verifiziert
+URL:https://www.uefa.com/euro2028/news/029f-1f316a6367f1-98285072ea82-1000-
+ -euro-2028-fixtures-by-venue-which-games-take-place-where/
+LOCATION:Tottenham Hotspur Stadium\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:euro28-0619-dublinarena@sportzentrale-2027
+DTSTAMP:20261210T121916Z
+LAST-MODIFIED:20261210T121916Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20280619
+SUMMARY:EM 2028 · B2-B3
+STATUS:TENTATIVE
+CATEGORIES:Fußball,UEFA EURO 2028
+DESCRIPTION:UEFA EURO 2028\nOffizieller Spielplan\; Mannschaften noch nicht
+  zugeteilt.\nGanztägige Anzeige · Uhrzeit offen\nDE: Übertragung nicht 
+ verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragung nicht ve
+ rifiziert\nUS: Übertragung nicht verifiziert
+URL:https://www.uefa.com/euro2028/news/029f-1f316a6367f1-98285072ea82-1000-
+ -euro-2028-fixtures-by-venue-which-games-take-place-where/
+LOCATION:Dublin Arena\, Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:euro28-0619-wembleystadium@sportzentrale-2027
+DTSTAMP:20261210T121916Z
+LAST-MODIFIED:20261210T121916Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20280619
+SUMMARY:EM 2028 · B4-B1
+STATUS:TENTATIVE
+CATEGORIES:Fußball,UEFA EURO 2028
+DESCRIPTION:UEFA EURO 2028\nOffizieller Spielplan\; Mannschaften noch nicht
+  zugeteilt.\nGanztägige Anzeige · Uhrzeit offen\nDE: Übertragung nicht 
+ verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragung nicht ve
+ rifiziert\nUS: Übertragung nicht verifiziert
+URL:https://www.uefa.com/euro2028/news/029f-1f316a6367f1-98285072ea82-1000-
+ -euro-2028-fixtures-by-venue-which-games-take-place-where/
+LOCATION:Wembley Stadium\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:euro28-0620-evertonstadium@sportzentrale-2027
+DTSTAMP:20261210T121916Z
+LAST-MODIFIED:20261210T121916Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20280620
+SUMMARY:EM 2028 · C2-C3
+STATUS:TENTATIVE
+CATEGORIES:Fußball,UEFA EURO 2028
+DESCRIPTION:UEFA EURO 2028\nOffizieller Spielplan\; Mannschaften noch nicht
+  zugeteilt.\nGanztägige Anzeige · Uhrzeit offen\nDE: Übertragung nicht 
+ verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragung nicht ve
+ rifiziert\nUS: Übertragung nicht verifiziert
+URL:https://www.uefa.com/euro2028/news/029f-1f316a6367f1-98285072ea82-1000-
+ -euro-2028-fixtures-by-venue-which-games-take-place-where/
+LOCATION:Everton Stadium\, Liverpool
+END:VEVENT
+BEGIN:VEVENT
+UID:euro28-0620-manchestercitystadium@sportzentrale-2027
+DTSTAMP:20261210T121916Z
+LAST-MODIFIED:20261210T121916Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20280620
+SUMMARY:EM 2028 · C4-C1
+STATUS:TENTATIVE
+CATEGORIES:Fußball,UEFA EURO 2028
+DESCRIPTION:UEFA EURO 2028\nOffizieller Spielplan\; Mannschaften noch nicht
+  zugeteilt.\nGanztägige Anzeige · Uhrzeit offen\nDE: Übertragung nicht 
+ verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragung nicht ve
+ rifiziert\nUS: Übertragung nicht verifiziert
+URL:https://www.uefa.com/euro2028/news/029f-1f316a6367f1-98285072ea82-1000-
+ -euro-2028-fixtures-by-venue-which-games-take-place-where/
+LOCATION:Manchester City Stadium\, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:euro28-0620-stjamespark@sportzentrale-2027
+DTSTAMP:20261210T121916Z
+LAST-MODIFIED:20261210T121916Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20280620
+SUMMARY:EM 2028 · D2-D3
+STATUS:TENTATIVE
+CATEGORIES:Fußball,UEFA EURO 2028
+DESCRIPTION:UEFA EURO 2028\nOffizieller Spielplan\; Mannschaften noch nicht
+  zugeteilt.\nGanztägige Anzeige · Uhrzeit offen\nDE: Übertragung nicht 
+ verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragung nicht ve
+ rifiziert\nUS: Übertragung nicht verifiziert
+URL:https://www.uefa.com/euro2028/news/029f-1f316a6367f1-98285072ea82-1000-
+ -euro-2028-fixtures-by-venue-which-games-take-place-where/
+LOCATION:St James’ Park\, Newcastle
+END:VEVENT
+BEGIN:VEVENT
+UID:euro28-0620-villapark@sportzentrale-2027
+DTSTAMP:20261210T121916Z
+LAST-MODIFIED:20261210T121916Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20280620
+SUMMARY:EM 2028 · D4-D1
+STATUS:TENTATIVE
+CATEGORIES:Fußball,UEFA EURO 2028
+DESCRIPTION:UEFA EURO 2028\nOffizieller Spielplan\; Mannschaften noch nicht
+  zugeteilt.\nGanztägige Anzeige · Uhrzeit offen\nDE: Übertragung nicht 
+ verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragung nicht ve
+ rifiziert\nUS: Übertragung nicht verifiziert
+URL:https://www.uefa.com/euro2028/news/029f-1f316a6367f1-98285072ea82-1000-
+ -euro-2028-fixtures-by-venue-which-games-take-place-where/
+LOCATION:Villa Park\, Birmingham
+END:VEVENT
+BEGIN:VEVENT
+UID:euro28-0621-dublinarena@sportzentrale-2027
+DTSTAMP:20261210T121916Z
+LAST-MODIFIED:20261210T121916Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20280621
+SUMMARY:EM 2028 · E4-E1
+STATUS:TENTATIVE
+CATEGORIES:Fußball,UEFA EURO 2028
+DESCRIPTION:UEFA EURO 2028\nOffizieller Spielplan\; Mannschaften noch nicht
+  zugeteilt.\nGanztägige Anzeige · Uhrzeit offen\nDE: Übertragung nicht 
+ verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragung nicht ve
+ rifiziert\nUS: Übertragung nicht verifiziert
+URL:https://www.uefa.com/euro2028/news/029f-1f316a6367f1-98285072ea82-1000-
+ -euro-2028-fixtures-by-venue-which-games-take-place-where/
+LOCATION:Dublin Arena\, Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:euro28-0621-hampdenpark@sportzentrale-2027
+DTSTAMP:20261210T121916Z
+LAST-MODIFIED:20261210T121916Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20280621
+SUMMARY:EM 2028 · F4-F1
+STATUS:TENTATIVE
+CATEGORIES:Fußball,UEFA EURO 2028
+DESCRIPTION:UEFA EURO 2028\nOffizieller Spielplan\; Mannschaften noch nicht
+  zugeteilt.\nGanztägige Anzeige · Uhrzeit offen\nDE: Übertragung nicht 
+ verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragung nicht ve
+ rifiziert\nUS: Übertragung nicht verifiziert
+URL:https://www.uefa.com/euro2028/news/029f-1f316a6367f1-98285072ea82-1000-
+ -euro-2028-fixtures-by-venue-which-games-take-place-where/
+LOCATION:Hampden Park\, Glasgow
+END:VEVENT
+BEGIN:VEVENT
+UID:euro28-0621-nationalstadiumofwales@sportzentrale-2027
+DTSTAMP:20261210T121916Z
+LAST-MODIFIED:20261210T121916Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20280621
+SUMMARY:EM 2028 · F2-F3
+STATUS:TENTATIVE
+CATEGORIES:Fußball,UEFA EURO 2028
+DESCRIPTION:UEFA EURO 2028\nOffizieller Spielplan\; Mannschaften noch nicht
+  zugeteilt.\nGanztägige Anzeige · Uhrzeit offen\nDE: Übertragung nicht 
+ verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragung nicht ve
+ rifiziert\nUS: Übertragung nicht verifiziert
+URL:https://www.uefa.com/euro2028/news/029f-1f316a6367f1-98285072ea82-1000-
+ -euro-2028-fixtures-by-venue-which-games-take-place-where/
+LOCATION:National Stadium of Wales\, Cardiff
+END:VEVENT
+BEGIN:VEVENT
+UID:euro28-0621-tottenhamhotspurstadium@sportzentrale-2027
+DTSTAMP:20261210T121916Z
+LAST-MODIFIED:20261210T121916Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20280621
+SUMMARY:EM 2028 · E2-E3
+STATUS:TENTATIVE
+CATEGORIES:Fußball,UEFA EURO 2028
+DESCRIPTION:UEFA EURO 2028\nOffizieller Spielplan\; Mannschaften noch nicht
+  zugeteilt.\nGanztägige Anzeige · Uhrzeit offen\nDE: Übertragung nicht 
+ verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragung nicht ve
+ rifiziert\nUS: Übertragung nicht verifiziert
+URL:https://www.uefa.com/euro2028/news/029f-1f316a6367f1-98285072ea82-1000-
+ -euro-2028-fixtures-by-venue-which-games-take-place-where/
+LOCATION:Tottenham Hotspur Stadium\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:euro28-0624-evertonstadium@sportzentrale-2027
+DTSTAMP:20261210T121916Z
+LAST-MODIFIED:20261210T121916Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20280624
+SUMMARY:EM 2028 · 2A-2B
+STATUS:TENTATIVE
+CATEGORIES:Fußball,UEFA EURO 2028
+DESCRIPTION:UEFA EURO 2028\nOffizieller Spielplan\; Mannschaften noch nicht
+  zugeteilt.\nGanztägige Anzeige · Uhrzeit offen\nDE: Übertragung nicht 
+ verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragung nicht ve
+ rifiziert\nUS: Übertragung nicht verifiziert
+URL:https://www.uefa.com/euro2028/news/029f-1f316a6367f1-98285072ea82-1000-
+ -euro-2028-fixtures-by-venue-which-games-take-place-where/
+LOCATION:Everton Stadium\, Liverpool
+END:VEVENT
+BEGIN:VEVENT
+UID:euro28-0624-nationalstadiumofwales@sportzentrale-2027
+DTSTAMP:20261210T121916Z
+LAST-MODIFIED:20261210T121916Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20280624
+SUMMARY:EM 2028 · 1A-2C
+STATUS:TENTATIVE
+CATEGORIES:Fußball,UEFA EURO 2028
+DESCRIPTION:UEFA EURO 2028\nOffizieller Spielplan\; Mannschaften noch nicht
+  zugeteilt.\nGanztägige Anzeige · Uhrzeit offen\nDE: Übertragung nicht 
+ verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragung nicht ve
+ rifiziert\nUS: Übertragung nicht verifiziert
+URL:https://www.uefa.com/euro2028/news/029f-1f316a6367f1-98285072ea82-1000-
+ -euro-2028-fixtures-by-venue-which-games-take-place-where/
+LOCATION:National Stadium of Wales\, Cardiff
+END:VEVENT
+BEGIN:VEVENT
+UID:euro28-0625-manchestercitystadium@sportzentrale-2027
+DTSTAMP:20261210T121916Z
+LAST-MODIFIED:20261210T121916Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20280625
+SUMMARY:EM 2028 · 1C-Dritter DEF
+STATUS:TENTATIVE
+CATEGORIES:Fußball,UEFA EURO 2028
+DESCRIPTION:UEFA EURO 2028\nOffizieller Spielplan\; Mannschaften noch nicht
+  zugeteilt.\nGanztägige Anzeige · Uhrzeit offen\nDE: Übertragung nicht 
+ verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragung nicht ve
+ rifiziert\nUS: Übertragung nicht verifiziert
+URL:https://www.uefa.com/euro2028/news/029f-1f316a6367f1-98285072ea82-1000-
+ -euro-2028-fixtures-by-venue-which-games-take-place-where/
+LOCATION:Manchester City Stadium\, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:euro28-0625-stjamespark@sportzentrale-2027
+DTSTAMP:20261210T121916Z
+LAST-MODIFIED:20261210T121916Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20280625
+SUMMARY:EM 2028 · 1B-Dritter ADEF
+STATUS:TENTATIVE
+CATEGORIES:Fußball,UEFA EURO 2028
+DESCRIPTION:UEFA EURO 2028\nOffizieller Spielplan\; Mannschaften noch nicht
+  zugeteilt.\nGanztägige Anzeige · Uhrzeit offen\nDE: Übertragung nicht 
+ verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragung nicht ve
+ rifiziert\nUS: Übertragung nicht verifiziert
+URL:https://www.uefa.com/euro2028/news/029f-1f316a6367f1-98285072ea82-1000-
+ -euro-2028-fixtures-by-venue-which-games-take-place-where/
+LOCATION:St James’ Park\, Newcastle
+END:VEVENT
+BEGIN:VEVENT
+UID:euro28-0626-hampdenpark@sportzentrale-2027
+DTSTAMP:20261210T121916Z
+LAST-MODIFIED:20261210T121916Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20280626
+SUMMARY:EM 2028 · 1F-Dritter ABC
+STATUS:TENTATIVE
+CATEGORIES:Fußball,UEFA EURO 2028
+DESCRIPTION:UEFA EURO 2028\nOffizieller Spielplan\; Mannschaften noch nicht
+  zugeteilt.\nGanztägige Anzeige · Uhrzeit offen\nDE: Übertragung nicht 
+ verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragung nicht ve
+ rifiziert\nUS: Übertragung nicht verifiziert
+URL:https://www.uefa.com/euro2028/news/029f-1f316a6367f1-98285072ea82-1000-
+ -euro-2028-fixtures-by-venue-which-games-take-place-where/
+LOCATION:Hampden Park\, Glasgow
+END:VEVENT
+BEGIN:VEVENT
+UID:euro28-0626-tottenhamhotspurstadium@sportzentrale-2027
+DTSTAMP:20261210T121916Z
+LAST-MODIFIED:20261210T121916Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20280626
+SUMMARY:EM 2028 · 2D-2E
+STATUS:TENTATIVE
+CATEGORIES:Fußball,UEFA EURO 2028
+DESCRIPTION:UEFA EURO 2028\nOffizieller Spielplan\; Mannschaften noch nicht
+  zugeteilt.\nGanztägige Anzeige · Uhrzeit offen\nDE: Übertragung nicht 
+ verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragung nicht ve
+ rifiziert\nUS: Übertragung nicht verifiziert
+URL:https://www.uefa.com/euro2028/news/029f-1f316a6367f1-98285072ea82-1000-
+ -euro-2028-fixtures-by-venue-which-games-take-place-where/
+LOCATION:Tottenham Hotspur Stadium\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:euro28-0627-dublinarena@sportzentrale-2027
+DTSTAMP:20261210T121916Z
+LAST-MODIFIED:20261210T121916Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20280627
+SUMMARY:EM 2028 · 1E-Dritter ABCD
+STATUS:TENTATIVE
+CATEGORIES:Fußball,UEFA EURO 2028
+DESCRIPTION:UEFA EURO 2028\nOffizieller Spielplan\; Mannschaften noch nicht
+  zugeteilt.\nGanztägige Anzeige · Uhrzeit offen\nDE: Übertragung nicht 
+ verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragung nicht ve
+ rifiziert\nUS: Übertragung nicht verifiziert
+URL:https://www.uefa.com/euro2028/news/029f-1f316a6367f1-98285072ea82-1000-
+ -euro-2028-fixtures-by-venue-which-games-take-place-where/
+LOCATION:Dublin Arena\, Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:euro28-0627-villapark@sportzentrale-2027
+DTSTAMP:20261210T121916Z
+LAST-MODIFIED:20261210T121916Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20280627
+SUMMARY:EM 2028 · 1D-2F
+STATUS:TENTATIVE
+CATEGORIES:Fußball,UEFA EURO 2028
+DESCRIPTION:UEFA EURO 2028\nOffizieller Spielplan\; Mannschaften noch nicht
+  zugeteilt.\nGanztägige Anzeige · Uhrzeit offen\nDE: Übertragung nicht 
+ verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragung nicht ve
+ rifiziert\nUS: Übertragung nicht verifiziert
+URL:https://www.uefa.com/euro2028/news/029f-1f316a6367f1-98285072ea82-1000-
+ -euro-2028-fixtures-by-venue-which-games-take-place-where/
+LOCATION:Villa Park\, Birmingham
+END:VEVENT
+BEGIN:VEVENT
+UID:euro28-0630-dublinarena@sportzentrale-2027
+DTSTAMP:20261210T121916Z
+LAST-MODIFIED:20261210T121916Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20280630
+SUMMARY:EM 2028 · VF Dublin
+STATUS:TENTATIVE
+CATEGORIES:Fußball,UEFA EURO 2028
+DESCRIPTION:UEFA EURO 2028\nOffizieller Spielplan\; Mannschaften noch nicht
+  zugeteilt.\nGanztägige Anzeige · Uhrzeit offen\nDE: Übertragung nicht 
+ verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragung nicht ve
+ rifiziert\nUS: Übertragung nicht verifiziert
+URL:https://www.uefa.com/euro2028/news/029f-1f316a6367f1-98285072ea82-1000-
+ -euro-2028-fixtures-by-venue-which-games-take-place-where/
+LOCATION:Dublin Arena\, Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:euro28-0630-wembleystadium@sportzentrale-2027
+DTSTAMP:20261210T121916Z
+LAST-MODIFIED:20261210T121916Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20280630
+SUMMARY:EM 2028 · VF Wembley
+STATUS:TENTATIVE
+CATEGORIES:Fußball,UEFA EURO 2028
+DESCRIPTION:UEFA EURO 2028\nOffizieller Spielplan\; Mannschaften noch nicht
+  zugeteilt.\nGanztägige Anzeige · Uhrzeit offen\nDE: Übertragung nicht 
+ verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragung nicht ve
+ rifiziert\nUS: Übertragung nicht verifiziert
+URL:https://www.uefa.com/euro2028/news/029f-1f316a6367f1-98285072ea82-1000-
+ -euro-2028-fixtures-by-venue-which-games-take-place-where/
+LOCATION:Wembley Stadium\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:euro28-0701-hampdenpark@sportzentrale-2027
+DTSTAMP:20261210T121916Z
+LAST-MODIFIED:20261210T121916Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20280701
+SUMMARY:EM 2028 · VF Glasgow
+STATUS:TENTATIVE
+CATEGORIES:Fußball,UEFA EURO 2028
+DESCRIPTION:UEFA EURO 2028\nOffizieller Spielplan\; Mannschaften noch nicht
+  zugeteilt.\nGanztägige Anzeige · Uhrzeit offen\nDE: Übertragung nicht 
+ verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragung nicht ve
+ rifiziert\nUS: Übertragung nicht verifiziert
+URL:https://www.uefa.com/euro2028/news/029f-1f316a6367f1-98285072ea82-1000-
+ -euro-2028-fixtures-by-venue-which-games-take-place-where/
+LOCATION:Hampden Park\, Glasgow
+END:VEVENT
+BEGIN:VEVENT
+UID:euro28-0701-nationalstadiumofwales@sportzentrale-2027
+DTSTAMP:20261210T121916Z
+LAST-MODIFIED:20261210T121916Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20280701
+SUMMARY:EM 2028 · VF Cardiff
+STATUS:TENTATIVE
+CATEGORIES:Fußball,UEFA EURO 2028
+DESCRIPTION:UEFA EURO 2028\nOffizieller Spielplan\; Mannschaften noch nicht
+  zugeteilt.\nGanztägige Anzeige · Uhrzeit offen\nDE: Übertragung nicht 
+ verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragung nicht ve
+ rifiziert\nUS: Übertragung nicht verifiziert
+URL:https://www.uefa.com/euro2028/news/029f-1f316a6367f1-98285072ea82-1000-
+ -euro-2028-fixtures-by-venue-which-games-take-place-where/
+LOCATION:National Stadium of Wales\, Cardiff
+END:VEVENT
+BEGIN:VEVENT
 UID:wa-7246852@sportzentrale-2027
 DTSTAMP:20261210T115045Z
 LAST-MODIFIED:20261210T115045Z
@@ -35370,6 +36357,57 @@ DESCRIPTION:Wanda Diamond League Meeting\nVeröffentlichter Veranstaltungsz
 URL:https://worldathletics.org/competition/calendar-results?startDate=2028-
  01-01&endDate=2034-12-31
 LOCATION:Olympic Stadium\, London (GBR)
+END:VEVENT
+BEGIN:VEVENT
+UID:euro28-0704-wembleystadium@sportzentrale-2027
+DTSTAMP:20261210T121916Z
+LAST-MODIFIED:20261210T121916Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20280704
+SUMMARY:EM 2028 · Halbfinale 1
+STATUS:TENTATIVE
+CATEGORIES:Fußball,UEFA EURO 2028
+DESCRIPTION:UEFA EURO 2028\nOffizieller Spielplan\; Mannschaften noch nicht
+  zugeteilt.\nGanztägige Anzeige · Uhrzeit offen\nDE: Übertragung nicht 
+ verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragung nicht ve
+ rifiziert\nUS: Übertragung nicht verifiziert
+URL:https://www.uefa.com/euro2028/news/029f-1f316a6367f1-98285072ea82-1000-
+ -euro-2028-fixtures-by-venue-which-games-take-place-where/
+LOCATION:Wembley Stadium\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:euro28-0705-wembleystadium@sportzentrale-2027
+DTSTAMP:20261210T121916Z
+LAST-MODIFIED:20261210T121916Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20280705
+SUMMARY:EM 2028 · Halbfinale 2
+STATUS:TENTATIVE
+CATEGORIES:Fußball,UEFA EURO 2028
+DESCRIPTION:UEFA EURO 2028\nOffizieller Spielplan\; Mannschaften noch nicht
+  zugeteilt.\nGanztägige Anzeige · Uhrzeit offen\nDE: Übertragung nicht 
+ verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragung nicht ve
+ rifiziert\nUS: Übertragung nicht verifiziert
+URL:https://www.uefa.com/euro2028/news/029f-1f316a6367f1-98285072ea82-1000-
+ -euro-2028-fixtures-by-venue-which-games-take-place-where/
+LOCATION:Wembley Stadium\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:euro28-0709-wembleystadium@sportzentrale-2027
+DTSTAMP:20261210T121916Z
+LAST-MODIFIED:20261210T121916Z
+SEQUENCE:0
+DTSTART:20280709T160000Z
+SUMMARY:EM 2028 · Finale
+STATUS:CONFIRMED
+CATEGORIES:Fußball,UEFA EURO 2028
+DESCRIPTION:UEFA EURO 2028\nOffizieller Spielplan\; Mannschaften noch nicht
+  zugeteilt.\nBerlin: 09.07.2028 18:00 CEST\nDE: Übertragung nicht verifiz
+ iert\nTR: Übertragung nicht verifiziert\nGB: Übertragung nicht verifizie
+ rt\nUS: Übertragung nicht verifiziert
+URL:https://www.uefa.com/euro2028/news/029f-1f316a6367f1-98285072ea82-1000-
+ -euro-2028-fixtures-by-venue-which-games-take-place-where/
+LOCATION:Wembley Stadium\, London
 END:VEVENT
 BEGIN:VEVENT
 UID:la28-open@sportzentrale-2027
@@ -35692,6 +36730,21 @@ DESCRIPTION:World Athletics Indoor Championships\, World Athletics Series\n
 URL:https://worldathletics.org/competitions/world-athletics-indoor-champion
  ships/iaaf-world-indoor-championships-kaz-2030-7240487/timetable
 LOCATION:Track & Field complex QAZAQSTAN\, Astana (KAZ)
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup2030-final@sportzentrale-2027
+DTSTAMP:20261210T121916Z
+LAST-MODIFIED:20261210T121916Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20300721
+SUMMARY:WM 2030 · Finale (vorgesehen)
+STATUS:TENTATIVE
+CATEGORIES:Fußball,FIFA WM 2030
+DESCRIPTION:FIFA WM 2030\nVon FIFA vorgeschlagenes Datum\, nicht endgültig
+ .\nGanztägige Anzeige · Uhrzeit offen\nDE: Übertragung nicht verifizier
+ t\nTR: Übertragung nicht verifiziert\nGB: Übertragung nicht verifiziert\
+ nUS: Übertragung nicht verifiziert
+URL:https://inside.fifa.com/tournament-organisation/world-cup-2030
 END:VEVENT
 BEGIN:VEVENT
 UID:wa-7173264@sportzentrale-2027
