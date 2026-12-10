@@ -118,5 +118,126 @@
     "source": "https://oktagonmma.com/en/events/oktagon-100-prague/",
     "start": "2026-12-29T17:00:00+01:00",
     "matches": {}
+  },
+  "barca-liga-18": {
+    "checked": "2026-12-10T13:24:43.134215+00:00",
+    "source": "https://www.laliga.com/en-GB/clubs/fc-barcelona/next-matches",
+    "start": "2027-01-02T20:00:00+00:00",
+    "matches": {}
+  },
+  "real-liga-18": {
+    "checked": "2026-12-10T13:24:43.134215+00:00",
+    "source": "https://www.laliga.com/en-GB/clubs/real-madrid/next-matches",
+    "start": "2027-01-03T15:15:00+00:00",
+    "matches": {}
+  },
+  "juve-2627-seriea-17": {
+    "checked": "2026-12-10T13:24:43.134215+00:00",
+    "source": "https://www.juventus.com/it/news/articoli/serie-a-2026-27-anticipi-e-posticipi-dalla-giornata-tredici-alla-diciannove",
+    "start": "2027-01-03T20:45:00+01:00",
+    "matches": {}
+  },
+  "juve-2627-seriea-18": {
+    "checked": "2026-12-10T13:24:43.134215+00:00",
+    "source": "https://www.juventus.com/it/news/articoli/serie-a-2026-27-anticipi-e-posticipi-dalla-giornata-tredici-alla-diciannove",
+    "start": "2027-01-06T12:30:00+01:00",
+    "matches": {}
+  },
+  "wa-7249622": {
+    "checked": "2026-12-10T13:24:43.134215+00:00",
+    "source": "https://worldathletics.org/competition/calendar-results?startDate=2027-01-10&endDate=2027-01-10",
+    "start": "2027-01-09",
+    "matches": {}
+  },
+  "barca-liga-19": {
+    "checked": "2026-12-10T13:24:43.134215+00:00",
+    "source": "https://www.laliga.com/en-GB/clubs/fc-barcelona/next-matches",
+    "start": "2027-01-10",
+    "matches": {}
+  },
+  "real-liga-19": {
+    "checked": "2026-12-10T13:24:43.134215+00:00",
+    "source": "https://www.laliga.com/en-GB/clubs/real-madrid/next-matches",
+    "start": "2027-01-10",
+    "matches": {}
+  },
+  "juve-2627-seriea-19": {
+    "checked": "2026-12-10T13:24:43.134215+00:00",
+    "source": "https://www.juventus.com/it/news/articoli/serie-a-2026-27-anticipi-e-posticipi-dalla-giornata-tredici-alla-diciannove",
+    "start": "2027-01-10T20:45:00+01:00",
+    "matches": {}
+  },
+  "barca-liga-20": {
+    "checked": "2026-12-10T13:24:43.134215+00:00",
+    "source": "https://www.laliga.com/en-GB/clubs/fc-barcelona/next-matches",
+    "start": "2027-01-17",
+    "matches": {}
+  },
+  "real-liga-20": {
+    "checked": "2026-12-10T13:24:43.134215+00:00",
+    "source": "https://www.laliga.com/en-GB/clubs/real-madrid/next-matches",
+    "start": "2027-01-17",
+    "matches": {}
+  },
+  "tff-317928": {
+    "checked": "2026-12-10T13:24:43.134215+00:00",
+    "source": "https://www.tff.org/Default.aspx?pageId=29&macId=317928",
+    "start": "2027-01-17",
+    "matches": {}
+  },
+  "ucl-2027-md7-Galatasaray": {
+    "checked": "2026-12-10T13:24:43.134215+00:00",
+    "source": "https://www.uefa.com/uefachampionsleague/news/02a8-2174c9e9019d-f909a77bd77a-1000--2026-27-champions-league-all-the-league-phase-fixtures-and-results-a/",
+    "start": "2027-01-19T18:45:00+01:00",
+    "matches": {}
+  },
+  "laliga-104760": {
+    "checked": "2026-12-10T13:24:43.134215+00:00",
+    "source": "https://www.laliga.com/en-GB/clubs/real-madrid/next-matches",
+    "start": "2027-01-19T20:00:00+00:00",
+    "matches": {}
+  },
+  "barca-ucl-7": {
+    "checked": "2026-12-10T13:24:43.134215+00:00",
+    "source": "https://www.laliga.com/en-GB/clubs/fc-barcelona/next-matches",
+    "start": "2027-01-20T20:00:00+00:00",
+    "matches": {}
+  },
+  "ucl-2027-md7-Manchester United": {
+    "checked": "2026-12-10T13:24:43.134215+00:00",
+    "source": "https://www.uefa.com/uefachampionsleague/news/02a8-2174c9e9019d-f909a77bd77a-1000--2026-27-champions-league-all-the-league-phase-fixtures-and-results-a/",
+    "start": "2027-01-20T21:00:00+01:00",
+    "matches": {}
+  },
+  "wrc-wrc-rallye-monte-carlo-2027": {
+    "checked": "2026-12-10T13:24:43.134215+00:00",
+    "source": "https://www.wrc.com/en/calendar",
+    "start": "2027-01-21",
+    "matches": {},
+    "error": "HTTP Error 403: Forbidden"
+  },
+  "juve-uel-7": {
+    "checked": "2026-12-10T13:24:43.134215+00:00",
+    "source": "https://www.juventus.com/en/news/articles/bianconeri-s-europa-league-calendar-confirmed-29-08-26?appview=true",
+    "start": "2027-01-21T18:45:00+01:00",
+    "matches": {}
+  },
+  "barca-liga-21": {
+    "checked": "2026-12-10T13:24:43.134215+00:00",
+    "source": "https://www.laliga.com/en-GB/clubs/fc-barcelona/next-matches",
+    "start": "2027-01-24",
+    "matches": {}
+  },
+  "real-liga-21": {
+    "checked": "2026-12-10T13:24:43.134215+00:00",
+    "source": "https://www.laliga.com/en-GB/clubs/real-madrid/next-matches",
+    "start": "2027-01-24",
+    "matches": {}
+  },
+  "tff-317943": {
+    "checked": "2026-12-10T13:24:43.134215+00:00",
+    "source": "https://www.tff.org/Default.aspx?pageId=29&macId=317943",
+    "start": "2027-01-24",
+    "matches": {}
   }
 }
