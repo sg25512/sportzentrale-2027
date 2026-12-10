@@ -223,245 +223,6 @@ DESCRIPTION:Süper Lig\n15\nBerlin: 12.12.2026 17:00 CET\nDE: Übertragung
 URL:https://www.tff.org/Default.aspx?pageId=29&macId=317911
 END:VEVENT
 BEGIN:VEVENT
-UID:ufc-335-early@sportzentrale-2027
-DTSTAMP:20261210T115247Z
-LAST-MODIFIED:20261210T115247Z
-SEQUENCE:1
-DTSTART:20261212T220000Z
-SUMMARY:Oliveira vs Lopes · Early Prelims
-STATUS:CONFIRMED
-CATEGORIES:MMA,UFC
-DESCRIPTION:UFC\nEarly Prelims\nBerlin: 12.12.2026 23:00 CET\nDE: Übertrag
- ung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragun
- g nicht verifiziert\nUS: Übertragung nicht verifiziert
-URL:https://www.ufc.com/event/ufc-335
-LOCATION:T-Mobile Arena Las Vegas \, NV United States
-END:VEVENT
-BEGIN:VEVENT
-UID:ufc-335-alex-pereira-sergei-pavlovich@sportzentrale-2027
-DTSTAMP:20261210T115247Z
-LAST-MODIFIED:20261210T115247Z
-SEQUENCE:1
-DTSTART;VALUE=DATE:20261213
-SUMMARY:Alex Pereira – Sergei Pavlovich
-STATUS:TENTATIVE
-CATEGORIES:MMA,UFC
-DESCRIPTION:UFC\nKampftag nach deutscher Zeit. Individuelle Startzeit offen
- .\nGanztägige Anzeige · Uhrzeit offen\nDE: Übertragung nicht verifizier
- t\nTR: Übertragung nicht verifiziert\nGB: Übertragung nicht verifiziert\
- nUS: Übertragung nicht verifiziert
-URL:https://www.ufc.com/event/ufc-335
-LOCATION:T-Mobile Arena Las Vegas \, NV United States
-END:VEVENT
-BEGIN:VEVENT
-UID:ufc-335-angela-hill-shanelle-dyer@sportzentrale-2027
-DTSTAMP:20261210T115247Z
-LAST-MODIFIED:20261210T115247Z
-SEQUENCE:1
-DTSTART;VALUE=DATE:20261213
-SUMMARY:Angela Hill – Shanelle Dyer
-STATUS:TENTATIVE
-CATEGORIES:MMA,UFC
-DESCRIPTION:UFC\nKampftag nach deutscher Zeit. Individuelle Startzeit offen
- .\nGanztägige Anzeige · Uhrzeit offen\nDE: Übertragung nicht verifizier
- t\nTR: Übertragung nicht verifiziert\nGB: Übertragung nicht verifiziert\
- nUS: Übertragung nicht verifiziert
-URL:https://www.ufc.com/event/ufc-335
-LOCATION:T-Mobile Arena Las Vegas \, NV United States
-END:VEVENT
-BEGIN:VEVENT
-UID:ufc-335-brandon-moreno-charles-johnson@sportzentrale-2027
-DTSTAMP:20261210T115247Z
-LAST-MODIFIED:20261210T115247Z
-SEQUENCE:1
-DTSTART;VALUE=DATE:20261213
-SUMMARY:Brandon Moreno – Charles Johnson
-STATUS:TENTATIVE
-CATEGORIES:MMA,UFC
-DESCRIPTION:UFC\nKampftag nach deutscher Zeit. Individuelle Startzeit offen
- .\nGanztägige Anzeige · Uhrzeit offen\nDE: Übertragung nicht verifizier
- t\nTR: Übertragung nicht verifiziert\nGB: Übertragung nicht verifiziert\
- nUS: Übertragung nicht verifiziert
-URL:https://www.ufc.com/event/ufc-335
-LOCATION:T-Mobile Arena Las Vegas \, NV United States
-END:VEVENT
-BEGIN:VEVENT
-UID:ufc-335-charles-oliveira-diego-lopes@sportzentrale-2027
-DTSTAMP:20261210T115247Z
-LAST-MODIFIED:20261210T115247Z
-SEQUENCE:1
-DTSTART;VALUE=DATE:20261213
-SUMMARY:Charles Oliveira – Diego Lopes
-STATUS:TENTATIVE
-CATEGORIES:MMA,UFC
-DESCRIPTION:UFC\nKampftag nach deutscher Zeit. Individuelle Startzeit offen
- .\nGanztägige Anzeige · Uhrzeit offen\nDE: Übertragung nicht verifizier
- t\nTR: Übertragung nicht verifiziert\nGB: Übertragung nicht verifiziert\
- nUS: Übertragung nicht verifiziert
-URL:https://www.ufc.com/event/ufc-335
-LOCATION:T-Mobile Arena Las Vegas \, NV United States
-END:VEVENT
-BEGIN:VEVENT
-UID:ufc-335-chase-hooper-chris-padilla@sportzentrale-2027
-DTSTAMP:20261210T115247Z
-LAST-MODIFIED:20261210T115247Z
-SEQUENCE:1
-DTSTART;VALUE=DATE:20261213
-SUMMARY:Chase Hooper – Chris Padilla
-STATUS:TENTATIVE
-CATEGORIES:MMA,UFC
-DESCRIPTION:UFC\nKampftag nach deutscher Zeit. Individuelle Startzeit offen
- .\nGanztägige Anzeige · Uhrzeit offen\nDE: Übertragung nicht verifizier
- t\nTR: Übertragung nicht verifiziert\nGB: Übertragung nicht verifiziert\
- nUS: Übertragung nicht verifiziert
-URL:https://www.ufc.com/event/ufc-335
-LOCATION:T-Mobile Arena Las Vegas \, NV United States
-END:VEVENT
-BEGIN:VEVENT
-UID:ufc-335-chris-gutierrez-cody-haddon@sportzentrale-2027
-DTSTAMP:20261210T115247Z
-LAST-MODIFIED:20261210T115247Z
-SEQUENCE:1
-DTSTART;VALUE=DATE:20261213
-SUMMARY:Chris Gutierrez – Cody Haddon
-STATUS:TENTATIVE
-CATEGORIES:MMA,UFC
-DESCRIPTION:UFC\nKampftag nach deutscher Zeit. Individuelle Startzeit offen
- .\nGanztägige Anzeige · Uhrzeit offen\nDE: Übertragung nicht verifizier
- t\nTR: Übertragung nicht verifiziert\nGB: Übertragung nicht verifiziert\
- nUS: Übertragung nicht verifiziert
-URL:https://www.ufc.com/event/ufc-335
-LOCATION:T-Mobile Arena Las Vegas \, NV United States
-END:VEVENT
-BEGIN:VEVENT
-UID:ufc-335-christopher-ewert-damian-pinas@sportzentrale-2027
-DTSTAMP:20261210T115247Z
-LAST-MODIFIED:20261210T115247Z
-SEQUENCE:1
-DTSTART;VALUE=DATE:20261213
-SUMMARY:Damian Pinas – Chris Ewert
-STATUS:TENTATIVE
-CATEGORIES:MMA,UFC
-DESCRIPTION:UFC\nKampftag nach deutscher Zeit. Individuelle Startzeit offen
- .\nGanztägige Anzeige · Uhrzeit offen\nDE: Übertragung nicht verifizier
- t\nTR: Übertragung nicht verifiziert\nGB: Übertragung nicht verifiziert\
- nUS: Übertragung nicht verifiziert
-URL:https://www.ufc.com/event/ufc-335
-LOCATION:T-Mobile Arena Las Vegas \, NV United States
-END:VEVENT
-BEGIN:VEVENT
-UID:ufc-335-ethyn-ewing-kyler-phillips@sportzentrale-2027
-DTSTAMP:20261210T115247Z
-LAST-MODIFIED:20261210T115247Z
-SEQUENCE:1
-DTSTART;VALUE=DATE:20261213
-SUMMARY:Kyler Phillips – Ethyn Ewing
-STATUS:TENTATIVE
-CATEGORIES:MMA,UFC
-DESCRIPTION:UFC\nKampftag nach deutscher Zeit. Individuelle Startzeit offen
- .\nGanztägige Anzeige · Uhrzeit offen\nDE: Übertragung nicht verifizier
- t\nTR: Übertragung nicht verifiziert\nGB: Übertragung nicht verifiziert\
- nUS: Übertragung nicht verifiziert
-URL:https://www.ufc.com/event/ufc-335
-LOCATION:T-Mobile Arena Las Vegas \, NV United States
-END:VEVENT
-BEGIN:VEVENT
-UID:ufc-335-jacqueline-cavalcanti-michelle-montague@sportzentrale-2027
-DTSTAMP:20261210T115247Z
-LAST-MODIFIED:20261210T115247Z
-SEQUENCE:1
-DTSTART;VALUE=DATE:20261213
-SUMMARY:Jacqueline Cavalcanti – Michelle Montague
-STATUS:TENTATIVE
-CATEGORIES:MMA,UFC
-DESCRIPTION:UFC\nKampftag nach deutscher Zeit. Individuelle Startzeit offen
- .\nGanztägige Anzeige · Uhrzeit offen\nDE: Übertragung nicht verifizier
- t\nTR: Übertragung nicht verifiziert\nGB: Übertragung nicht verifiziert\
- nUS: Übertragung nicht verifiziert
-URL:https://www.ufc.com/event/ufc-335
-LOCATION:T-Mobile Arena Las Vegas \, NV United States
-END:VEVENT
-BEGIN:VEVENT
-UID:ufc-335-jared-gordon-king-green@sportzentrale-2027
-DTSTAMP:20261210T115247Z
-LAST-MODIFIED:20261210T115247Z
-SEQUENCE:1
-DTSTART;VALUE=DATE:20261213
-SUMMARY:King Green – Jared Gordon
-STATUS:TENTATIVE
-CATEGORIES:MMA,UFC
-DESCRIPTION:UFC\nKampftag nach deutscher Zeit. Individuelle Startzeit offen
- .\nGanztägige Anzeige · Uhrzeit offen\nDE: Übertragung nicht verifizier
- t\nTR: Übertragung nicht verifiziert\nGB: Übertragung nicht verifiziert\
- nUS: Übertragung nicht verifiziert
-URL:https://www.ufc.com/event/ufc-335
-LOCATION:T-Mobile Arena Las Vegas \, NV United States
-END:VEVENT
-BEGIN:VEVENT
-UID:ufc-335-john-yannis-malcolm-wellmaker@sportzentrale-2027
-DTSTAMP:20261210T115247Z
-LAST-MODIFIED:20261210T115247Z
-SEQUENCE:1
-DTSTART;VALUE=DATE:20261213
-SUMMARY:Malcolm Wellmaker – John Yannis
-STATUS:TENTATIVE
-CATEGORIES:MMA,UFC
-DESCRIPTION:UFC\nKampftag nach deutscher Zeit. Individuelle Startzeit offen
- .\nGanztägige Anzeige · Uhrzeit offen\nDE: Übertragung nicht verifizier
- t\nTR: Übertragung nicht verifiziert\nGB: Übertragung nicht verifiziert\
- nUS: Übertragung nicht verifiziert
-URL:https://www.ufc.com/event/ufc-335
-LOCATION:T-Mobile Arena Las Vegas \, NV United States
-END:VEVENT
-BEGIN:VEVENT
-UID:ufc-335-junior-tafa-quentin-pasley@sportzentrale-2027
-DTSTAMP:20261210T121622Z
-LAST-MODIFIED:20261210T121622Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20261213
-SUMMARY:Quentin Pasley – Junior Tafa
-STATUS:TENTATIVE
-CATEGORIES:MMA,UFC
-DESCRIPTION:UFC\nKampftag nach deutscher Zeit. Individuelle Startzeit offen
- .\nGanztägige Anzeige · Uhrzeit offen\nDE: Übertragung nicht verifizier
- t\nTR: Übertragung nicht verifiziert\nGB: Übertragung nicht verifiziert\
- nUS: Übertragung nicht verifiziert
-URL:https://www.ufc.com/event/ufc-335
-LOCATION:T-Mobile Arena Las Vegas \, NV United States
-END:VEVENT
-BEGIN:VEVENT
-UID:ufc-335-nilson-rojas-roque-conceicao@sportzentrale-2027
-DTSTAMP:20261210T115247Z
-LAST-MODIFIED:20261210T115247Z
-SEQUENCE:1
-DTSTART;VALUE=DATE:20261213
-SUMMARY:Roque Conceição – Nilson Rojas
-STATUS:TENTATIVE
-CATEGORIES:MMA,UFC
-DESCRIPTION:UFC\nKampftag nach deutscher Zeit. Individuelle Startzeit offen
- .\nGanztägige Anzeige · Uhrzeit offen\nDE: Übertragung nicht verifizier
- t\nTR: Übertragung nicht verifiziert\nGB: Übertragung nicht verifiziert\
- nUS: Übertragung nicht verifiziert
-URL:https://www.ufc.com/event/ufc-335
-LOCATION:T-Mobile Arena Las Vegas \, NV United States
-END:VEVENT
-BEGIN:VEVENT
-UID:ufc-335-quentin-pasley-shiyunia-tafua@sportzentrale-2027
-DTSTAMP:20261210T115247Z
-LAST-MODIFIED:20261210T115247Z
-SEQUENCE:1
-DTSTART;VALUE=DATE:20261213
-SUMMARY:Quentin Pasley – Junior Tafa
-STATUS:TENTATIVE
-CATEGORIES:MMA,UFC
-DESCRIPTION:UFC\nKampftag nach deutscher Zeit. Individuelle Startzeit offen
- .\nGanztägige Anzeige · Uhrzeit offen\nDE: Übertragung nicht verifizier
- t\nTR: Übertragung nicht verifiziert\nGB: Übertragung nicht verifiziert\
- nUS: Übertragung nicht verifiziert
-URL:https://www.ufc.com/event/ufc-335
-LOCATION:T-Mobile Arena Las Vegas \, NV United States
-END:VEVENT
-BEGIN:VEVENT
 UID:wa-7181228@sportzentrale-2027
 DTSTAMP:20261210T115045Z
 LAST-MODIFIED:20261210T115045Z
@@ -570,32 +331,24 @@ URL:https://worldathletics.org/competition/calendar-results?startDate=2026-
 LOCATION:Pune (IND)
 END:VEVENT
 BEGIN:VEVENT
-UID:ufc-335-prelims@sportzentrale-2027
-DTSTAMP:20261210T115247Z
-LAST-MODIFIED:20261210T115247Z
-SEQUENCE:1
-DTSTART:20261213T000000Z
-SUMMARY:Oliveira vs Lopes · Prelims
-STATUS:CONFIRMED
-CATEGORIES:MMA,UFC
-DESCRIPTION:UFC\nPrelims\nBerlin: 13.12.2026 01:00 CET\nDE: Übertragung ni
- cht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragung nich
- t verifiziert\nUS: Übertragung nicht verifiziert
-URL:https://www.ufc.com/event/ufc-335
-LOCATION:T-Mobile Arena Las Vegas \, NV United States
-END:VEVENT
-BEGIN:VEVENT
 UID:ufc-335-main@sportzentrale-2027
-DTSTAMP:20261210T115247Z
-LAST-MODIFIED:20261210T115247Z
-SEQUENCE:1
+DTSTAMP:20261210T123151Z
+LAST-MODIFIED:20261210T123151Z
+SEQUENCE:2
 DTSTART:20261213T020000Z
 SUMMARY:Oliveira vs Lopes · Main Card
 STATUS:CONFIRMED
 CATEGORIES:MMA,UFC
-DESCRIPTION:UFC\nMain Card\nBerlin: 13.12.2026 03:00 CET\nDE: Übertragung 
- nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragung ni
- cht verifiziert\nUS: Übertragung nicht verifiziert
+DESCRIPTION:UFC\nMain Card\nKampfprogramm (Einzelkampfzeiten offen):\nEarly
+  Prelims: 12.12. 23:00\nAlex Pereira – Sergei Pavlovich\nAngela Hill –
+  Shanelle Dyer\nBrandon Moreno – Charles Johnson\nCharles Oliveira – D
+ iego Lopes\nChase Hooper – Chris Padilla\nChris Gutierrez – Cody Haddo
+ n\nDamian Pinas – Chris Ewert\nKyler Phillips – Ethyn Ewing\nJacquelin
+ e Cavalcanti – Michelle Montague\nKing Green – Jared Gordon\nMalcolm W
+ ellmaker – John Yannis\nQuentin Pasley – Junior Tafa\nRoque Conceiçã
+ o – Nilson Rojas\nPrelims: 13.12. 01:00\nBerlin: 13.12.2026 03:00 CET\nD
+ E: Übertragung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB:
+  Übertragung nicht verifiziert\nUS: Übertragung nicht verifiziert
 URL:https://www.ufc.com/event/ufc-335
 LOCATION:T-Mobile Arena Las Vegas \, NV United States
 END:VEVENT
@@ -1289,21 +1042,6 @@ URL:https://www.fiaformulae.com/en/news/races/season-13-calendar-where-will
 LOCATION:Autódromo Hermanos Rodríguez
 END:VEVENT
 BEGIN:VEVENT
-UID:ufc-fight-night-january-16-2027-prelims@sportzentrale-2027
-DTSTAMP:20261210T115247Z
-LAST-MODIFIED:20261210T115247Z
-SEQUENCE:1
-DTSTART:20270116T220000Z
-SUMMARY:Rodriguez vs Garcia · Prelims
-STATUS:CONFIRMED
-CATEGORIES:MMA,UFC
-DESCRIPTION:UFC\nPrelims\nBerlin: 16.01.2027 23:00 CET\nDE: Übertragung ni
- cht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragung nich
- t verifiziert\nUS: Übertragung nicht verifiziert
-URL:https://www.ufc.com/event/ufc-fight-night-january-16-2027
-LOCATION:American Airlines Center Dallas \, TX United States
-END:VEVENT
-BEGIN:VEVENT
 UID:barca-liga-20@sportzentrale-2027
 DTSTAMP:20261210T115247Z
 LAST-MODIFIED:20261210T115247Z
@@ -1348,278 +1086,6 @@ DESCRIPTION:Süper Lig\n17\nGanztägige Anzeige · Uhrzeit offen\nDE: Über
  tragung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertr
  agung nicht verifiziert\nUS: Übertragung nicht verifiziert
 URL:https://www.tff.org/Default.aspx?pageId=29&macId=317928
-END:VEVENT
-BEGIN:VEVENT
-UID:ufc-fight-night-january-16-2027-alden-coria-michael-aljarouj@sportzentr
- ale-2027
-DTSTAMP:20261210T115247Z
-LAST-MODIFIED:20261210T115247Z
-SEQUENCE:1
-DTSTART;VALUE=DATE:20270117
-SUMMARY:Alden Coria – Michael Aljarouj
-STATUS:TENTATIVE
-CATEGORIES:MMA,UFC
-DESCRIPTION:UFC\nKampftag nach deutscher Zeit. Individuelle Startzeit offen
- .\nGanztägige Anzeige · Uhrzeit offen\nDE: Übertragung nicht verifizier
- t\nTR: Übertragung nicht verifiziert\nGB: Übertragung nicht verifiziert\
- nUS: Übertragung nicht verifiziert
-URL:https://www.ufc.com/event/ufc-fight-night-january-16-2027
-LOCATION:American Airlines Center Dallas \, TX United States
-END:VEVENT
-BEGIN:VEVENT
-UID:ufc-fight-night-january-16-2027-bruno-korea-0-ignacio-bahamondes@sportz
- entrale-2027
-DTSTAMP:20261210T115247Z
-LAST-MODIFIED:20261210T115247Z
-SEQUENCE:1
-DTSTART;VALUE=DATE:20270117
-SUMMARY:Chidi Njokuani – Ignacio Bahamondes
-STATUS:TENTATIVE
-CATEGORIES:MMA,UFC
-DESCRIPTION:UFC\nKampftag nach deutscher Zeit. Individuelle Startzeit offen
- .\nGanztägige Anzeige · Uhrzeit offen\nDE: Übertragung nicht verifizier
- t\nTR: Übertragung nicht verifiziert\nGB: Übertragung nicht verifiziert\
- nUS: Übertragung nicht verifiziert
-URL:https://www.ufc.com/event/ufc-fight-night-january-16-2027
-LOCATION:American Airlines Center Dallas \, TX United States
-END:VEVENT
-BEGIN:VEVENT
-UID:ufc-fight-night-january-16-2027-chidi-njokuani-ignacio-bahamondes@sport
- zentrale-2027
-DTSTAMP:20261210T121622Z
-LAST-MODIFIED:20261210T121622Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20270117
-SUMMARY:Chidi Njokuani – Ignacio Bahamondes
-STATUS:TENTATIVE
-CATEGORIES:MMA,UFC
-DESCRIPTION:UFC\nKampftag nach deutscher Zeit. Individuelle Startzeit offen
- .\nGanztägige Anzeige · Uhrzeit offen\nDE: Übertragung nicht verifizier
- t\nTR: Übertragung nicht verifiziert\nGB: Übertragung nicht verifiziert\
- nUS: Übertragung nicht verifiziert
-URL:https://www.ufc.com/event/ufc-fight-night-january-16-2027
-LOCATION:American Airlines Center Dallas \, TX United States
-END:VEVENT
-BEGIN:VEVENT
-UID:ufc-fight-night-january-16-2027-chris-curtis-geoff-neal@sportzentrale-2
- 027
-DTSTAMP:20261210T115247Z
-LAST-MODIFIED:20261210T115247Z
-SEQUENCE:1
-DTSTART;VALUE=DATE:20270117
-SUMMARY:Geoff Neal – Chris Curtis
-STATUS:TENTATIVE
-CATEGORIES:MMA,UFC
-DESCRIPTION:UFC\nKampftag nach deutscher Zeit. Individuelle Startzeit offen
- .\nGanztägige Anzeige · Uhrzeit offen\nDE: Übertragung nicht verifizier
- t\nTR: Übertragung nicht verifiziert\nGB: Übertragung nicht verifiziert\
- nUS: Übertragung nicht verifiziert
-URL:https://www.ufc.com/event/ufc-fight-night-january-16-2027
-LOCATION:American Airlines Center Dallas \, TX United States
-END:VEVENT
-BEGIN:VEVENT
-UID:ufc-fight-night-january-16-2027-daniel-rodriguez-roberto-soldic@sportze
- ntrale-2027
-DTSTAMP:20261210T115247Z
-LAST-MODIFIED:20261210T115247Z
-SEQUENCE:1
-DTSTART;VALUE=DATE:20270117
-SUMMARY:Daniel Rodriguez – Roberto Soldić
-STATUS:TENTATIVE
-CATEGORIES:MMA,UFC
-DESCRIPTION:UFC\nKampftag nach deutscher Zeit. Individuelle Startzeit offen
- .\nGanztägige Anzeige · Uhrzeit offen\nDE: Übertragung nicht verifizier
- t\nTR: Übertragung nicht verifiziert\nGB: Übertragung nicht verifiziert\
- nUS: Übertragung nicht verifiziert
-URL:https://www.ufc.com/event/ufc-fight-night-january-16-2027
-LOCATION:American Airlines Center Dallas \, TX United States
-END:VEVENT
-BEGIN:VEVENT
-UID:ufc-fight-night-january-16-2027-diego-ferreira-marquel-mederos@sportzen
- trale-2027
-DTSTAMP:20261210T115247Z
-LAST-MODIFIED:20261210T115247Z
-SEQUENCE:1
-DTSTART;VALUE=DATE:20270117
-SUMMARY:Diego Ferreira – MarQuel Mederos
-STATUS:TENTATIVE
-CATEGORIES:MMA,UFC
-DESCRIPTION:UFC\nKampftag nach deutscher Zeit. Individuelle Startzeit offen
- .\nGanztägige Anzeige · Uhrzeit offen\nDE: Übertragung nicht verifizier
- t\nTR: Übertragung nicht verifiziert\nGB: Übertragung nicht verifiziert\
- nUS: Übertragung nicht verifiziert
-URL:https://www.ufc.com/event/ufc-fight-night-january-16-2027
-LOCATION:American Airlines Center Dallas \, TX United States
-END:VEVENT
-BEGIN:VEVENT
-UID:ufc-fight-night-january-16-2027-elisha-ellison-kennedy-nzechukwu@sportz
- entrale-2027
-DTSTAMP:20261210T115247Z
-LAST-MODIFIED:20261210T115247Z
-SEQUENCE:1
-DTSTART;VALUE=DATE:20270117
-SUMMARY:Kennedy Nzechukwu – Elisha Ellison
-STATUS:TENTATIVE
-CATEGORIES:MMA,UFC
-DESCRIPTION:UFC\nKampftag nach deutscher Zeit. Individuelle Startzeit offen
- .\nGanztägige Anzeige · Uhrzeit offen\nDE: Übertragung nicht verifizier
- t\nTR: Übertragung nicht verifiziert\nGB: Übertragung nicht verifiziert\
- nUS: Übertragung nicht verifiziert
-URL:https://www.ufc.com/event/ufc-fight-night-january-16-2027
-LOCATION:American Airlines Center Dallas \, TX United States
-END:VEVENT
-BEGIN:VEVENT
-UID:ufc-fight-night-january-16-2027-gilbert-urbina-robert-valentin-frey@spo
- rtzentrale-2027
-DTSTAMP:20261210T121622Z
-LAST-MODIFIED:20261210T121622Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20270117
-SUMMARY:Gilbert Urbina – Robert Valentin
-STATUS:TENTATIVE
-CATEGORIES:MMA,UFC
-DESCRIPTION:UFC\nKampftag nach deutscher Zeit. Individuelle Startzeit offen
- .\nGanztägige Anzeige · Uhrzeit offen\nDE: Übertragung nicht verifizier
- t\nTR: Übertragung nicht verifiziert\nGB: Übertragung nicht verifiziert\
- nUS: Übertragung nicht verifiziert
-URL:https://www.ufc.com/event/ufc-fight-night-january-16-2027
-LOCATION:American Airlines Center Dallas \, TX United States
-END:VEVENT
-BEGIN:VEVENT
-UID:ufc-fight-night-january-16-2027-gokhan-saricam-steven-asplund@sportzent
- rale-2027
-DTSTAMP:20261210T115247Z
-LAST-MODIFIED:20261210T115247Z
-SEQUENCE:1
-DTSTART;VALUE=DATE:20270117
-SUMMARY:Steven Asplund – Gokhan Saricam
-STATUS:TENTATIVE
-CATEGORIES:MMA,UFC
-DESCRIPTION:UFC\nKampftag nach deutscher Zeit. Individuelle Startzeit offen
- .\nGanztägige Anzeige · Uhrzeit offen\nDE: Übertragung nicht verifizier
- t\nTR: Übertragung nicht verifiziert\nGB: Übertragung nicht verifiziert\
- nUS: Übertragung nicht verifiziert
-URL:https://www.ufc.com/event/ufc-fight-night-january-16-2027
-LOCATION:American Airlines Center Dallas \, TX United States
-END:VEVENT
-BEGIN:VEVENT
-UID:ufc-fight-night-january-16-2027-john-garza-toshiomi-kazama@sportzentral
- e-2027
-DTSTAMP:20261210T115247Z
-LAST-MODIFIED:20261210T115247Z
-SEQUENCE:1
-DTSTART;VALUE=DATE:20270117
-SUMMARY:John Garza – Toshiomi Kazama
-STATUS:TENTATIVE
-CATEGORIES:MMA,UFC
-DESCRIPTION:UFC\nKampftag nach deutscher Zeit. Individuelle Startzeit offen
- .\nGanztägige Anzeige · Uhrzeit offen\nDE: Übertragung nicht verifizier
- t\nTR: Übertragung nicht verifiziert\nGB: Übertragung nicht verifiziert\
- nUS: Übertragung nicht verifiziert
-URL:https://www.ufc.com/event/ufc-fight-night-january-16-2027
-LOCATION:American Airlines Center Dallas \, TX United States
-END:VEVENT
-BEGIN:VEVENT
-UID:ufc-fight-night-january-16-2027-karolina-kowalkiewicz-sam-hughes@sportz
- entrale-2027
-DTSTAMP:20261210T121622Z
-LAST-MODIFIED:20261210T121622Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20270117
-SUMMARY:Sam Hughes – Karolina Kowalkiewicz
-STATUS:TENTATIVE
-CATEGORIES:MMA,UFC
-DESCRIPTION:UFC\nKampftag nach deutscher Zeit. Individuelle Startzeit offen
- .\nGanztägige Anzeige · Uhrzeit offen\nDE: Übertragung nicht verifizier
- t\nTR: Übertragung nicht verifiziert\nGB: Übertragung nicht verifiziert\
- nUS: Übertragung nicht verifiziert
-URL:https://www.ufc.com/event/ufc-fight-night-january-16-2027
-LOCATION:American Airlines Center Dallas \, TX United States
-END:VEVENT
-BEGIN:VEVENT
-UID:ufc-fight-night-january-16-2027-karolina-kowalkiewicz-samu-hiyusu@sport
- zentrale-2027
-DTSTAMP:20261210T115247Z
-LAST-MODIFIED:20261210T115247Z
-SEQUENCE:1
-DTSTART;VALUE=DATE:20270117
-SUMMARY:Sam Hughes – Karolina Kowalkiewicz
-STATUS:TENTATIVE
-CATEGORIES:MMA,UFC
-DESCRIPTION:UFC\nKampftag nach deutscher Zeit. Individuelle Startzeit offen
- .\nGanztägige Anzeige · Uhrzeit offen\nDE: Übertragung nicht verifizier
- t\nTR: Übertragung nicht verifiziert\nGB: Übertragung nicht verifiziert\
- nUS: Übertragung nicht verifiziert
-URL:https://www.ufc.com/event/ufc-fight-night-january-16-2027
-LOCATION:American Airlines Center Dallas \, TX United States
-END:VEVENT
-BEGIN:VEVENT
-UID:ufc-fight-night-january-16-2027-kiruhato-uruhina-robert-valentin-frey@s
- portzentrale-2027
-DTSTAMP:20261210T115247Z
-LAST-MODIFIED:20261210T115247Z
-SEQUENCE:1
-DTSTART;VALUE=DATE:20270117
-SUMMARY:Gilbert Urbina – Robert Valentin
-STATUS:TENTATIVE
-CATEGORIES:MMA,UFC
-DESCRIPTION:UFC\nKampftag nach deutscher Zeit. Individuelle Startzeit offen
- .\nGanztägige Anzeige · Uhrzeit offen\nDE: Übertragung nicht verifizier
- t\nTR: Übertragung nicht verifiziert\nGB: Übertragung nicht verifiziert\
- nUS: Übertragung nicht verifiziert
-URL:https://www.ufc.com/event/ufc-fight-night-january-16-2027
-LOCATION:American Airlines Center Dallas \, TX United States
-END:VEVENT
-BEGIN:VEVENT
-UID:ufc-fight-night-january-16-2027-louie-sutherland-ryan-spann@sportzentra
- le-2027
-DTSTAMP:20261210T115247Z
-LAST-MODIFIED:20261210T115247Z
-SEQUENCE:1
-DTSTART;VALUE=DATE:20270117
-SUMMARY:Ryan Spann – Louie Sutherland
-STATUS:TENTATIVE
-CATEGORIES:MMA,UFC
-DESCRIPTION:UFC\nKampftag nach deutscher Zeit. Individuelle Startzeit offen
- .\nGanztägige Anzeige · Uhrzeit offen\nDE: Übertragung nicht verifizier
- t\nTR: Übertragung nicht verifiziert\nGB: Übertragung nicht verifiziert\
- nUS: Übertragung nicht verifiziert
-URL:https://www.ufc.com/event/ufc-fight-night-january-16-2027
-LOCATION:American Airlines Center Dallas \, TX United States
-END:VEVENT
-BEGIN:VEVENT
-UID:ufc-fight-night-january-16-2027-magomed-zaynukov-piero-guaylupo@sportze
- ntrale-2027
-DTSTAMP:20261210T115247Z
-LAST-MODIFIED:20261210T115247Z
-SEQUENCE:1
-DTSTART;VALUE=DATE:20270117
-SUMMARY:Magomed Zaynukov – Piero Guaylupo
-STATUS:TENTATIVE
-CATEGORIES:MMA,UFC
-DESCRIPTION:UFC\nKampftag nach deutscher Zeit. Individuelle Startzeit offen
- .\nGanztägige Anzeige · Uhrzeit offen\nDE: Übertragung nicht verifizier
- t\nTR: Übertragung nicht verifiziert\nGB: Übertragung nicht verifiziert\
- nUS: Übertragung nicht verifiziert
-URL:https://www.ufc.com/event/ufc-fight-night-january-16-2027
-LOCATION:American Airlines Center Dallas \, TX United States
-END:VEVENT
-BEGIN:VEVENT
-UID:ufc-fight-night-january-16-2027-steve-garcia-yair-rodriguez@sportzentra
- le-2027
-DTSTAMP:20261210T115247Z
-LAST-MODIFIED:20261210T115247Z
-SEQUENCE:1
-DTSTART;VALUE=DATE:20270117
-SUMMARY:Yair Rodriguez – Steve Garcia
-STATUS:TENTATIVE
-CATEGORIES:MMA,UFC
-DESCRIPTION:UFC\nKampftag nach deutscher Zeit. Individuelle Startzeit offen
- .\nGanztägige Anzeige · Uhrzeit offen\nDE: Übertragung nicht verifizier
- t\nTR: Übertragung nicht verifiziert\nGB: Übertragung nicht verifiziert\
- nUS: Übertragung nicht verifiziert
-URL:https://www.ufc.com/event/ufc-fight-night-january-16-2027
-LOCATION:American Airlines Center Dallas \, TX United States
 END:VEVENT
 BEGIN:VEVENT
 UID:wa-7244492@sportzentrale-2027
@@ -1731,16 +1197,23 @@ LOCATION:Hong Kong (HKG)
 END:VEVENT
 BEGIN:VEVENT
 UID:ufc-fight-night-january-16-2027-main@sportzentrale-2027
-DTSTAMP:20261210T115247Z
-LAST-MODIFIED:20261210T115247Z
-SEQUENCE:1
+DTSTAMP:20261210T123151Z
+LAST-MODIFIED:20261210T123151Z
+SEQUENCE:2
 DTSTART:20270117T010000Z
 SUMMARY:Rodriguez vs Garcia · Main Card
 STATUS:CONFIRMED
 CATEGORIES:MMA,UFC
-DESCRIPTION:UFC\nMain Card\nBerlin: 17.01.2027 02:00 CET\nDE: Übertragung 
- nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragung ni
- cht verifiziert\nUS: Übertragung nicht verifiziert
+DESCRIPTION:UFC\nMain Card\nKampfprogramm (Einzelkampfzeiten offen):\nPreli
+ ms: 16.01. 23:00\nAlden Coria – Michael Aljarouj\nChidi Njokuani – Ign
+ acio Bahamondes\nGeoff Neal – Chris Curtis\nDaniel Rodriguez – Roberto
+  Soldić\nDiego Ferreira – MarQuel Mederos\nKennedy Nzechukwu – Elisha
+  Ellison\nGilbert Urbina – Robert Valentin\nSteven Asplund – Gokhan Sa
+ ricam\nJohn Garza – Toshiomi Kazama\nSam Hughes – Karolina Kowalkiewic
+ z\nRyan Spann – Louie Sutherland\nMagomed Zaynukov – Piero Guaylupo\nY
+ air Rodriguez – Steve Garcia\nBerlin: 17.01.2027 02:00 CET\nDE: Übertra
+ gung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragu
+ ng nicht verifiziert\nUS: Übertragung nicht verifiziert
 URL:https://www.ufc.com/event/ufc-fight-night-january-16-2027
 LOCATION:American Airlines Center Dallas \, TX United States
 END:VEVENT
@@ -2315,21 +1788,6 @@ URL:https://worldathletics.org/competition/calendar-results?startDate=2027-
 LOCATION:ARV Ilion\, Zoetermeer (NED)
 END:VEVENT
 BEGIN:VEVENT
-UID:ufc-fight-night-january-23-2027-prelims@sportzentrale-2027
-DTSTAMP:20261210T115247Z
-LAST-MODIFIED:20261210T115247Z
-SEQUENCE:1
-DTSTART:20270123T220000Z
-SUMMARY:Brady vs Bonfim · Prelims
-STATUS:CONFIRMED
-CATEGORIES:MMA,UFC
-DESCRIPTION:UFC\nPrelims\nBerlin: 23.01.2027 23:00 CET\nDE: Übertragung ni
- cht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragung nich
- t verifiziert\nUS: Übertragung nicht verifiziert
-URL:https://www.ufc.com/event/ufc-fight-night-january-23-2027
-LOCATION:Meta APEX Las Vegas \, NV United States
-END:VEVENT
-BEGIN:VEVENT
 UID:barca-liga-21@sportzentrale-2027
 DTSTAMP:20261210T115247Z
 LAST-MODIFIED:20261210T115247Z
@@ -2376,193 +1834,6 @@ DESCRIPTION:Süper Lig\n18\nGanztägige Anzeige · Uhrzeit offen\nDE: Über
 URL:https://www.tff.org/Default.aspx?pageId=29&macId=317943
 END:VEVENT
 BEGIN:VEVENT
-UID:ufc-fight-night-january-23-2027-anna-melisano-marina-spasic@sportzentra
- le-2027
-DTSTAMP:20261210T115247Z
-LAST-MODIFIED:20261210T115247Z
-SEQUENCE:1
-DTSTART;VALUE=DATE:20270124
-SUMMARY:Anna Melisano – Marina Spasić
-STATUS:TENTATIVE
-CATEGORIES:MMA,UFC
-DESCRIPTION:UFC\nKampftag nach deutscher Zeit. Individuelle Startzeit offen
- .\nGanztägige Anzeige · Uhrzeit offen\nDE: Übertragung nicht verifizier
- t\nTR: Übertragung nicht verifiziert\nGB: Übertragung nicht verifiziert\
- nUS: Übertragung nicht verifiziert
-URL:https://www.ufc.com/event/ufc-fight-night-january-23-2027
-LOCATION:Meta APEX Las Vegas \, NV United States
-END:VEVENT
-BEGIN:VEVENT
-UID:ufc-fight-night-january-23-2027-azamat-bekoev-eric-mcconico@sportzentra
- le-2027
-DTSTAMP:20261210T115247Z
-LAST-MODIFIED:20261210T115247Z
-SEQUENCE:1
-DTSTART;VALUE=DATE:20270124
-SUMMARY:Azamat Bekoev – Eric McConico
-STATUS:TENTATIVE
-CATEGORIES:MMA,UFC
-DESCRIPTION:UFC\nKampftag nach deutscher Zeit. Individuelle Startzeit offen
- .\nGanztägige Anzeige · Uhrzeit offen\nDE: Übertragung nicht verifizier
- t\nTR: Übertragung nicht verifiziert\nGB: Übertragung nicht verifiziert\
- nUS: Übertragung nicht verifiziert
-URL:https://www.ufc.com/event/ufc-fight-night-january-23-2027
-LOCATION:Meta APEX Las Vegas \, NV United States
-END:VEVENT
-BEGIN:VEVENT
-UID:ufc-fight-night-january-23-2027-christopher-alvidrez-ty-miller@sportzen
- trale-2027
-DTSTAMP:20261210T115247Z
-LAST-MODIFIED:20261210T115247Z
-SEQUENCE:1
-DTSTART;VALUE=DATE:20270124
-SUMMARY:Ty Miller – Christopher Alvidrez
-STATUS:TENTATIVE
-CATEGORIES:MMA,UFC
-DESCRIPTION:UFC\nKampftag nach deutscher Zeit. Individuelle Startzeit offen
- .\nGanztägige Anzeige · Uhrzeit offen\nDE: Übertragung nicht verifizier
- t\nTR: Übertragung nicht verifiziert\nGB: Übertragung nicht verifiziert\
- nUS: Übertragung nicht verifiziert
-URL:https://www.ufc.com/event/ufc-fight-night-january-23-2027
-LOCATION:Meta APEX Las Vegas \, NV United States
-END:VEVENT
-BEGIN:VEVENT
-UID:ufc-fight-night-january-23-2027-daniil-donchenko-neil-magny@sportzentra
- le-2027
-DTSTAMP:20261210T115247Z
-LAST-MODIFIED:20261210T115247Z
-SEQUENCE:1
-DTSTART;VALUE=DATE:20270124
-SUMMARY:Neil Magny – Daniil Donchenko
-STATUS:TENTATIVE
-CATEGORIES:MMA,UFC
-DESCRIPTION:UFC\nKampftag nach deutscher Zeit. Individuelle Startzeit offen
- .\nGanztägige Anzeige · Uhrzeit offen\nDE: Übertragung nicht verifizier
- t\nTR: Übertragung nicht verifiziert\nGB: Übertragung nicht verifiziert\
- nUS: Übertragung nicht verifiziert
-URL:https://www.ufc.com/event/ufc-fight-night-january-23-2027
-LOCATION:Meta APEX Las Vegas \, NV United States
-END:VEVENT
-BEGIN:VEVENT
-UID:ufc-fight-night-january-23-2027-ezra-elliot-yadier-del-valle@sportzentr
- ale-2027
-DTSTAMP:20261210T115247Z
-LAST-MODIFIED:20261210T115247Z
-SEQUENCE:1
-DTSTART;VALUE=DATE:20270124
-SUMMARY:Yadier del Valle – Ezra Elliot
-STATUS:TENTATIVE
-CATEGORIES:MMA,UFC
-DESCRIPTION:UFC\nKampftag nach deutscher Zeit. Individuelle Startzeit offen
- .\nGanztägige Anzeige · Uhrzeit offen\nDE: Übertragung nicht verifizier
- t\nTR: Übertragung nicht verifiziert\nGB: Übertragung nicht verifiziert\
- nUS: Übertragung nicht verifiziert
-URL:https://www.ufc.com/event/ufc-fight-night-january-23-2027
-LOCATION:Meta APEX Las Vegas \, NV United States
-END:VEVENT
-BEGIN:VEVENT
-UID:ufc-fight-night-january-23-2027-gabriel-bonfim-sean-brady@sportzentrale
- -2027
-DTSTAMP:20261210T115247Z
-LAST-MODIFIED:20261210T115247Z
-SEQUENCE:1
-DTSTART;VALUE=DATE:20270124
-SUMMARY:Sean Brady – Gabriel Bonfim
-STATUS:TENTATIVE
-CATEGORIES:MMA,UFC
-DESCRIPTION:UFC\nKampftag nach deutscher Zeit. Individuelle Startzeit offen
- .\nGanztägige Anzeige · Uhrzeit offen\nDE: Übertragung nicht verifizier
- t\nTR: Übertragung nicht verifiziert\nGB: Übertragung nicht verifiziert\
- nUS: Übertragung nicht verifiziert
-URL:https://www.ufc.com/event/ufc-fight-night-january-23-2027
-LOCATION:Meta APEX Las Vegas \, NV United States
-END:VEVENT
-BEGIN:VEVENT
-UID:ufc-fight-night-january-23-2027-jamall-emmers-ramiro-jimenez@sportzentr
- ale-2027
-DTSTAMP:20261210T115247Z
-LAST-MODIFIED:20261210T115247Z
-SEQUENCE:1
-DTSTART;VALUE=DATE:20270124
-SUMMARY:Jamall Emmers – Ramiro Jimenez
-STATUS:TENTATIVE
-CATEGORIES:MMA,UFC
-DESCRIPTION:UFC\nKampftag nach deutscher Zeit. Individuelle Startzeit offen
- .\nGanztägige Anzeige · Uhrzeit offen\nDE: Übertragung nicht verifizier
- t\nTR: Übertragung nicht verifiziert\nGB: Übertragung nicht verifiziert\
- nUS: Übertragung nicht verifiziert
-URL:https://www.ufc.com/event/ufc-fight-night-january-23-2027
-LOCATION:Meta APEX Las Vegas \, NV United States
-END:VEVENT
-BEGIN:VEVENT
-UID:ufc-fight-night-january-23-2027-melissa-mullins-smilla-sundell@sportzen
- trale-2027
-DTSTAMP:20261210T115247Z
-LAST-MODIFIED:20261210T115247Z
-SEQUENCE:1
-DTSTART;VALUE=DATE:20270124
-SUMMARY:Smilla Sundell – Melissa Mullins
-STATUS:TENTATIVE
-CATEGORIES:MMA,UFC
-DESCRIPTION:UFC\nKampftag nach deutscher Zeit. Individuelle Startzeit offen
- .\nGanztägige Anzeige · Uhrzeit offen\nDE: Übertragung nicht verifizier
- t\nTR: Übertragung nicht verifiziert\nGB: Übertragung nicht verifiziert\
- nUS: Übertragung nicht verifiziert
-URL:https://www.ufc.com/event/ufc-fight-night-january-23-2027
-LOCATION:Meta APEX Las Vegas \, NV United States
-END:VEVENT
-BEGIN:VEVENT
-UID:ufc-fight-night-january-23-2027-nick-klein-trent-miller@sportzentrale-2
- 027
-DTSTAMP:20261210T115247Z
-LAST-MODIFIED:20261210T115247Z
-SEQUENCE:1
-DTSTART;VALUE=DATE:20270124
-SUMMARY:Trent Miller – Nick Klein
-STATUS:TENTATIVE
-CATEGORIES:MMA,UFC
-DESCRIPTION:UFC\nKampftag nach deutscher Zeit. Individuelle Startzeit offen
- .\nGanztägige Anzeige · Uhrzeit offen\nDE: Übertragung nicht verifizier
- t\nTR: Übertragung nicht verifiziert\nGB: Übertragung nicht verifiziert\
- nUS: Übertragung nicht verifiziert
-URL:https://www.ufc.com/event/ufc-fight-night-january-23-2027
-LOCATION:Meta APEX Las Vegas \, NV United States
-END:VEVENT
-BEGIN:VEVENT
-UID:ufc-fight-night-january-23-2027-pat-sabatini-vinicius-oliveira@sportzen
- trale-2027
-DTSTAMP:20261210T115247Z
-LAST-MODIFIED:20261210T115247Z
-SEQUENCE:1
-DTSTART;VALUE=DATE:20270124
-SUMMARY:Pat Sabatini – Vinicius Oliveira
-STATUS:TENTATIVE
-CATEGORIES:MMA,UFC
-DESCRIPTION:UFC\nKampftag nach deutscher Zeit. Individuelle Startzeit offen
- .\nGanztägige Anzeige · Uhrzeit offen\nDE: Übertragung nicht verifizier
- t\nTR: Übertragung nicht verifiziert\nGB: Übertragung nicht verifiziert\
- nUS: Übertragung nicht verifiziert
-URL:https://www.ufc.com/event/ufc-fight-night-january-23-2027
-LOCATION:Meta APEX Las Vegas \, NV United States
-END:VEVENT
-BEGIN:VEVENT
-UID:ufc-fight-night-january-23-2027-ramon-taveras-roman-puga@sportzentrale-
- 2027
-DTSTAMP:20261210T115247Z
-LAST-MODIFIED:20261210T115247Z
-SEQUENCE:1
-DTSTART;VALUE=DATE:20270124
-SUMMARY:Ramon Taveras – Roman Puga
-STATUS:TENTATIVE
-CATEGORIES:MMA,UFC
-DESCRIPTION:UFC\nKampftag nach deutscher Zeit. Individuelle Startzeit offen
- .\nGanztägige Anzeige · Uhrzeit offen\nDE: Übertragung nicht verifizier
- t\nTR: Übertragung nicht verifiziert\nGB: Übertragung nicht verifiziert\
- nUS: Übertragung nicht verifiziert
-URL:https://www.ufc.com/event/ufc-fight-night-january-23-2027
-LOCATION:Meta APEX Las Vegas \, NV United States
-END:VEVENT
-BEGIN:VEVENT
 UID:wa-7249897@sportzentrale-2027
 DTSTAMP:20261210T115247Z
 LAST-MODIFIED:20261210T115247Z
@@ -2582,16 +1853,22 @@ LOCATION:Santa Pola (ESP)
 END:VEVENT
 BEGIN:VEVENT
 UID:ufc-fight-night-january-23-2027-main@sportzentrale-2027
-DTSTAMP:20261210T115247Z
-LAST-MODIFIED:20261210T115247Z
-SEQUENCE:1
+DTSTAMP:20261210T123151Z
+LAST-MODIFIED:20261210T123151Z
+SEQUENCE:2
 DTSTART:20270124T010000Z
 SUMMARY:Brady vs Bonfim · Main Card
 STATUS:CONFIRMED
 CATEGORIES:MMA,UFC
-DESCRIPTION:UFC\nMain Card\nBerlin: 24.01.2027 02:00 CET\nDE: Übertragung 
- nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragung ni
- cht verifiziert\nUS: Übertragung nicht verifiziert
+DESCRIPTION:UFC\nMain Card\nKampfprogramm (Einzelkampfzeiten offen):\nPreli
+ ms: 23.01. 23:00\nAnna Melisano – Marina Spasić\nAzamat Bekoev – Eric
+  McConico\nTy Miller – Christopher Alvidrez\nNeil Magny – Daniil Donch
+ enko\nYadier del Valle – Ezra Elliot\nSean Brady – Gabriel Bonfim\nJam
+ all Emmers – Ramiro Jimenez\nSmilla Sundell – Melissa Mullins\nTrent M
+ iller – Nick Klein\nPat Sabatini – Vinicius Oliveira\nRamon Taveras 
+ – Roman Puga\nBerlin: 24.01.2027 02:00 CET\nDE: Übertragung nicht verif
+ iziert\nTR: Übertragung nicht verifiziert\nGB: Übertragung nicht verifiz
+ iert\nUS: Übertragung nicht verifiziert
 URL:https://www.ufc.com/event/ufc-fight-night-january-23-2027
 LOCATION:Meta APEX Las Vegas \, NV United States
 END:VEVENT
@@ -3291,21 +2568,6 @@ URL:https://worldathletics.org/competition/calendar-results?startDate=2027-
 LOCATION:Palaindoor Ancona\, Ancona (ITA)
 END:VEVENT
 BEGIN:VEVENT
-UID:ufc-336-early@sportzentrale-2027
-DTSTAMP:20261210T115247Z
-LAST-MODIFIED:20261210T115247Z
-SEQUENCE:1
-DTSTART:20270130T220000Z
-SUMMARY:Van vs Kape · Early Prelims
-STATUS:CONFIRMED
-CATEGORIES:MMA,UFC
-DESCRIPTION:UFC\nEarly Prelims\nBerlin: 30.01.2027 23:00 CET\nDE: Übertrag
- ung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragun
- g nicht verifiziert\nUS: Übertragung nicht verifiziert
-URL:https://www.ufc.com/event/ufc-336
-LOCATION:Scotiabank Arena Toronto ON Canada
-END:VEVENT
-BEGIN:VEVENT
 UID:barca-liga-22@sportzentrale-2027
 DTSTAMP:20261210T115247Z
 LAST-MODIFIED:20261210T115247Z
@@ -3367,150 +2629,6 @@ DESCRIPTION:Süper Lig\n19\nGanztägige Anzeige · Uhrzeit offen\nDE: Über
  tragung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertr
  agung nicht verifiziert\nUS: Übertragung nicht verifiziert
 URL:https://www.tff.org/Default.aspx?pageId=29&macId=317954
-END:VEVENT
-BEGIN:VEVENT
-UID:ufc-336-cam-nelson-sean-clancy-jr@sportzentrale-2027
-DTSTAMP:20261210T115247Z
-LAST-MODIFIED:20261210T115247Z
-SEQUENCE:1
-DTSTART;VALUE=DATE:20270131
-SUMMARY:Cam Nelson – Sean Clancy Jr.
-STATUS:TENTATIVE
-CATEGORIES:MMA,UFC
-DESCRIPTION:UFC\nKampftag nach deutscher Zeit. Individuelle Startzeit offen
- .\nGanztägige Anzeige · Uhrzeit offen\nDE: Übertragung nicht verifizier
- t\nTR: Übertragung nicht verifiziert\nGB: Übertragung nicht verifiziert\
- nUS: Übertragung nicht verifiziert
-URL:https://www.ufc.com/event/ufc-336
-LOCATION:Scotiabank Arena Toronto ON Canada
-END:VEVENT
-BEGIN:VEVENT
-UID:ufc-336-carlos-prates-michael-morales@sportzentrale-2027
-DTSTAMP:20261210T115247Z
-LAST-MODIFIED:20261210T115247Z
-SEQUENCE:1
-DTSTART;VALUE=DATE:20270131
-SUMMARY:Carlos Prates – Michael Morales
-STATUS:TENTATIVE
-CATEGORIES:MMA,UFC
-DESCRIPTION:UFC\nKampftag nach deutscher Zeit. Individuelle Startzeit offen
- .\nGanztägige Anzeige · Uhrzeit offen\nDE: Übertragung nicht verifizier
- t\nTR: Übertragung nicht verifiziert\nGB: Übertragung nicht verifiziert\
- nUS: Übertragung nicht verifiziert
-URL:https://www.ufc.com/event/ufc-336
-LOCATION:Scotiabank Arena Toronto ON Canada
-END:VEVENT
-BEGIN:VEVENT
-UID:ufc-336-gable-steveson-terrance-chatman@sportzentrale-2027
-DTSTAMP:20261210T115247Z
-LAST-MODIFIED:20261210T115247Z
-SEQUENCE:1
-DTSTART;VALUE=DATE:20270131
-SUMMARY:Gable Steveson – Terrance Chatman
-STATUS:TENTATIVE
-CATEGORIES:MMA,UFC
-DESCRIPTION:UFC\nKampftag nach deutscher Zeit. Individuelle Startzeit offen
- .\nGanztägige Anzeige · Uhrzeit offen\nDE: Übertragung nicht verifizier
- t\nTR: Übertragung nicht verifiziert\nGB: Übertragung nicht verifiziert\
- nUS: Übertragung nicht verifiziert
-URL:https://www.ufc.com/event/ufc-336
-LOCATION:Scotiabank Arena Toronto ON Canada
-END:VEVENT
-BEGIN:VEVENT
-UID:ufc-336-jose-montanha-da-silva-tanner-boser@sportzentrale-2027
-DTSTAMP:20261210T115247Z
-LAST-MODIFIED:20261210T115247Z
-SEQUENCE:1
-DTSTART;VALUE=DATE:20270131
-SUMMARY:Tanner Boser – José Montanha
-STATUS:TENTATIVE
-CATEGORIES:MMA,UFC
-DESCRIPTION:UFC\nKampftag nach deutscher Zeit. Individuelle Startzeit offen
- .\nGanztägige Anzeige · Uhrzeit offen\nDE: Übertragung nicht verifizier
- t\nTR: Übertragung nicht verifiziert\nGB: Übertragung nicht verifiziert\
- nUS: Übertragung nicht verifiziert
-URL:https://www.ufc.com/event/ufc-336
-LOCATION:Scotiabank Arena Toronto ON Canada
-END:VEVENT
-BEGIN:VEVENT
-UID:ufc-336-joshua-van-manel-kape@sportzentrale-2027
-DTSTAMP:20261210T115247Z
-LAST-MODIFIED:20261210T115247Z
-SEQUENCE:1
-DTSTART;VALUE=DATE:20270131
-SUMMARY:Joshua Van – Manel Kape
-STATUS:TENTATIVE
-CATEGORIES:MMA,UFC
-DESCRIPTION:UFC\nKampftag nach deutscher Zeit. Individuelle Startzeit offen
- .\nGanztägige Anzeige · Uhrzeit offen\nDE: Übertragung nicht verifizier
- t\nTR: Übertragung nicht verifiziert\nGB: Übertragung nicht verifiziert\
- nUS: Übertragung nicht verifiziert
-URL:https://www.ufc.com/event/ufc-336
-LOCATION:Scotiabank Arena Toronto ON Canada
-END:VEVENT
-BEGIN:VEVENT
-UID:ufc-336-julien-leblanc-vlasto-cepo@sportzentrale-2027
-DTSTAMP:20261210T115247Z
-LAST-MODIFIED:20261210T115247Z
-SEQUENCE:1
-DTSTART;VALUE=DATE:20270131
-SUMMARY:Julien Leblanc – Vlasto Čepo
-STATUS:TENTATIVE
-CATEGORIES:MMA,UFC
-DESCRIPTION:UFC\nKampftag nach deutscher Zeit. Individuelle Startzeit offen
- .\nGanztägige Anzeige · Uhrzeit offen\nDE: Übertragung nicht verifizier
- t\nTR: Übertragung nicht verifiziert\nGB: Übertragung nicht verifiziert\
- nUS: Übertragung nicht verifiziert
-URL:https://www.ufc.com/event/ufc-336
-LOCATION:Scotiabank Arena Toronto ON Canada
-END:VEVENT
-BEGIN:VEVENT
-UID:ufc-336-lance-gibson-jr-michael-johnson@sportzentrale-2027
-DTSTAMP:20261210T115247Z
-LAST-MODIFIED:20261210T115247Z
-SEQUENCE:1
-DTSTART;VALUE=DATE:20270131
-SUMMARY:Lance Gibson Jr. – Michael Johnson
-STATUS:TENTATIVE
-CATEGORIES:MMA,UFC
-DESCRIPTION:UFC\nKampftag nach deutscher Zeit. Individuelle Startzeit offen
- .\nGanztägige Anzeige · Uhrzeit offen\nDE: Übertragung nicht verifizier
- t\nTR: Übertragung nicht verifiziert\nGB: Übertragung nicht verifiziert\
- nUS: Übertragung nicht verifiziert
-URL:https://www.ufc.com/event/ufc-336
-LOCATION:Scotiabank Arena Toronto ON Canada
-END:VEVENT
-BEGIN:VEVENT
-UID:ufc-336-louis-lee-scott-serhiy-sidey@sportzentrale-2027
-DTSTAMP:20261210T115247Z
-LAST-MODIFIED:20261210T115247Z
-SEQUENCE:1
-DTSTART;VALUE=DATE:20270131
-SUMMARY:Serhiy Sidey – Louis Lee Scott
-STATUS:TENTATIVE
-CATEGORIES:MMA,UFC
-DESCRIPTION:UFC\nKampftag nach deutscher Zeit. Individuelle Startzeit offen
- .\nGanztägige Anzeige · Uhrzeit offen\nDE: Übertragung nicht verifizier
- t\nTR: Übertragung nicht verifiziert\nGB: Übertragung nicht verifiziert\
- nUS: Übertragung nicht verifiziert
-URL:https://www.ufc.com/event/ufc-336
-LOCATION:Scotiabank Arena Toronto ON Canada
-END:VEVENT
-BEGIN:VEVENT
-UID:ufc-336-marc-andre-barriault-tresean-gore@sportzentrale-2027
-DTSTAMP:20261210T115247Z
-LAST-MODIFIED:20261210T115247Z
-SEQUENCE:1
-DTSTART;VALUE=DATE:20270131
-SUMMARY:Marc-Andre Barriault – Tresean Gore
-STATUS:TENTATIVE
-CATEGORIES:MMA,UFC
-DESCRIPTION:UFC\nKampftag nach deutscher Zeit. Individuelle Startzeit offen
- .\nGanztägige Anzeige · Uhrzeit offen\nDE: Übertragung nicht verifizier
- t\nTR: Übertragung nicht verifiziert\nGB: Übertragung nicht verifiziert\
- nUS: Übertragung nicht verifiziert
-URL:https://www.ufc.com/event/ufc-336
-LOCATION:Scotiabank Arena Toronto ON Canada
 END:VEVENT
 BEGIN:VEVENT
 UID:wa-7244454@sportzentrale-2027
@@ -3585,32 +2703,23 @@ URL:https://worldathletics.org/competition/calendar-results?startDate=2027-
 LOCATION:Osaka (JPN)
 END:VEVENT
 BEGIN:VEVENT
-UID:ufc-336-prelims@sportzentrale-2027
-DTSTAMP:20261210T115247Z
-LAST-MODIFIED:20261210T115247Z
-SEQUENCE:1
-DTSTART:20270131T000000Z
-SUMMARY:Van vs Kape · Prelims
-STATUS:CONFIRMED
-CATEGORIES:MMA,UFC
-DESCRIPTION:UFC\nPrelims\nBerlin: 31.01.2027 01:00 CET\nDE: Übertragung ni
- cht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragung nich
- t verifiziert\nUS: Übertragung nicht verifiziert
-URL:https://www.ufc.com/event/ufc-336
-LOCATION:Scotiabank Arena Toronto ON Canada
-END:VEVENT
-BEGIN:VEVENT
 UID:ufc-336-main@sportzentrale-2027
-DTSTAMP:20261210T115247Z
-LAST-MODIFIED:20261210T115247Z
-SEQUENCE:1
+DTSTAMP:20261210T123151Z
+LAST-MODIFIED:20261210T123151Z
+SEQUENCE:2
 DTSTART:20270131T020000Z
 SUMMARY:Van vs Kape · Main Card
 STATUS:CONFIRMED
 CATEGORIES:MMA,UFC
-DESCRIPTION:UFC\nMain Card\nBerlin: 31.01.2027 03:00 CET\nDE: Übertragung 
- nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragung ni
- cht verifiziert\nUS: Übertragung nicht verifiziert
+DESCRIPTION:UFC\nMain Card\nKampfprogramm (Einzelkampfzeiten offen):\nEarly
+  Prelims: 30.01. 23:00\nCam Nelson – Sean Clancy Jr.\nCarlos Prates – 
+ Michael Morales\nGable Steveson – Terrance Chatman\nTanner Boser – Jos
+ é Montanha\nJoshua Van – Manel Kape\nJulien Leblanc – Vlasto Čepo\nL
+ ance Gibson Jr. – Michael Johnson\nSerhiy Sidey – Louis Lee Scott\nMar
+ c-Andre Barriault – Tresean Gore\nPrelims: 31.01. 01:00\nBerlin: 31.01.2
+ 027 03:00 CET\nDE: Übertragung nicht verifiziert\nTR: Übertragung nicht 
+ verifiziert\nGB: Übertragung nicht verifiziert\nUS: Übertragung nicht ve
+ rifiziert
 URL:https://www.ufc.com/event/ufc-336
 LOCATION:Scotiabank Arena Toronto ON Canada
 END:VEVENT
@@ -3972,21 +3081,6 @@ URL:https://worldathletics.org/competition/calendar-results?startDate=2027-
 LOCATION:Riyadh (KSA)
 END:VEVENT
 BEGIN:VEVENT
-UID:ufc-fight-night-february-06-2027-prelims@sportzentrale-2027
-DTSTAMP:20261210T115247Z
-LAST-MODIFIED:20261210T115247Z
-SEQUENCE:1
-DTSTART:20270206T220000Z
-SUMMARY:Salkilld vs Saint Denis · Prelims
-STATUS:CONFIRMED
-CATEGORIES:MMA,UFC
-DESCRIPTION:UFC\nPrelims\nBerlin: 06.02.2027 23:00 CET\nDE: Übertragung ni
- cht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragung nich
- t verifiziert\nUS: Übertragung nicht verifiziert
-URL:https://www.ufc.com/event/ufc-fight-night-february-06-2027
-LOCATION:Afterpay Arena Sydney Olympic Park NSW Australia
-END:VEVENT
-BEGIN:VEVENT
 UID:tff-317961@sportzentrale-2027
 DTSTAMP:20261210T115247Z
 LAST-MODIFIED:20261210T115247Z
@@ -3999,91 +3093,6 @@ DESCRIPTION:Süper Lig\n20\nGanztägige Anzeige · Uhrzeit offen\nDE: Über
  tragung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertr
  agung nicht verifiziert\nUS: Übertragung nicht verifiziert
 URL:https://www.tff.org/Default.aspx?pageId=29&macId=317961
-END:VEVENT
-BEGIN:VEVENT
-UID:ufc-fight-night-february-06-2027-benoit-saint-denis-quillan-salkilld@sp
- ortzentrale-2027
-DTSTAMP:20261210T115247Z
-LAST-MODIFIED:20261210T115247Z
-SEQUENCE:1
-DTSTART;VALUE=DATE:20270207
-SUMMARY:Quillan Salkilld – Benoît Saint Denis
-STATUS:TENTATIVE
-CATEGORIES:MMA,UFC
-DESCRIPTION:UFC\nKampftag nach deutscher Zeit. Individuelle Startzeit offen
- .\nGanztägige Anzeige · Uhrzeit offen\nDE: Übertragung nicht verifizier
- t\nTR: Übertragung nicht verifiziert\nGB: Übertragung nicht verifiziert\
- nUS: Übertragung nicht verifiziert
-URL:https://www.ufc.com/event/ufc-fight-night-february-06-2027
-LOCATION:Afterpay Arena Sydney Olympic Park NSW Australia
-END:VEVENT
-BEGIN:VEVENT
-UID:ufc-fight-night-february-06-2027-bogdan-guskov-robert-whittaker@sportze
- ntrale-2027
-DTSTAMP:20261210T115247Z
-LAST-MODIFIED:20261210T115247Z
-SEQUENCE:1
-DTSTART;VALUE=DATE:20270207
-SUMMARY:Bogdan Guskov – Robert Whittaker
-STATUS:TENTATIVE
-CATEGORIES:MMA,UFC
-DESCRIPTION:UFC\nKampftag nach deutscher Zeit. Individuelle Startzeit offen
- .\nGanztägige Anzeige · Uhrzeit offen\nDE: Übertragung nicht verifizier
- t\nTR: Übertragung nicht verifiziert\nGB: Übertragung nicht verifiziert\
- nUS: Übertragung nicht verifiziert
-URL:https://www.ufc.com/event/ufc-fight-night-february-06-2027
-LOCATION:Afterpay Arena Sydney Olympic Park NSW Australia
-END:VEVENT
-BEGIN:VEVENT
-UID:ufc-fight-night-february-06-2027-joanderson-brito-kaan-ofli@sportzentra
- le-2027
-DTSTAMP:20261210T115247Z
-LAST-MODIFIED:20261210T115247Z
-SEQUENCE:1
-DTSTART;VALUE=DATE:20270207
-SUMMARY:Kaan Ofli – Joanderson Brito
-STATUS:TENTATIVE
-CATEGORIES:MMA,UFC
-DESCRIPTION:UFC\nKampftag nach deutscher Zeit. Individuelle Startzeit offen
- .\nGanztägige Anzeige · Uhrzeit offen\nDE: Übertragung nicht verifizier
- t\nTR: Übertragung nicht verifiziert\nGB: Übertragung nicht verifiziert\
- nUS: Übertragung nicht verifiziert
-URL:https://www.ufc.com/event/ufc-fight-night-february-06-2027
-LOCATION:Afterpay Arena Sydney Olympic Park NSW Australia
-END:VEVENT
-BEGIN:VEVENT
-UID:ufc-fight-night-february-06-2027-jonathan-micallef-sam-patterson@sportz
- entrale-2027
-DTSTAMP:20261210T115247Z
-LAST-MODIFIED:20261210T115247Z
-SEQUENCE:1
-DTSTART;VALUE=DATE:20270207
-SUMMARY:Jonathan Micallef – Sam Patterson
-STATUS:TENTATIVE
-CATEGORIES:MMA,UFC
-DESCRIPTION:UFC\nKampftag nach deutscher Zeit. Individuelle Startzeit offen
- .\nGanztägige Anzeige · Uhrzeit offen\nDE: Übertragung nicht verifizier
- t\nTR: Übertragung nicht verifiziert\nGB: Übertragung nicht verifiziert\
- nUS: Übertragung nicht verifiziert
-URL:https://www.ufc.com/event/ufc-fight-night-february-06-2027
-LOCATION:Afterpay Arena Sydney Olympic Park NSW Australia
-END:VEVENT
-BEGIN:VEVENT
-UID:ufc-fight-night-february-06-2027-joosang-yoo-marwan-rahiki@sportzentral
- e-2027
-DTSTAMP:20261210T115247Z
-LAST-MODIFIED:20261210T115247Z
-SEQUENCE:1
-DTSTART;VALUE=DATE:20270207
-SUMMARY:Marwan Rahiki – JooSang Yoo
-STATUS:TENTATIVE
-CATEGORIES:MMA,UFC
-DESCRIPTION:UFC\nKampftag nach deutscher Zeit. Individuelle Startzeit offen
- .\nGanztägige Anzeige · Uhrzeit offen\nDE: Übertragung nicht verifizier
- t\nTR: Übertragung nicht verifiziert\nGB: Übertragung nicht verifiziert\
- nUS: Übertragung nicht verifiziert
-URL:https://www.ufc.com/event/ufc-fight-night-february-06-2027
-LOCATION:Afterpay Arena Sydney Olympic Park NSW Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:wa-7242037@sportzentrale-2027
@@ -4159,16 +3168,19 @@ LOCATION:Marugame (JPN)
 END:VEVENT
 BEGIN:VEVENT
 UID:ufc-fight-night-february-06-2027-main@sportzentrale-2027
-DTSTAMP:20261210T115247Z
-LAST-MODIFIED:20261210T115247Z
-SEQUENCE:1
+DTSTAMP:20261210T123151Z
+LAST-MODIFIED:20261210T123151Z
+SEQUENCE:2
 DTSTART:20270207T010000Z
 SUMMARY:Salkilld vs Saint Denis · Main Card
 STATUS:CONFIRMED
 CATEGORIES:MMA,UFC
-DESCRIPTION:UFC\nMain Card\nBerlin: 07.02.2027 02:00 CET\nDE: Übertragung 
- nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragung ni
- cht verifiziert\nUS: Übertragung nicht verifiziert
+DESCRIPTION:UFC\nMain Card\nKampfprogramm (Einzelkampfzeiten offen):\nPreli
+ ms: 06.02. 23:00\nQuillan Salkilld – Benoît Saint Denis\nBogdan Guskov 
+ – Robert Whittaker\nKaan Ofli – Joanderson Brito\nJonathan Micallef 
+ – Sam Patterson\nMarwan Rahiki – JooSang Yoo\nBerlin: 07.02.2027 02:00
+  CET\nDE: Übertragung nicht verifiziert\nTR: Übertragung nicht verifizie
+ rt\nGB: Übertragung nicht verifiziert\nUS: Übertragung nicht verifiziert
 URL:https://www.ufc.com/event/ufc-fight-night-february-06-2027
 LOCATION:Afterpay Arena Sydney Olympic Park NSW Australia
 END:VEVENT
@@ -4438,21 +3450,6 @@ URL:https://welovemma.de/events/
 LOCATION:Kleine Olympiahalle\, München
 END:VEVENT
 BEGIN:VEVENT
-UID:ufc-fight-night-february-13-2027-prelims@sportzentrale-2027
-DTSTAMP:20261210T115247Z
-LAST-MODIFIED:20261210T115247Z
-SEQUENCE:1
-DTSTART:20270213T220000Z
-SUMMARY:Pyfer vs Nickal · Prelims
-STATUS:CONFIRMED
-CATEGORIES:MMA,UFC
-DESCRIPTION:UFC\nPrelims\nBerlin: 13.02.2027 23:00 CET\nDE: Übertragung ni
- cht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragung nich
- t verifiziert\nUS: Übertragung nicht verifiziert
-URL:https://www.ufc.com/event/ufc-fight-night-february-13-2027
-LOCATION:Rocket Arena Cleveland \, OH United States
-END:VEVENT
-BEGIN:VEVENT
 UID:laliga-102488@sportzentrale-2027
 DTSTAMP:20261210T115045Z
 LAST-MODIFIED:20261210T115045Z
@@ -4497,124 +3494,6 @@ DESCRIPTION:Süper Lig\n21\nGanztägige Anzeige · Uhrzeit offen\nDE: Über
  tragung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertr
  agung nicht verifiziert\nUS: Übertragung nicht verifiziert
 URL:https://www.tff.org/Default.aspx?pageId=29&macId=317966
-END:VEVENT
-BEGIN:VEVENT
-UID:ufc-fight-night-february-13-2027-alex-perez-mitch-raposo@sportzentrale-
- 2027
-DTSTAMP:20261210T115247Z
-LAST-MODIFIED:20261210T115247Z
-SEQUENCE:1
-DTSTART;VALUE=DATE:20270214
-SUMMARY:Mitch Raposo – Alex Perez
-STATUS:TENTATIVE
-CATEGORIES:MMA,UFC
-DESCRIPTION:UFC\nKampftag nach deutscher Zeit. Individuelle Startzeit offen
- .\nGanztägige Anzeige · Uhrzeit offen\nDE: Übertragung nicht verifizier
- t\nTR: Übertragung nicht verifiziert\nGB: Übertragung nicht verifiziert\
- nUS: Übertragung nicht verifiziert
-URL:https://www.ufc.com/event/ufc-fight-night-february-13-2027
-LOCATION:Rocket Arena Cleveland \, OH United States
-END:VEVENT
-BEGIN:VEVENT
-UID:ufc-fight-night-february-13-2027-bo-nickal-joe-pyfer@sportzentrale-2027
-DTSTAMP:20261210T115247Z
-LAST-MODIFIED:20261210T115247Z
-SEQUENCE:1
-DTSTART;VALUE=DATE:20270214
-SUMMARY:Joe Pyfer – Bo Nickal
-STATUS:TENTATIVE
-CATEGORIES:MMA,UFC
-DESCRIPTION:UFC\nKampftag nach deutscher Zeit. Individuelle Startzeit offen
- .\nGanztägige Anzeige · Uhrzeit offen\nDE: Übertragung nicht verifizier
- t\nTR: Übertragung nicht verifiziert\nGB: Übertragung nicht verifiziert\
- nUS: Übertragung nicht verifiziert
-URL:https://www.ufc.com/event/ufc-fight-night-february-13-2027
-LOCATION:Rocket Arena Cleveland \, OH United States
-END:VEVENT
-BEGIN:VEVENT
-UID:ufc-fight-night-february-13-2027-carlos-vera-cody-garbrandt@sportzentra
- le-2027
-DTSTAMP:20261210T115247Z
-LAST-MODIFIED:20261210T115247Z
-SEQUENCE:1
-DTSTART;VALUE=DATE:20270214
-SUMMARY:Cody Garbrandt – Carlos Vera
-STATUS:TENTATIVE
-CATEGORIES:MMA,UFC
-DESCRIPTION:UFC\nKampftag nach deutscher Zeit. Individuelle Startzeit offen
- .\nGanztägige Anzeige · Uhrzeit offen\nDE: Übertragung nicht verifizier
- t\nTR: Übertragung nicht verifiziert\nGB: Übertragung nicht verifiziert\
- nUS: Übertragung nicht verifiziert
-URL:https://www.ufc.com/event/ufc-fight-night-february-13-2027
-LOCATION:Rocket Arena Cleveland \, OH United States
-END:VEVENT
-BEGIN:VEVENT
-UID:ufc-fight-night-february-13-2027-cezary-oleksiejczuk-ryan-loder@sportze
- ntrale-2027
-DTSTAMP:20261210T115247Z
-LAST-MODIFIED:20261210T115247Z
-SEQUENCE:1
-DTSTART;VALUE=DATE:20270214
-SUMMARY:Cezary Oleksiejczuk – Ryan Loder
-STATUS:TENTATIVE
-CATEGORIES:MMA,UFC
-DESCRIPTION:UFC\nKampftag nach deutscher Zeit. Individuelle Startzeit offen
- .\nGanztägige Anzeige · Uhrzeit offen\nDE: Übertragung nicht verifizier
- t\nTR: Übertragung nicht verifiziert\nGB: Übertragung nicht verifiziert\
- nUS: Übertragung nicht verifiziert
-URL:https://www.ufc.com/event/ufc-fight-night-february-13-2027
-LOCATION:Rocket Arena Cleveland \, OH United States
-END:VEVENT
-BEGIN:VEVENT
-UID:ufc-fight-night-february-13-2027-jovan-leka-thomas-petersen@sportzentra
- le-2027
-DTSTAMP:20261210T115247Z
-LAST-MODIFIED:20261210T115247Z
-SEQUENCE:1
-DTSTART;VALUE=DATE:20270214
-SUMMARY:Jovan Leka – Thomas Petersen
-STATUS:TENTATIVE
-CATEGORIES:MMA,UFC
-DESCRIPTION:UFC\nKampftag nach deutscher Zeit. Individuelle Startzeit offen
- .\nGanztägige Anzeige · Uhrzeit offen\nDE: Übertragung nicht verifizier
- t\nTR: Übertragung nicht verifiziert\nGB: Übertragung nicht verifiziert\
- nUS: Übertragung nicht verifiziert
-URL:https://www.ufc.com/event/ufc-fight-night-february-13-2027
-LOCATION:Rocket Arena Cleveland \, OH United States
-END:VEVENT
-BEGIN:VEVENT
-UID:ufc-fight-night-february-13-2027-manolo-zecchini-taner-trembley@sportze
- ntrale-2027
-DTSTAMP:20261210T115247Z
-LAST-MODIFIED:20261210T115247Z
-SEQUENCE:1
-DTSTART;VALUE=DATE:20270214
-SUMMARY:Taner Trembley – Manolo Zecchini
-STATUS:TENTATIVE
-CATEGORIES:MMA,UFC
-DESCRIPTION:UFC\nKampftag nach deutscher Zeit. Individuelle Startzeit offen
- .\nGanztägige Anzeige · Uhrzeit offen\nDE: Übertragung nicht verifizier
- t\nTR: Übertragung nicht verifiziert\nGB: Übertragung nicht verifiziert\
- nUS: Übertragung nicht verifiziert
-URL:https://www.ufc.com/event/ufc-fight-night-february-13-2027
-LOCATION:Rocket Arena Cleveland \, OH United States
-END:VEVENT
-BEGIN:VEVENT
-UID:ufc-fight-night-february-13-2027-ollie-schmid-sean-king-iii@sportzentra
- le-2027
-DTSTAMP:20261210T115247Z
-LAST-MODIFIED:20261210T115247Z
-SEQUENCE:1
-DTSTART;VALUE=DATE:20270214
-SUMMARY:Sean King III – Ollie Schmid
-STATUS:TENTATIVE
-CATEGORIES:MMA,UFC
-DESCRIPTION:UFC\nKampftag nach deutscher Zeit. Individuelle Startzeit offen
- .\nGanztägige Anzeige · Uhrzeit offen\nDE: Übertragung nicht verifizier
- t\nTR: Übertragung nicht verifiziert\nGB: Übertragung nicht verifiziert\
- nUS: Übertragung nicht verifiziert
-URL:https://www.ufc.com/event/ufc-fight-night-february-13-2027
-LOCATION:Rocket Arena Cleveland \, OH United States
 END:VEVENT
 BEGIN:VEVENT
 UID:wa-7238748@sportzentrale-2027
@@ -4708,16 +3587,20 @@ LOCATION:Barcelona (ESP)
 END:VEVENT
 BEGIN:VEVENT
 UID:ufc-fight-night-february-13-2027-main@sportzentrale-2027
-DTSTAMP:20261210T115247Z
-LAST-MODIFIED:20261210T115247Z
-SEQUENCE:1
+DTSTAMP:20261210T123151Z
+LAST-MODIFIED:20261210T123151Z
+SEQUENCE:2
 DTSTART:20270214T010000Z
 SUMMARY:Pyfer vs Nickal · Main Card
 STATUS:CONFIRMED
 CATEGORIES:MMA,UFC
-DESCRIPTION:UFC\nMain Card\nBerlin: 14.02.2027 02:00 CET\nDE: Übertragung 
- nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragung ni
- cht verifiziert\nUS: Übertragung nicht verifiziert
+DESCRIPTION:UFC\nMain Card\nKampfprogramm (Einzelkampfzeiten offen):\nPreli
+ ms: 13.02. 23:00\nMitch Raposo – Alex Perez\nJoe Pyfer – Bo Nickal\nCo
+ dy Garbrandt – Carlos Vera\nCezary Oleksiejczuk – Ryan Loder\nJovan Le
+ ka – Thomas Petersen\nTaner Trembley – Manolo Zecchini\nSean King III 
+ – Ollie Schmid\nBerlin: 14.02.2027 02:00 CET\nDE: Übertragung nicht ver
+ ifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragung nicht verif
+ iziert\nUS: Übertragung nicht verifiziert
 URL:https://www.ufc.com/event/ufc-fight-night-february-13-2027
 LOCATION:Rocket Arena Cleveland \, OH United States
 END:VEVENT
@@ -4909,32 +3792,18 @@ URL:https://worldathletics.org/competition/calendar-results?startDate=2027-
 LOCATION:Sevilla (ESP)
 END:VEVENT
 BEGIN:VEVENT
-UID:ufc-337-prelims@sportzentrale-2027
-DTSTAMP:20261210T115247Z
-LAST-MODIFIED:20261210T115247Z
-SEQUENCE:1
-DTSTART:20270220T200000Z
-SUMMARY:TBD vs TBD · Prelims
-STATUS:CONFIRMED
-CATEGORIES:MMA,UFC
-DESCRIPTION:UFC\nPrelims\nBerlin: 20.02.2027 21:00 CET\nDE: Übertragung ni
- cht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragung nich
- t verifiziert\nUS: Übertragung nicht verifiziert
-URL:https://www.ufc.com/event/ufc-337
-LOCATION:Kia Center Orlando \, FL United States
-END:VEVENT
-BEGIN:VEVENT
 UID:ufc-337-main@sportzentrale-2027
-DTSTAMP:20261210T115247Z
-LAST-MODIFIED:20261210T115247Z
-SEQUENCE:1
+DTSTAMP:20261210T123151Z
+LAST-MODIFIED:20261210T123151Z
+SEQUENCE:2
 DTSTART:20270220T220000Z
 SUMMARY:TBD vs TBD · Main Card
 STATUS:CONFIRMED
 CATEGORIES:MMA,UFC
-DESCRIPTION:UFC\nMain Card\nBerlin: 20.02.2027 23:00 CET\nDE: Übertragung 
- nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragung ni
- cht verifiziert\nUS: Übertragung nicht verifiziert
+DESCRIPTION:UFC\nMain Card\nKampfprogramm (Einzelkampfzeiten offen):\nPreli
+ ms: 20.02. 21:00\nBerlin: 20.02.2027 23:00 CET\nDE: Übertragung nicht ver
+ ifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragung nicht verif
+ iziert\nUS: Übertragung nicht verifiziert
 URL:https://www.ufc.com/event/ufc-337
 LOCATION:Kia Center Orlando \, FL United States
 END:VEVENT
@@ -5292,21 +4161,6 @@ URL:https://www.formula1.com/en/racing/2027/pre-season-testing
 LOCATION:Sakhir
 END:VEVENT
 BEGIN:VEVENT
-UID:ufc-fight-night-february-27-2027-prelims@sportzentrale-2027
-DTSTAMP:20261210T115247Z
-LAST-MODIFIED:20261210T115247Z
-SEQUENCE:1
-DTSTART:20270227T220000Z
-SUMMARY:TBD vs TBD · Prelims
-STATUS:CONFIRMED
-CATEGORIES:MMA,UFC
-DESCRIPTION:UFC\nPrelims\nBerlin: 27.02.2027 23:00 CET\nDE: Übertragung ni
- cht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragung nich
- t verifiziert\nUS: Übertragung nicht verifiziert
-URL:https://www.ufc.com/event/ufc-fight-night-february-27-2027
-LOCATION:Meta APEX Las Vegas \, NV United States
-END:VEVENT
-BEGIN:VEVENT
 UID:laliga-102499@sportzentrale-2027
 DTSTAMP:20261210T115045Z
 LAST-MODIFIED:20261210T115045Z
@@ -5459,16 +4313,17 @@ LOCATION:Nanjing (CHN)
 END:VEVENT
 BEGIN:VEVENT
 UID:ufc-fight-night-february-27-2027-main@sportzentrale-2027
-DTSTAMP:20261210T115247Z
-LAST-MODIFIED:20261210T115247Z
-SEQUENCE:1
+DTSTAMP:20261210T123151Z
+LAST-MODIFIED:20261210T123151Z
+SEQUENCE:2
 DTSTART:20270228T010000Z
 SUMMARY:TBD vs TBD · Main Card
 STATUS:CONFIRMED
 CATEGORIES:MMA,UFC
-DESCRIPTION:UFC\nMain Card\nBerlin: 28.02.2027 02:00 CET\nDE: Übertragung 
- nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragung ni
- cht verifiziert\nUS: Übertragung nicht verifiziert
+DESCRIPTION:UFC\nMain Card\nKampfprogramm (Einzelkampfzeiten offen):\nPreli
+ ms: 27.02. 23:00\nBerlin: 28.02.2027 02:00 CET\nDE: Übertragung nicht ver
+ ifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragung nicht verif
+ iziert\nUS: Übertragung nicht verifiziert
 URL:https://www.ufc.com/event/ufc-fight-night-february-27-2027
 LOCATION:Meta APEX Las Vegas \, NV United States
 END:VEVENT
