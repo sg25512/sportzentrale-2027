@@ -31,17 +31,19 @@ jobs:
       - name: Lokale KI und Quellenrecherche
         run: |
           if timeout 180 bash -c 'curl -fsSL https://ollama.com/install.sh -o /tmp/install-ollama.sh && sh /tmp/install-ollama.sh'; then
-            ollama serve > /tmp/ollama.log 2>&1 &
+            if ! curl -fsS --max-time 3 http://127.0.0.1:11434/api/tags >/dev/null; then
+              nohup ollama serve > /tmp/ollama.log 2>&1 &
+            fi
             for i in {1..30}; do
-              if curl -fsS http://127.0.0.1:11434/api/tags >/dev/null; then break; fi
+              if curl -fsS --max-time 3 http://127.0.0.1:11434/api/tags >/dev/null; then break; fi
               sleep 2
             done
-            if curl -fsS http://127.0.0.1:11434/api/tags >/dev/null && timeout 360 ollama pull qwen2.5:7b && curl -fsS --max-time 120 http://127.0.0.1:11434/api/generate -H 'Content-Type: application/json' -d '{"model":"qwen2.5:7b","prompt":"Reply OK","stream":false,"options":{"num_predict":8}}' >/dev/null; then
+            if curl -fsS --max-time 3 http://127.0.0.1:11434/api/tags >/dev/null && (timeout 240 ollama pull qwen2.5:7b || timeout 240 ollama pull qwen2.5:7b) && curl -fsS --max-time 120 http://127.0.0.1:11434/api/generate -H 'Content-Type: application/json' -d '{"model":"qwen2.5:7b","prompt":"Reply OK","stream":false,"options":{"num_predict":8}}' >/dev/null; then
               export LOCAL_AI=1
               echo 'Local AI ready'
             else
               echo '::warning::KI nicht bereit; klassische Recherche bleibt aktiv'
-              tail -30 /tmp/ollama.log || true
+              tail -30 /tmp/ollama.log 2>/dev/null || true
             fi
           fi
           timeout 330 python3 scripts/enrich.py || echo '::warning::Recherche nicht vollständig; Kalender wird weiter veröffentlicht'
