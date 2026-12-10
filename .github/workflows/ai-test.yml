@@ -9,7 +9,7 @@ permissions:
 jobs:
   test:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 20
     steps:
       - name: Lokales Modell installieren
         run: |
@@ -20,18 +20,27 @@ jobs:
             if curl -fsS http://127.0.0.1:11434/api/tags; then break; fi
             sleep 2
           done
-          ollama pull qwen2.5:3b
+          ollama pull qwen2.5:7b
       - name: Quellengebundene Extraktion testen
         run: |
           python3 - <<'PY'
           import json, urllib.request, time
-          source = "TESTDATEN: Beispielrennen am 20. Juni um 15:00 Uhr. Live auf Testsport 1 in Deutschland. Kein Sender für die Türkei angegeben."
-          prompt = "Extrahiere ausschließlich ausdrücklich genannte Sender aus dem Text. Gib JSON mit DE und TR zurück; fehlende Werte null. Text: " + source
-          start=time.monotonic()
-          req=urllib.request.Request("http://127.0.0.1:11434/api/generate",data=json.dumps({"model":"qwen2.5:3b","prompt":prompt,"stream":False,"format":"json","options":{"temperature":0}}).encode(),headers={"Content-Type":"application/json"})
-          with urllib.request.urlopen(req,timeout=180) as r:
-              result=json.loads(json.load(r)["response"])
-          print(result, "Sekunden:", round(time.monotonic()-start,1))
-          assert result.get("DE")=="Testsport 1", result
-          assert "TR" in result and result["TR"] is None, result
+          cases = [
+              ("Beispielrennen am 20. Juni um 15:00 Uhr. Live auf Testsport 1 in Deutschland. Kein Sender für die Türkei angegeben.", {"DE":"Testsport 1","TR":None}),
+              ("Football match: live in Germany on Example Sport. In Turkey on Sample TV.", {"DE":"Example Sport","TR":"Sample TV"}),
+              ("Basketball: Übertragung noch nicht angekündigt.", {"DE":None,"TR":None}),
+              ("Boxing main card: live on Demo Boxing in Turkey. Germany not announced.", {"DE":None,"TR":"Demo Boxing"})
+          ]
+          schema={"type":"object","properties":{k:{"type":["string","null"]} for k in ("DE","TR")},"required":["DE","TR"],"additionalProperties":False}
+          for source, expected in cases:
+              start=time.monotonic()
+              for attempt in range(2):
+                  prompt="Extract exact live broadcaster names for Germany (DE) and Turkey (TR) from the supplied text only. If absent, return null. Example: Live auf Sport X in Deutschland -> DE: Sport X, TR: null. Do not infer. Source: "+source
+                  req=urllib.request.Request("http://127.0.0.1:11434/api/generate",data=json.dumps({"model":"qwen2.5:7b","prompt":prompt,"stream":False,"format":schema,"options":{"temperature":0,"num_predict":128}}).encode(),headers={"Content-Type":"application/json"})
+                  with urllib.request.urlopen(req,timeout=180) as r:
+                      result=json.loads(json.load(r)["response"])
+                  valid=all(v is None or isinstance(v,str) and v in source for v in result.values())
+                  if valid and result==expected:break
+              print(result, "Sekunden:", round(time.monotonic()-start,1))
+              assert valid and result==expected, (result,expected)
           PY
