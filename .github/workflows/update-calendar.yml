@@ -16,7 +16,7 @@ concurrency:
 jobs:
   publish:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 45
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
@@ -28,6 +28,12 @@ jobs:
           python3 -m py_compile scripts/*.py
           python3 scripts/refresh.py
           python3 scripts/bulletin.py
+      - name: Lokale KI und Quellenrecherche
+        run: |
+          if timeout 360 bash -c 'curl -fsSL https://ollama.com/install.sh -o /tmp/install-ollama.sh && sh /tmp/install-ollama.sh && ollama pull qwen2.5:7b'; then
+            export LOCAL_AI=1
+          fi
+          timeout 330 python3 scripts/enrich.py || echo '::warning::Recherche nicht vollständig; Kalender wird weiter veröffentlicht'
       - name: Kalender erzeugen und prüfen
         run: |
           python3 scripts/update_calendar.py
