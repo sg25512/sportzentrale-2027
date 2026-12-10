@@ -123,6 +123,7 @@ def refresh(prefixes=()):
             elif e.get('round') in ('Prelims','Early Prelims'):
                 notes.append(e['round']+': '+datetime.fromisoformat(e['start']).astimezone(s.BERLIN).strftime('%d.%m. %H:%M') if len(e['start'])>10 else e['round']+': Uhrzeit offen')
             removed.add(e['id'])
+        if not notes:continue
         description='Kampfprogramm (Einzelkampfzeiten offen):\n'+'\n'.join(dict.fromkeys(notes))
         prev=existing.get(main['id'],{})
         if main.get('description')!=description:
@@ -130,6 +131,38 @@ def refresh(prefixes=()):
             main['updated']=now
             main['sequence']=main.get('sequence',0)+1
     active=[e for e in active if e['id'] not in removed]
+    # Official competition-level rights, not individual channel schedules.
+    rights_url='https://www.formula1.com/en/information/f1-broadcast-information.45y3LNsT1D6VoK0ZmX8ciJ'
+    rights={}
+    try:
+        page=s.fetch(rights_url).decode()
+        import re
+        for row in re.findall(r'<tr\b[^>]*>(.*?)</tr>',page,re.S|re.I):
+            cells=re.findall(r'<t[dh]\b[^>]*>(.*?)</t[dh]>',row,re.S|re.I)
+            if len(cells)<2:continue
+            country=s.simple(cells[0]).strip()
+            code={'Germany':'DE','Turkey':'TR','United Kingdom & Republic of Ireland':'GB','USA':'US'}.get(country)
+            if code:
+                names=s.simple(cells[1])
+                if names:rights[code]=names
+        if len(rights)!=4:raise ValueError('F1 Senderliste nicht vollständig lesbar')
+        status['F1 TV-Rechte']={'checked':now,'success':now,'count':len(rights)}
+    except Exception as exc:
+        status['F1 TV-Rechte']={**status.get('F1 TV-Rechte',{}),'checked':now,'error':str(exc)}
+        rights={'DE':'Sky Deutschland / RTL','TR':'beIN SPORTS','GB':'Sky Sports / Channel 4','US':'Apple TV'}
+    for e in active:
+        a=set(e['areas']); y=e['start'][:4]
+        info={}
+        if 22 in a and y in ('2026','2027'):
+            info={k:[{'channel':v,'source':rights_url,'access':'Wettbewerbsrechte; konkrete Session im Senderprogramm prüfen'}] for k,v in rights.items()}
+        if 23 in a and y=='2027':
+            info={'DE':[{'channel':'Sky Sport','source':'https://www.motogp.com/de/news/2026/04/02/rtl-deutschland-and-motogp-expand-partnership-all-races-fully-exclusive-in-germany-through-2030/1080751','access':'Pay-TV; ausgewählte Rennen zusätzlich Free-TV'}],'US':[{'channel':'ESPN','source':'https://www.motogp.com/de/news/2026/06/23/motogp-and-espn-announce-multi-year-broadcast-agreement-across-the-united-states-and-latin-america/1185285','access':'Wettbewerbsrechte; konkreter Kanal offen'}]}
+        if info:
+            merged={**e.get('broadcast',{}),**info}
+            if merged!=e.get('broadcast'):
+                e['broadcast']=merged
+                e['updated']=now
+                e['sequence']=e.get('sequence',0)+1
     write('events.json',sorted(active,key=lambda e:(e['start'],e['id'])))
     write('sources.json',status)
     print(len(active),'Termine')
