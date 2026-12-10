@@ -41,6 +41,7 @@ def refresh(prefixes=()):
     for i in range(-1,15):
         day=today+timedelta(days=i)
         jobs['NBA Tagesplan '+str(day)]=partial(s.nba_day,day)
+        jobs['NBA ESPN '+str(day)]=partial(s.nba_espn,day)
     if prefixes:jobs={k:v for k,v in jobs.items() if k.startswith(prefixes)}
     def run(job):
         rows=list(job())
@@ -61,6 +62,16 @@ def refresh(prefixes=()):
                     datetime.fromisoformat(e['start'])
                     ident=aliases.get(e['id'],e['id'])
                     e.update(id=ident,adapter=key)
+                    if ident.startswith('espn-nba-'):
+                        def norm(t):return ''.join(ch for ch in t.lower() if ch.isalnum())
+                        candidates={**existing,**updates}
+                        matches=[k for k,v in candidates.items() if v.get('sport')=='Basketball' and k.startswith('nba-') and norm(v.get('home',''))==norm(e.get('home','')) and norm(v.get('away',''))==norm(e.get('away','')) and len(v['start'])>10 and abs((datetime.fromisoformat(v['start'])-datetime.fromisoformat(e['start'])).total_seconds())<21600] if len(e['start'])>10 else []
+                        if len(matches)==1:
+                            ident=matches[0]
+                            e['id']=ident
+                        elif 14 in e['areas']:
+                            # Regular-season PDF already covers these games; avoid unmatched duplicates.
+                            continue
                     baseline=updates.get(ident,existing.get(ident,{}))
                     if baseline:
                         e['areas']=sorted(set(baseline.get('areas',[])) | set(e.get('areas',[])))
