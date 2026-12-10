@@ -360,5 +360,125 @@
     "source": "https://cf.nascar.com/cacher/2027/race_list_basic.json",
     "start": "2027-02-21",
     "matches": {}
+  },
+  "real-liga-25": {
+    "checked": "2026-12-10T13:47:23.700527+00:00",
+    "source": "https://www.laliga.com/en-GB/clubs/real-madrid/next-matches",
+    "start": "2027-02-21",
+    "matches": {}
+  },
+  "tff-317979": {
+    "checked": "2026-12-10T13:47:23.700527+00:00",
+    "source": "https://www.tff.org/Default.aspx?pageId=29&macId=317979",
+    "start": "2027-02-21",
+    "matches": {}
+  },
+  "fiba27-ltu-tur": {
+    "checked": "2026-12-10T13:47:23.700527+00:00",
+    "source": "https://www.fiba.basketball/en/events/fiba-basketball-world-cup-2027-european-qualifiers",
+    "start": "2027-02-26",
+    "matches": {}
+  },
+  "box-ennis-kelly": {
+    "checked": "2026-12-10T13:47:23.700527+00:00",
+    "source": "https://www.matchroomboxing.com/events/",
+    "start": "2027-02-27",
+    "matches": {}
+  },
+  "wa-7248389": {
+    "checked": "2026-12-10T13:47:23.700527+00:00",
+    "source": "https://worldathletics.org/competition/calendar-results?startDate=2027-02-28&endDate=2027-02-28",
+    "start": "2027-02-27",
+    "matches": {}
+  },
+  "laliga-102499": {
+    "checked": "2026-12-10T13:47:23.700527+00:00",
+    "source": "https://www.laliga.com/en-GB/clubs/fc-barcelona/next-matches",
+    "start": "2027-02-28",
+    "matches": {}
+  },
+  "real-liga-26": {
+    "checked": "2026-12-10T13:47:23.700527+00:00",
+    "source": "https://www.laliga.com/en-GB/clubs/real-madrid/next-matches",
+    "start": "2027-02-28",
+    "matches": {}
+  },
+  "tff-317982": {
+    "checked": "2026-12-10T13:47:23.700527+00:00",
+    "source": "https://www.tff.org/Default.aspx?pageId=29&macId=317982",
+    "start": "2027-02-28",
+    "matches": {}
+  },
+  "fiba-tur-ita-2027": {
+    "checked": "2026-12-10T13:47:23.700527+00:00",
+    "source": "https://www.fiba.basketball/en/events/fiba-basketball-world-cup-2027-european-qualifiers",
+    "start": "2027-03-01",
+    "matches": {}
+  },
+  "wa-7204665": {
+    "checked": "2026-12-10T13:47:23.700527+00:00",
+    "source": "https://worldathletics.org/competition/calendar-results?startDate=2027-03-01&endDate=2027-03-08",
+    "start": "2027-03-04",
+    "matches": {}
+  },
+  "motogp-8ab8c4e8-5069-499c-a330-42176595b117": {
+    "checked": "2026-12-10T13:47:23.700527+00:00",
+    "source": "https://api.motogp.pulselive.com/motogp/v1/events?seasonYear=2027",
+    "start": "2027-03-05",
+    "matches": {}
+  },
+  "barca-liga-27": {
+    "checked": "2026-12-10T13:47:23.700527+00:00",
+    "source": "https://www.laliga.com/en-GB/clubs/fc-barcelona/next-matches",
+    "start": "2027-03-07",
+    "matches": {}
+  },
+  "real-liga-27": {
+    "checked": "2026-12-10T13:47:23.700527+00:00",
+    "source": "https://www.laliga.com/en-GB/clubs/real-madrid/next-matches",
+    "start": "2027-03-07",
+    "matches": {}
+  },
+  "tff-317997": {
+    "checked": "2026-12-10T13:47:23.700527+00:00",
+    "source": "https://www.tff.org/Default.aspx?pageId=29&macId=317997",
+    "start": "2027-03-07",
+    "matches": {}
+  },
+  "wa-7249335": {
+    "checked": "2026-12-10T13:47:23.700527+00:00",
+    "source": "https://worldathletics.org/competition/calendar-results?startDate=2027-03-01&endDate=2027-03-08",
+    "start": "2027-03-07",
+    "matches": {}
+  },
+  "motogp-e1d60873-b02b-4f4b-bb8c-a7a6c5636d46": {
+    "checked": "2026-12-10T13:47:23.700527+00:00",
+    "source": "https://api.motogp.pulselive.com/motogp/v1/events?seasonYear=2027",
+    "start": "2027-03-12",
+    "matches": {}
+  },
+  "f1-2027-bahrain-sprint-qualifying": {
+    "checked": "2026-12-10T13:47:23.700527+00:00",
+    "source": "https://www.formula1.com/en/racing/2027/bahrain",
+    "start": "2027-03-12T15:30:00.000Z",
+    "matches": {}
+  },
+  "f1-2027-r1-sprint": {
+    "checked": "2026-12-10T13:47:23.700527+00:00",
+    "source": "https://www.formula1.com/en/racing/2027/bahrain",
+    "start": "2027-03-13T12:00:00.000Z",
+    "matches": {}
+  },
+  "f1-2027-r1-qualifying": {
+    "checked": "2026-12-10T13:47:23.700527+00:00",
+    "source": "https://www.formula1.com/en/racing/2027/bahrain",
+    "start": "2027-03-13T16:00:00.000Z",
+    "matches": {}
+  },
+  "barca-liga-28": {
+    "checked": "2026-12-10T13:47:23.700527+00:00",
+    "source": "https://www.laliga.com/en-GB/clubs/fc-barcelona/next-matches",
+    "start": "2027-03-14",
+    "matches": {}
   }
 }
