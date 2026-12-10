@@ -34,7 +34,7 @@ def main():
             complete=sum(bool(e.get('location') and len(e['start'])>10 and e.get('home') and e.get('away') and all(e.get('tv',{}).get(c) for c in missing)) for e in rows),
             missing_time=sum(len(e['start'])==10 for e in rows),missing_location=sum(not e.get('location') for e in rows),missing_participants=sum(not(e.get('home') and e.get('away')) for e in rows),missing_tv=missing,
             sources=sorted({e['source'] for e in rows}),adapters=adapters,last_success=max((sources.get(a,{}).get('success','') for a in adapters),default='') or None,
-            status='Teilweise umgesetzt' if rows else 'Offen',automation='Automatische und redaktionelle Quellen' if adapters else 'Redaktionell' if rows else 'Offen'))
-    write('coverage.json',dict(checked=max((v.get('checked','') for v in sources.values()),default=datetime.now(timezone.utc).isoformat()),events=len(events),areas=report))
+            required=not 13<=int(k)<=21, status='Optional: NBA-Highlights' if 13<=int(k)<=21 else 'Teilweise umgesetzt' if rows else 'Offen',automation='Automatische und redaktionelle Quellen' if adapters else 'Redaktionell' if rows else 'Offen'))
+    write('coverage.json',dict(checked=max((v.get('checked','') for v in sources.values()),default=datetime.now(timezone.utc).isoformat()),events=len(events),required_areas=38,required_with_entries=sum(bool(r['stored']) for r in report if r['required']),areas=report))
     print(len(events),"eindeutige Kalender-IDs · 47 Bereiche · UTF-8/CRLF/Faltung, Änderungen und Zeitzonen geprüft")
 if __name__=='__main__':main()
