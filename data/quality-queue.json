@@ -1,0 +1,4178 @@
+[
+  {
+    "id": "juve-uel-6",
+    "title": "Hapoel Be'er Sheva – Juventus",
+    "start": "2026-12-10T17:45:00+00:00",
+    "missing": [
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://www.juventus.com/en/teams/first-team-men/fixtures-results/"
+  },
+  {
+    "id": "box-fury-joshua",
+    "title": "Fury vs Joshua",
+    "start": "2026-12-11",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://www.matchroomboxing.com/events/"
+  },
+  {
+    "id": "nba-cup-26-final",
+    "title": "NBA Cup · Finale",
+    "start": "2026-12-11",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB"
+    ],
+    "source": "https://pr.nba.com/2026-27-nba-regular-season-schedule/"
+  },
+  {
+    "id": "box-bivol-smith",
+    "title": "Bivol vs Smith",
+    "start": "2026-12-12",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://www.matchroomboxing.com/events/"
+  },
+  {
+    "id": "barca-liga-16",
+    "title": "Málaga CF – FC Barcelona",
+    "start": "2026-12-12T17:30:00+00:00",
+    "missing": [
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://www.laliga.com/en-GB/clubs/fc-barcelona/next-matches"
+  },
+  {
+    "id": "tff-317911",
+    "title": "EYÜPSPOR – GALATASARAY A.Ş.",
+    "start": "2026-12-12T19:00:00+03:00",
+    "missing": [
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US",
+      "location"
+    ],
+    "source": "https://www.tff.org/Default.aspx?pageId=29&macId=317911"
+  },
+  {
+    "id": "wa-7181228",
+    "title": "32nd SPAR European Cross Country Championships",
+    "start": "2026-12-13",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://worldathletics.org/competition/calendar-results?startDate=2026-12-13&endDate=2026-12-15"
+  },
+  {
+    "id": "ufc-335-main",
+    "title": "Oliveira vs Lopes · Main Card",
+    "start": "2026-12-13T02:00:00+00:00",
+    "missing": [
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://www.ufc.com/event/ufc-335"
+  },
+  {
+    "id": "real-liga-16",
+    "title": "Real Madrid – CA Osasuna",
+    "start": "2026-12-13T20:00:00+00:00",
+    "missing": [
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://www.laliga.com/en-GB/clubs/real-madrid/next-matches"
+  },
+  {
+    "id": "juve-2627-seriea-15",
+    "title": "Juventus – Monza",
+    "start": "2026-12-14T19:45:00+00:00",
+    "missing": [
+      "TV:DE",
+      "TV:TR",
+      "TV:GB"
+    ],
+    "source": "https://www.juventus.com/en/teams/first-team-men/fixtures-results/"
+  },
+  {
+    "id": "barca-copa-r32",
+    "title": "Real Zaragoza – FC Barcelona",
+    "start": "2026-12-15T20:00:00+00:00",
+    "missing": [
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://www.laliga.com/en-GB/clubs/fc-barcelona/next-matches"
+  },
+  {
+    "id": "real-copa-r32",
+    "title": "Real Ávila – Real Madrid",
+    "start": "2026-12-17T20:00:00+00:00",
+    "missing": [
+      "TV:DE",
+      "TV:TR",
+      "TV:GB"
+    ],
+    "source": "https://www.laliga.com/en-GB/clubs/real-madrid/next-matches"
+  },
+  {
+    "id": "wa-7246635",
+    "title": "Puerto Rican Cross Country Championships",
+    "start": "2026-12-19",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://worldathletics.org/competition/calendar-results?startDate=2026-12-19&endDate=2026-12-20"
+  },
+  {
+    "id": "tff-317925",
+    "title": "GALATASARAY A.Ş. – CORENDON ALANYASPOR",
+    "start": "2026-12-19T19:00:00+03:00",
+    "missing": [
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US",
+      "location"
+    ],
+    "source": "https://www.tff.org/Default.aspx?pageId=29&macId=317925"
+  },
+  {
+    "id": "juve-2627-seriea-16",
+    "title": "Roma – Juventus",
+    "start": "2026-12-19T19:45:00+00:00",
+    "missing": [
+      "TV:DE",
+      "TV:TR",
+      "TV:GB"
+    ],
+    "source": "https://www.juventus.com/en/teams/first-team-men/fixtures-results/"
+  },
+  {
+    "id": "barca-liga-17",
+    "title": "FC Barcelona – Real Sociedad",
+    "start": "2026-12-19T20:00:00+00:00",
+    "missing": [
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://www.laliga.com/en-GB/clubs/fc-barcelona/next-matches"
+  },
+  {
+    "id": "real-liga-17",
+    "title": "RC Deportivo – Real Madrid",
+    "start": "2026-12-20T20:00:00+00:00",
+    "missing": [
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://www.laliga.com/en-GB/clubs/real-madrid/next-matches"
+  },
+  {
+    "id": "tff-376884",
+    "title": "Galatasaray – Muş Spor",
+    "start": "2026-12-23T20:30:00+03:00",
+    "missing": [
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://www.tff.org/Default.aspx?macId=376884&pageId=29"
+  },
+  {
+    "id": "oktagon-100-jotko-muradov",
+    "title": "Jotko – Muradov",
+    "start": "2026-12-29",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://oktagonmma.com/en/events/oktagon-100-prague/"
+  },
+  {
+    "id": "oktagon-100",
+    "title": "OKTAGON 100",
+    "start": "2026-12-29T17:00:00+01:00",
+    "missing": [
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://oktagonmma.com/en/events/oktagon-100-prague/"
+  },
+  {
+    "id": "barca-liga-18",
+    "title": "RCD Espanyol de Barcelona – FC Barcelona",
+    "start": "2027-01-02T20:00:00+00:00",
+    "missing": [
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://www.laliga.com/en-GB/clubs/fc-barcelona/next-matches"
+  },
+  {
+    "id": "real-liga-18",
+    "title": "Real Madrid – Getafe CF",
+    "start": "2027-01-03T15:15:00+00:00",
+    "missing": [
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://www.laliga.com/en-GB/clubs/real-madrid/next-matches"
+  },
+  {
+    "id": "juve-2627-seriea-17",
+    "title": "Bologna – Juventus",
+    "start": "2027-01-03T20:45:00+01:00",
+    "missing": [
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US",
+      "location"
+    ],
+    "source": "https://www.juventus.com/it/news/articoli/serie-a-2026-27-anticipi-e-posticipi-dalla-giornata-tredici-alla-diciannove"
+  },
+  {
+    "id": "juve-2627-seriea-18",
+    "title": "Juventus – Torino",
+    "start": "2027-01-06T12:30:00+01:00",
+    "missing": [
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US",
+      "location"
+    ],
+    "source": "https://www.juventus.com/it/news/articoli/serie-a-2026-27-anticipi-e-posticipi-dalla-giornata-tredici-alla-diciannove"
+  },
+  {
+    "id": "wa-7249622",
+    "title": "Chinese Cross Country Championships 1",
+    "start": "2027-01-09",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://worldathletics.org/competition/calendar-results?startDate=2027-01-10&endDate=2027-01-10"
+  },
+  {
+    "id": "barca-liga-19",
+    "title": "CA Osasuna – FC Barcelona",
+    "start": "2027-01-10",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://www.laliga.com/en-GB/clubs/fc-barcelona/next-matches"
+  },
+  {
+    "id": "real-liga-19",
+    "title": "Real Madrid – Levante UD",
+    "start": "2027-01-10",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://www.laliga.com/en-GB/clubs/real-madrid/next-matches"
+  },
+  {
+    "id": "juve-2627-seriea-19",
+    "title": "Inter – Juventus",
+    "start": "2027-01-10T20:45:00+01:00",
+    "missing": [
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US",
+      "location"
+    ],
+    "source": "https://www.juventus.com/it/news/articoli/serie-a-2026-27-anticipi-e-posticipi-dalla-giornata-tredici-alla-diciannove"
+  },
+  {
+    "id": "tff-317928",
+    "title": "GAZİANTEP FUTBOL KULÜBÜ A.Ş. – GALATASARAY A.Ş.",
+    "start": "2027-01-15T20:00:00+03:00",
+    "missing": [
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US",
+      "location"
+    ],
+    "source": "https://www.tff.org/Default.aspx?pageId=29&macId=317928"
+  },
+  {
+    "id": "barca-liga-20",
+    "title": "FC Barcelona – Elche CF",
+    "start": "2027-01-17",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://www.laliga.com/en-GB/clubs/fc-barcelona/next-matches"
+  },
+  {
+    "id": "real-liga-20",
+    "title": "Málaga CF – Real Madrid",
+    "start": "2027-01-17",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://www.laliga.com/en-GB/clubs/real-madrid/next-matches"
+  },
+  {
+    "id": "ucl-2027-md7-Galatasaray",
+    "title": "Galatasaray – Feyenoord",
+    "start": "2027-01-19T18:45:00+01:00",
+    "missing": [
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US",
+      "location"
+    ],
+    "source": "https://www.uefa.com/uefachampionsleague/news/02a8-2174c9e9019d-f909a77bd77a-1000--2026-27-champions-league-all-the-league-phase-fixtures-and-results-a/"
+  },
+  {
+    "id": "laliga-104760",
+    "title": "Real Madrid – LASK",
+    "start": "2027-01-19T20:00:00+00:00",
+    "missing": [
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://www.laliga.com/en-GB/clubs/real-madrid/next-matches"
+  },
+  {
+    "id": "barca-ucl-7",
+    "title": "Sporting Portugal – FC Barcelona",
+    "start": "2027-01-20T20:00:00+00:00",
+    "missing": [
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://www.laliga.com/en-GB/clubs/fc-barcelona/next-matches"
+  },
+  {
+    "id": "ucl-2027-md7-Manchester United",
+    "title": "Manchester United – Bayern München",
+    "start": "2027-01-20T21:00:00+01:00",
+    "missing": [
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US",
+      "location"
+    ],
+    "source": "https://www.uefa.com/uefachampionsleague/news/02a8-2174c9e9019d-f909a77bd77a-1000--2026-27-champions-league-all-the-league-phase-fixtures-and-results-a/"
+  },
+  {
+    "id": "wrc-wrc-rallye-monte-carlo-2027",
+    "title": "WRC Rallye Monte-Carlo 2027 · Rahmen",
+    "start": "2027-01-21",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://www.wrc.com/en/calendar"
+  },
+  {
+    "id": "juve-uel-7",
+    "title": "Ferencváros – Juventus",
+    "start": "2027-01-21T18:45:00+01:00",
+    "missing": [
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US",
+      "location"
+    ],
+    "source": "https://www.juventus.com/en/news/articles/bianconeri-s-europa-league-calendar-confirmed-29-08-26?appview=true"
+  },
+  {
+    "id": "tff-317943",
+    "title": "ARCA ÇORUM FK – GALATASARAY A.Ş.",
+    "start": "2027-01-23T16:00:00+03:00",
+    "missing": [
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US",
+      "location"
+    ],
+    "source": "https://www.tff.org/Default.aspx?pageId=29&macId=317943"
+  },
+  {
+    "id": "barca-liga-21",
+    "title": "Deportivo Alavés – FC Barcelona",
+    "start": "2027-01-24",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://www.laliga.com/en-GB/clubs/fc-barcelona/next-matches"
+  },
+  {
+    "id": "real-liga-21",
+    "title": "Real Madrid – Real Betis",
+    "start": "2027-01-24",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://www.laliga.com/en-GB/clubs/real-madrid/next-matches"
+  },
+  {
+    "id": "barca-ucl-8",
+    "title": "FC Barcelona – Como",
+    "start": "2027-01-27T20:00:00+00:00",
+    "missing": [
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://www.laliga.com/en-GB/clubs/fc-barcelona/next-matches"
+  },
+  {
+    "id": "laliga-104785",
+    "title": "Shakhtar D. – Real Madrid",
+    "start": "2027-01-27T20:00:00+00:00",
+    "missing": [
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://www.laliga.com/en-GB/clubs/real-madrid/next-matches"
+  },
+  {
+    "id": "ucl-2027-md8-Paris Saint-Germain",
+    "title": "Paris Saint-Germain – Galatasaray",
+    "start": "2027-01-27T21:00:00+01:00",
+    "missing": [
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US",
+      "location"
+    ],
+    "source": "https://www.uefa.com/uefachampionsleague/news/02a8-2174c9e9019d-f909a77bd77a-1000--2026-27-champions-league-all-the-league-phase-fixtures-and-results-a/"
+  },
+  {
+    "id": "juve-uel-8",
+    "title": "Juventus – Real Sociedad",
+    "start": "2027-01-28T21:00:00+01:00",
+    "missing": [
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US",
+      "location"
+    ],
+    "source": "https://www.juventus.com/en/news/articles/bianconeri-s-europa-league-calendar-confirmed-29-08-26?appview=true"
+  },
+  {
+    "id": "barca-liga-22",
+    "title": "FC Barcelona – Valencia CF",
+    "start": "2027-01-31",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://www.laliga.com/en-GB/clubs/fc-barcelona/next-matches"
+  },
+  {
+    "id": "real-liga-22",
+    "title": "Rayo Vallecano – Real Madrid",
+    "start": "2027-01-31",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://www.laliga.com/en-GB/clubs/real-madrid/next-matches"
+  },
+  {
+    "id": "ufc-336-main",
+    "title": "Van vs Kape · Main Card",
+    "start": "2027-01-31T02:00:00+00:00",
+    "missing": [
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://www.ufc.com/event/ufc-336"
+  },
+  {
+    "id": "tff-317954",
+    "title": "GALATASARAY A.Ş. – ERZURUMSPOR FK",
+    "start": "2027-01-31T19:00:00+03:00",
+    "missing": [
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US",
+      "location"
+    ],
+    "source": "https://www.tff.org/Default.aspx?pageId=29&macId=317954"
+  },
+  {
+    "id": "tff-317961",
+    "title": "GÖZTEPE A.Ş. – GALATASARAY A.Ş.",
+    "start": "2027-02-07",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US",
+      "location"
+    ],
+    "source": "https://www.tff.org/Default.aspx?pageId=29&macId=317961"
+  },
+  {
+    "id": "wa-7249800",
+    "title": "Greek Cross Country Championships",
+    "start": "2027-02-07",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://worldathletics.org/competition/calendar-results?startDate=2027-02-07&endDate=2027-02-07"
+  },
+  {
+    "id": "ufc-fight-night-february-06-2027-main",
+    "title": "Salkilld vs Saint Denis · Main Card",
+    "start": "2027-02-07T01:00:00+00:00",
+    "missing": [
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://www.ufc.com/event/ufc-fight-night-february-06-2027"
+  },
+  {
+    "id": "wa-7245700",
+    "title": "Kenyan Cross Country Championships Cum Trials for African Cross Country Championships",
+    "start": "2027-02-13",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://worldathletics.org/competition/calendar-results?startDate=2027-02-12&endDate=2027-02-13"
+  },
+  {
+    "id": "laliga-102488",
+    "title": "Villarreal CF – FC Barcelona",
+    "start": "2027-02-14",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://www.laliga.com/en-GB/clubs/fc-barcelona/next-matches"
+  },
+  {
+    "id": "real-liga-24",
+    "title": "Real Madrid – Athletic Club",
+    "start": "2027-02-14",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://www.laliga.com/en-GB/clubs/real-madrid/next-matches"
+  },
+  {
+    "id": "tff-317966",
+    "title": "GALATASARAY A.Ş. – İSTANBUL BAŞAKŞEHİR FK",
+    "start": "2027-02-14",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US",
+      "location"
+    ],
+    "source": "https://www.tff.org/Default.aspx?pageId=29&macId=317966"
+  },
+  {
+    "id": "wrc-wrc-rally-sweden-2027",
+    "title": "WRC Rally Sweden 2027 · Rahmen",
+    "start": "2027-02-18",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://www.wrc.com/en/calendar"
+  },
+  {
+    "id": "nba-allstar-27",
+    "title": "NBA All-Star Weekend · Rahmen",
+    "start": "2027-02-19",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://pr.nba.com/2026-27-nba-regular-season-schedule/"
+  },
+  {
+    "id": "ufc-337-main",
+    "title": "TBD vs TBD · Main Card",
+    "start": "2027-02-20T22:00:00+00:00",
+    "missing": [
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://www.ufc.com/event/ufc-337"
+  },
+  {
+    "id": "barca-liga-25",
+    "title": "FC Barcelona – Levante UD",
+    "start": "2027-02-21",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://www.laliga.com/en-GB/clubs/fc-barcelona/next-matches"
+  },
+  {
+    "id": "nascar-5700",
+    "title": "DAYTONA 500",
+    "start": "2027-02-21",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB"
+    ],
+    "source": "https://cf.nascar.com/cacher/2027/race_list_basic.json"
+  },
+  {
+    "id": "real-liga-25",
+    "title": "Sevilla FC – Real Madrid",
+    "start": "2027-02-21",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://www.laliga.com/en-GB/clubs/real-madrid/next-matches"
+  },
+  {
+    "id": "tff-317979",
+    "title": "KOCAELİSPOR – GALATASARAY A.Ş.",
+    "start": "2027-02-21",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US",
+      "location"
+    ],
+    "source": "https://www.tff.org/Default.aspx?pageId=29&macId=317979"
+  },
+  {
+    "id": "fiba27-ltu-tur",
+    "title": "Litauen – Türkei",
+    "start": "2027-02-26",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US",
+      "location"
+    ],
+    "source": "https://www.fiba.basketball/en/events/fiba-basketball-world-cup-2027-european-qualifiers"
+  },
+  {
+    "id": "box-ennis-kelly",
+    "title": "Ennis vs Kelly",
+    "start": "2027-02-27",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://www.matchroomboxing.com/events/"
+  },
+  {
+    "id": "wa-7248389",
+    "title": "French Cross Country Championships",
+    "start": "2027-02-27",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://worldathletics.org/competition/calendar-results?startDate=2027-02-28&endDate=2027-02-28"
+  },
+  {
+    "id": "laliga-102499",
+    "title": "Athletic Club – FC Barcelona",
+    "start": "2027-02-28",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://www.laliga.com/en-GB/clubs/fc-barcelona/next-matches"
+  },
+  {
+    "id": "real-liga-26",
+    "title": "Real Madrid – Valencia CF",
+    "start": "2027-02-28",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://www.laliga.com/en-GB/clubs/real-madrid/next-matches"
+  },
+  {
+    "id": "tff-317982",
+    "title": "GALATASARAY A.Ş. – TRABZONSPOR A.Ş.",
+    "start": "2027-02-28",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US",
+      "location"
+    ],
+    "source": "https://www.tff.org/Default.aspx?pageId=29&macId=317982"
+  },
+  {
+    "id": "fiba-tur-ita-2027",
+    "title": "Türkei – Italien",
+    "start": "2027-03-01",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US",
+      "location"
+    ],
+    "source": "https://www.fiba.basketball/en/events/fiba-basketball-world-cup-2027-european-qualifiers"
+  },
+  {
+    "id": "wa-7204665",
+    "title": "European Athletics Indoor Championships",
+    "start": "2027-03-04",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://worldathletics.org/competition/calendar-results?startDate=2027-03-01&endDate=2027-03-08"
+  },
+  {
+    "id": "motogp-8ab8c4e8-5069-499c-a330-42176595b117",
+    "title": "GRAND PRIX OF THAILAND · Rahmen",
+    "start": "2027-03-05",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://api.motogp.pulselive.com/motogp/v1/events?seasonYear=2027"
+  },
+  {
+    "id": "barca-liga-27",
+    "title": "FC Barcelona – Real Betis",
+    "start": "2027-03-07",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://www.laliga.com/en-GB/clubs/fc-barcelona/next-matches"
+  },
+  {
+    "id": "real-liga-27",
+    "title": "Villarreal CF – Real Madrid",
+    "start": "2027-03-07",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://www.laliga.com/en-GB/clubs/real-madrid/next-matches"
+  },
+  {
+    "id": "tff-317997",
+    "title": "KASIMPAŞA A.Ş. – GALATASARAY A.Ş.",
+    "start": "2027-03-07",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US",
+      "location"
+    ],
+    "source": "https://www.tff.org/Default.aspx?pageId=29&macId=317997"
+  },
+  {
+    "id": "wa-7249335",
+    "title": "Tokyo Marathon",
+    "start": "2027-03-07",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://worldathletics.org/competition/calendar-results?startDate=2027-03-01&endDate=2027-03-08"
+  },
+  {
+    "id": "motogp-e1d60873-b02b-4f4b-bb8c-a7a6c5636d46",
+    "title": "GRAND PRIX OF QATAR · Rahmen",
+    "start": "2027-03-12",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://api.motogp.pulselive.com/motogp/v1/events?seasonYear=2027"
+  },
+  {
+    "id": "f1-2027-bahrain-sprint-qualifying",
+    "title": "Sprint Qualifying - Bahrain Grand Prix",
+    "start": "2027-03-12T15:30:00.000Z",
+    "missing": [
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://www.formula1.com/en/racing/2027/bahrain"
+  },
+  {
+    "id": "f1-2027-r1-sprint",
+    "title": "Sprint - Bahrain Grand Prix",
+    "start": "2027-03-13T12:00:00.000Z",
+    "missing": [
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://www.formula1.com/en/racing/2027/bahrain"
+  },
+  {
+    "id": "f1-2027-r1-qualifying",
+    "title": "Qualifying - Bahrain Grand Prix",
+    "start": "2027-03-13T16:00:00.000Z",
+    "missing": [
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://www.formula1.com/en/racing/2027/bahrain"
+  },
+  {
+    "id": "barca-liga-28",
+    "title": "FC Barcelona – RC Deportivo",
+    "start": "2027-03-14",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://www.laliga.com/en-GB/clubs/fc-barcelona/next-matches"
+  },
+  {
+    "id": "real-liga-28",
+    "title": "Real Madrid – RCD Espanyol de Barcelona",
+    "start": "2027-03-14",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://www.laliga.com/en-GB/clubs/real-madrid/next-matches"
+  },
+  {
+    "id": "tff-318004",
+    "title": "GALATASARAY A.Ş. – GENÇLERBİRLİĞİ",
+    "start": "2027-03-14",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US",
+      "location"
+    ],
+    "source": "https://www.tff.org/Default.aspx?pageId=29&macId=318004"
+  },
+  {
+    "id": "f1-2027-r1",
+    "title": "Race - Bahrain Grand Prix",
+    "start": "2027-03-14T15:00:00.000Z",
+    "missing": [
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://www.formula1.com/en/racing/2027/bahrain"
+  },
+  {
+    "id": "wrc-wrc-safari-rally-kenya-2027",
+    "title": "WRC Safari Rally Kenya 2027 · Rahmen",
+    "start": "2027-03-18",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://www.wrc.com/en/calendar"
+  },
+  {
+    "id": "f1-2027-r2-qualifying",
+    "title": "Qualifying - Saudi Arabian Grand Prix",
+    "start": "2027-03-20T17:00:00.000Z",
+    "missing": [
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://www.formula1.com/en/racing/2027/saudi-arabia"
+  },
+  {
+    "id": "laliga-102534",
+    "title": "Rayo Vallecano – FC Barcelona",
+    "start": "2027-03-21",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://www.laliga.com/en-GB/clubs/fc-barcelona/next-matches"
+  },
+  {
+    "id": "real-liga-29",
+    "title": "Celta – Real Madrid",
+    "start": "2027-03-21",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://www.laliga.com/en-GB/clubs/real-madrid/next-matches"
+  },
+  {
+    "id": "tff-318015",
+    "title": "FENERBAHÇE A.Ş. – GALATASARAY A.Ş.",
+    "start": "2027-03-21",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US",
+      "location"
+    ],
+    "source": "https://www.tff.org/Default.aspx?pageId=29&macId=318015"
+  },
+  {
+    "id": "f1-2027-r2",
+    "title": "Race - Saudi Arabian Grand Prix",
+    "start": "2027-03-21T18:00:00.000Z",
+    "missing": [
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://www.formula1.com/en/racing/2027/saudi-arabia"
+  },
+  {
+    "id": "unl-2027-1",
+    "title": "Belgien – Deutschland",
+    "start": "2027-03-25T20:45:00+01:00",
+    "missing": [
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US",
+      "location"
+    ],
+    "source": "https://www.uefa.com/uefanationsleague/news/02a2-1fea18abbcbc-456e846509e7-1000/"
+  },
+  {
+    "id": "unl-2027-2",
+    "title": "Spanien – Frankreich",
+    "start": "2027-03-25T20:45:00+01:00",
+    "missing": [
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US",
+      "location"
+    ],
+    "source": "https://www.uefa.com/uefanationsleague/news/02a2-1fea18abbcbc-456e846509e7-1000/"
+  },
+  {
+    "id": "eq28-I-Türkiye-Slovakia",
+    "title": "Türkiye – Slovakia",
+    "start": "2027-03-26T18:00:00+01:00",
+    "missing": [
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US",
+      "location"
+    ],
+    "source": "https://editorial.uefa.com/resources/02ac-223fc7bd54f3-1a91ca1b4057-1000/eq_26-28_qualifying_group_stage_fixtures_by_group.pdf"
+  },
+  {
+    "id": "unl-2027-3",
+    "title": "Norwegen – England",
+    "start": "2027-03-27T18:00:00+01:00",
+    "missing": [
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US",
+      "location"
+    ],
+    "source": "https://www.uefa.com/uefanationsleague/news/02a2-1fea18abbcbc-456e846509e7-1000/"
+  },
+  {
+    "id": "unl-2027-4",
+    "title": "Niederlande – Portugal",
+    "start": "2027-03-27T20:45:00+01:00",
+    "missing": [
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US",
+      "location"
+    ],
+    "source": "https://www.uefa.com/uefanationsleague/news/02a2-1fea18abbcbc-456e846509e7-1000/"
+  },
+  {
+    "id": "athletics-2027-03-28-14",
+    "title": "World Athletics Road Running Championships Yangzhou 2027",
+    "start": "2027-03-28",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://worldathletics.org/competition/calendar-results?startDate=2027-03-17&endDate=2027-03-31"
+  },
+  {
+    "id": "unl-2027-5",
+    "title": "Frankreich – Spanien",
+    "start": "2027-03-28T20:45:00+02:00",
+    "missing": [
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US",
+      "location"
+    ],
+    "source": "https://www.uefa.com/uefanationsleague/news/02a2-1fea18abbcbc-456e846509e7-1000/"
+  },
+  {
+    "id": "unl-2027-6",
+    "title": "Deutschland – Belgien",
+    "start": "2027-03-28T20:45:00+02:00",
+    "missing": [
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US",
+      "location"
+    ],
+    "source": "https://www.uefa.com/uefanationsleague/news/02a2-1fea18abbcbc-456e846509e7-1000/"
+  },
+  {
+    "id": "eq28-I-San_Marino-Türkiye",
+    "title": "San Marino – Türkiye",
+    "start": "2027-03-29T20:45:00+02:00",
+    "missing": [
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US",
+      "location"
+    ],
+    "source": "https://editorial.uefa.com/resources/02ac-223fc7bd54f3-1a91ca1b4057-1000/eq_26-28_qualifying_group_stage_fixtures_by_group.pdf"
+  },
+  {
+    "id": "unl-2027-7",
+    "title": "England – Norwegen",
+    "start": "2027-03-30T20:45:00+02:00",
+    "missing": [
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US",
+      "location"
+    ],
+    "source": "https://www.uefa.com/uefanationsleague/news/02a2-1fea18abbcbc-456e846509e7-1000/"
+  },
+  {
+    "id": "unl-2027-8",
+    "title": "Portugal – Niederlande",
+    "start": "2027-03-30T20:45:00+02:00",
+    "missing": [
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US",
+      "location"
+    ],
+    "source": "https://www.uefa.com/uefanationsleague/news/02a2-1fea18abbcbc-456e846509e7-1000/"
+  },
+  {
+    "id": "motogp-bf5f3555-1a6a-4f3c-9855-eaaeaae5dec0",
+    "title": "GRAND PRIX OF BRAZIL · Rahmen",
+    "start": "2027-04-02",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://api.motogp.pulselive.com/motogp/v1/events?seasonYear=2027"
+  },
+  {
+    "id": "f1-2027-australia-sprint-qualifying",
+    "title": "Sprint Qualifying - Australian Grand Prix",
+    "start": "2027-04-02T05:30:00.000Z",
+    "missing": [
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://www.formula1.com/en/racing/2027/australia"
+  },
+  {
+    "id": "f1-2027-r3-sprint",
+    "title": "Sprint - Australian Grand Prix",
+    "start": "2027-04-03T01:00:00.000Z",
+    "missing": [
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://www.formula1.com/en/racing/2027/australia"
+  },
+  {
+    "id": "f1-2027-r3-qualifying",
+    "title": "Qualifying - Australian Grand Prix",
+    "start": "2027-04-03T05:00:00.000Z",
+    "missing": [
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://www.formula1.com/en/racing/2027/australia"
+  },
+  {
+    "id": "laliga-102543",
+    "title": "FC Barcelona – Sevilla FC",
+    "start": "2027-04-04",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://www.laliga.com/en-GB/clubs/fc-barcelona/next-matches"
+  },
+  {
+    "id": "real-liga-30",
+    "title": "Real Madrid – Atlético de Madrid",
+    "start": "2027-04-04",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://www.laliga.com/en-GB/clubs/real-madrid/next-matches"
+  },
+  {
+    "id": "tff-318023",
+    "title": "GALATASARAY A.Ş. – TÜMOSAN KONYASPOR",
+    "start": "2027-04-04",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US",
+      "location"
+    ],
+    "source": "https://www.tff.org/Default.aspx?pageId=29&macId=318023"
+  },
+  {
+    "id": "f1-2027-r3",
+    "title": "Race - Australian Grand Prix",
+    "start": "2027-04-04T05:00:00.000Z",
+    "missing": [
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://www.formula1.com/en/racing/2027/australia"
+  },
+  {
+    "id": "wrc-wrc-croatia-rally-2027",
+    "title": "WRC Croatia Rally 2027 · Rahmen",
+    "start": "2027-04-08",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://www.wrc.com/en/calendar"
+  },
+  {
+    "id": "motogp-c10a7ebf-311d-4ad4-9e70-5cdedb820d0e",
+    "title": "GRAND PRIX OF ARGENTINA · Rahmen",
+    "start": "2027-04-09",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://api.motogp.pulselive.com/motogp/v1/events?seasonYear=2027"
+  },
+  {
+    "id": "f1-2027-japan-sprint-qualifying",
+    "title": "Sprint Qualifying - Japanese Grand Prix",
+    "start": "2027-04-09T06:30:00.000Z",
+    "missing": [
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://www.formula1.com/en/racing/2027/japan"
+  },
+  {
+    "id": "f1-2027-r4-sprint",
+    "title": "Sprint - Japanese Grand Prix",
+    "start": "2027-04-10T02:00:00.000Z",
+    "missing": [
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://www.formula1.com/en/racing/2027/japan"
+  },
+  {
+    "id": "f1-2027-r4-qualifying",
+    "title": "Qualifying - Japanese Grand Prix",
+    "start": "2027-04-10T06:00:00.000Z",
+    "missing": [
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://www.formula1.com/en/racing/2027/japan"
+  },
+  {
+    "id": "laliga-102554",
+    "title": "R. Racing Club – FC Barcelona",
+    "start": "2027-04-11",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://www.laliga.com/en-GB/clubs/fc-barcelona/next-matches"
+  },
+  {
+    "id": "real-liga-31",
+    "title": "CA Osasuna – Real Madrid",
+    "start": "2027-04-11",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://www.laliga.com/en-GB/clubs/real-madrid/next-matches"
+  },
+  {
+    "id": "tff-318033",
+    "title": "AMED SPORTİF FAALİYETLER – GALATASARAY A.Ş.",
+    "start": "2027-04-11",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US",
+      "location"
+    ],
+    "source": "https://www.tff.org/Default.aspx?pageId=29&macId=318033"
+  },
+  {
+    "id": "f1-2027-r4",
+    "title": "Race - Japanese Grand Prix",
+    "start": "2027-04-11T06:00:00.000Z",
+    "missing": [
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://www.formula1.com/en/racing/2027/japan"
+  },
+  {
+    "id": "f1-2027-r5-qualifying",
+    "title": "Qualifying - Chinese Grand Prix",
+    "start": "2027-04-17T08:00:00.000Z",
+    "missing": [
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://www.formula1.com/en/racing/2027/china"
+  },
+  {
+    "id": "laliga-102564",
+    "title": "FC Barcelona – RCD Espanyol de Barcelona",
+    "start": "2027-04-18",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://www.laliga.com/en-GB/clubs/fc-barcelona/next-matches"
+  },
+  {
+    "id": "real-liga-32",
+    "title": "Getafe CF – Real Madrid",
+    "start": "2027-04-18",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://www.laliga.com/en-GB/clubs/real-madrid/next-matches"
+  },
+  {
+    "id": "tff-318042",
+    "title": "SAMSUNSPOR A.Ş. – GALATASARAY A.Ş.",
+    "start": "2027-04-18",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US",
+      "location"
+    ],
+    "source": "https://www.tff.org/Default.aspx?pageId=29&macId=318042"
+  },
+  {
+    "id": "f1-2027-r5",
+    "title": "Race - Chinese Grand Prix",
+    "start": "2027-04-18T07:00:00.000Z",
+    "missing": [
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://www.formula1.com/en/racing/2027/china"
+  },
+  {
+    "id": "wa-7249325",
+    "title": "Boston Marathon",
+    "start": "2027-04-19",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://worldathletics.org/competition/calendar-results?startDate=2027-04-16&endDate=2027-04-30"
+  },
+  {
+    "id": "laliga-102570",
+    "title": "Celta – FC Barcelona",
+    "start": "2027-04-21",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://www.laliga.com/en-GB/clubs/fc-barcelona/next-matches"
+  },
+  {
+    "id": "real-liga-33",
+    "title": "Real Madrid – Elche CF",
+    "start": "2027-04-21",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://www.laliga.com/en-GB/clubs/real-madrid/next-matches"
+  },
+  {
+    "id": "motogp-40e6cf1f-72ea-4d93-8e47-3bfbdbcb7482",
+    "title": "GRAND PRIX OF THE UNITED STATES · Rahmen",
+    "start": "2027-04-23",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://api.motogp.pulselive.com/motogp/v1/events?seasonYear=2027"
+  },
+  {
+    "id": "wec-2027-r3",
+    "title": "WEC: 6 Stunden Silverstone · Wochenende",
+    "start": "2027-04-23",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US",
+      "location"
+    ],
+    "source": "https://www.fiawec.com/en/news/fia-wec-reveals-nine-round-2027-calendar-as-series-expands/13598"
+  },
+  {
+    "id": "wa-7249227",
+    "title": "Estonian Cross Country Championships",
+    "start": "2027-04-24",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://worldathletics.org/competition/calendar-results?startDate=2027-04-16&endDate=2027-04-30"
+  },
+  {
+    "id": "wa-7249258",
+    "title": "Lithuanian Cross Country Championships",
+    "start": "2027-04-24",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://worldathletics.org/competition/calendar-results?startDate=2027-04-16&endDate=2027-04-30"
+  },
+  {
+    "id": "wa-7249334",
+    "title": "TCS London Marathon",
+    "start": "2027-04-24",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://worldathletics.org/competition/calendar-results?startDate=2027-04-16&endDate=2027-04-30"
+  },
+  {
+    "id": "tff-318052",
+    "title": "GALATASARAY A.Ş. – BEŞİKTAŞ A.Ş.",
+    "start": "2027-04-25",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US",
+      "location"
+    ],
+    "source": "https://www.tff.org/Default.aspx?pageId=29&macId=318052"
+  },
+  {
+    "id": "fe-13-8",
+    "title": "Monaco E-Prix · Rennen 8",
+    "start": "2027-05-01",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://www.fiaformulae.com/en/news/races/season-13-calendar-where-will-formula-e-be-racing-in-202627"
+  },
+  {
+    "id": "f1-2027-r6-qualifying",
+    "title": "Qualifying - Miami Grand Prix",
+    "start": "2027-05-01T20:00:00.000Z",
+    "missing": [
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://www.formula1.com/en/racing/2027/miami"
+  },
+  {
+    "id": "fe-13-9",
+    "title": "Monaco E-Prix · Rennen 9",
+    "start": "2027-05-02",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://www.fiaformulae.com/en/news/races/season-13-calendar-where-will-formula-e-be-racing-in-202627"
+  },
+  {
+    "id": "laliga-102584",
+    "title": "FC Barcelona – CA Osasuna",
+    "start": "2027-05-02",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://www.laliga.com/en-GB/clubs/fc-barcelona/next-matches"
+  },
+  {
+    "id": "real-liga-34",
+    "title": "Levante UD – Real Madrid",
+    "start": "2027-05-02",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://www.laliga.com/en-GB/clubs/real-madrid/next-matches"
+  },
+  {
+    "id": "tff-318060",
+    "title": "ÇAYKUR RİZESPOR A.Ş. – GALATASARAY A.Ş.",
+    "start": "2027-05-02",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US",
+      "location"
+    ],
+    "source": "https://www.tff.org/Default.aspx?pageId=29&macId=318060"
+  },
+  {
+    "id": "f1-2027-r6",
+    "title": "Race - Miami Grand Prix",
+    "start": "2027-05-02T20:00:00.000Z",
+    "missing": [
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://www.formula1.com/en/racing/2027/miami"
+  },
+  {
+    "id": "supergt-2027-2",
+    "title": "SUPER GT · Fuji · GT500 / GT300",
+    "start": "2027-05-03",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://supergt.net/news_race_report/2027%E5%B9%B4%E3%81%AEsuper-gt%E3%82%AB%E3%83%AC%E3%83%B3%E3%83%80%E3%83%BC%EF%BC%88%E4%BA%88%E5%AE%9A%EF%BC%89%E3%82%92%E7%99%BA%E8%A1%A8"
+  },
+  {
+    "id": "wrc-wrc-rally-islas-canarias-2027",
+    "title": "WRC Rally Islas Canarias 2027 · Rahmen",
+    "start": "2027-05-06",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://www.wrc.com/en/calendar"
+  },
+  {
+    "id": "athletics-2027-05-07-15",
+    "title": "Doha Meeting",
+    "start": "2027-05-07",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://worldathletics.org/competition/calendar-results?startDate=2027-05-01&endDate=2027-05-08"
+  },
+  {
+    "id": "motogp-a86a970e-bcb1-4f61-a401-6a1d440537a3",
+    "title": "GRAND PRIX OF SPAIN · Rahmen",
+    "start": "2027-05-07",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://api.motogp.pulselive.com/motogp/v1/events?seasonYear=2027"
+  },
+  {
+    "id": "fe-13-10",
+    "title": "Berlin E-Prix · Rennen 10",
+    "start": "2027-05-08",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://www.fiaformulae.com/en/news/races/season-13-calendar-where-will-formula-e-be-racing-in-202627"
+  },
+  {
+    "id": "fe-13-11",
+    "title": "Berlin E-Prix · Rennen 11",
+    "start": "2027-05-09",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://www.fiaformulae.com/en/news/races/season-13-calendar-where-will-formula-e-be-racing-in-202627"
+  },
+  {
+    "id": "real-liga-35",
+    "title": "Real Madrid – FC Barcelona",
+    "start": "2027-05-09",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://www.laliga.com/en-GB/clubs/fc-barcelona/next-matches"
+  },
+  {
+    "id": "tff-318064",
+    "title": "GALATASARAY A.Ş. – EYÜPSPOR",
+    "start": "2027-05-09",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US",
+      "location"
+    ],
+    "source": "https://www.tff.org/Default.aspx?pageId=29&macId=318064"
+  },
+  {
+    "id": "wec-2027-r4",
+    "title": "WEC: 6 Stunden Spa · Wochenende",
+    "start": "2027-05-13",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US",
+      "location"
+    ],
+    "source": "https://www.fiawec.com/en/news/fia-wec-reveals-nine-round-2027-calendar-as-series-expands/13598"
+  },
+  {
+    "id": "motogp-4a935298-8a46-4435-9bdb-2a6e0dfac50b",
+    "title": "GRAND PRIX OF FRANCE · Rahmen",
+    "start": "2027-05-14",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://api.motogp.pulselive.com/motogp/v1/events?seasonYear=2027"
+  },
+  {
+    "id": "wa-7220874",
+    "title": "Wanda Diamond League Shanghai",
+    "start": "2027-05-15",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://worldathletics.org/competition/calendar-results?startDate=2027-05-09&endDate=2027-05-16"
+  },
+  {
+    "id": "laliga-102607",
+    "title": "Real Sociedad – FC Barcelona",
+    "start": "2027-05-16",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://www.laliga.com/en-GB/clubs/fc-barcelona/next-matches"
+  },
+  {
+    "id": "real-liga-36",
+    "title": "Real Madrid – R. Racing Club",
+    "start": "2027-05-16",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://www.laliga.com/en-GB/clubs/real-madrid/next-matches"
+  },
+  {
+    "id": "tff-318078",
+    "title": "CORENDON ALANYASPOR – GALATASARAY A.Ş.",
+    "start": "2027-05-16",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US",
+      "location"
+    ],
+    "source": "https://www.tff.org/Default.aspx?pageId=29&macId=318078"
+  },
+  {
+    "id": "f1-2027-canada-sprint-qualifying",
+    "title": "Sprint Qualifying - Canadian Grand Prix",
+    "start": "2027-05-21T20:30:00.000Z",
+    "missing": [
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://www.formula1.com/en/racing/2027/canada"
+  },
+  {
+    "id": "wa-7220875",
+    "title": "Wanda Diamond League Xiamen",
+    "start": "2027-05-22",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://worldathletics.org/competition/calendar-results?startDate=2027-05-17&endDate=2027-05-31"
+  },
+  {
+    "id": "f1-2027-r7-sprint",
+    "title": "Sprint - Canadian Grand Prix",
+    "start": "2027-05-22T16:00:00.000Z",
+    "missing": [
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://www.formula1.com/en/racing/2027/canada"
+  },
+  {
+    "id": "f1-2027-r7-qualifying",
+    "title": "Qualifying - Canadian Grand Prix",
+    "start": "2027-05-22T20:00:00.000Z",
+    "missing": [
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://www.formula1.com/en/racing/2027/canada"
+  },
+  {
+    "id": "laliga-102613",
+    "title": "FC Barcelona – Málaga CF",
+    "start": "2027-05-23",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://www.laliga.com/en-GB/clubs/fc-barcelona/next-matches"
+  },
+  {
+    "id": "real-liga-37",
+    "title": "Deportivo Alavés – Real Madrid",
+    "start": "2027-05-23",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://www.laliga.com/en-GB/clubs/real-madrid/next-matches"
+  },
+  {
+    "id": "tff-318081",
+    "title": "GALATASARAY A.Ş. – GAZİANTEP FUTBOL KULÜBÜ A.Ş.",
+    "start": "2027-05-23",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US",
+      "location"
+    ],
+    "source": "https://www.tff.org/Default.aspx?pageId=29&macId=318081"
+  },
+  {
+    "id": "f1-2027-r7",
+    "title": "Race - Canadian Grand Prix",
+    "start": "2027-05-23T19:00:00.000Z",
+    "missing": [
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://www.formula1.com/en/racing/2027/canada"
+  },
+  {
+    "id": "wa-7220877",
+    "title": "Golden Gala",
+    "start": "2027-05-27",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://worldathletics.org/competition/calendar-results?startDate=2027-05-17&endDate=2027-05-31"
+  },
+  {
+    "id": "motogp-2dc1370c-ddde-46ad-aae0-556f6660b015",
+    "title": "GRAND PRIX OF ITALY · Rahmen",
+    "start": "2027-05-28",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://api.motogp.pulselive.com/motogp/v1/events?seasonYear=2027"
+  },
+  {
+    "id": "fe-13-12",
+    "title": "London E-Prix · Rennen 12",
+    "start": "2027-05-29",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://www.fiaformulae.com/en/news/races/season-13-calendar-where-will-formula-e-be-racing-in-202627"
+  },
+  {
+    "id": "fe-13-13",
+    "title": "London E-Prix · Rennen 13",
+    "start": "2027-05-30",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://www.fiaformulae.com/en/news/races/season-13-calendar-where-will-formula-e-be-racing-in-202627"
+  },
+  {
+    "id": "indy-2027-Indianapolis-500",
+    "title": "111th Running of the Indianapolis 500",
+    "start": "2027-05-30",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB"
+    ],
+    "source": "https://www.indycar.com/Schedule/2027/Indianapolis-500"
+  },
+  {
+    "id": "laliga-102623",
+    "title": "Getafe CF – FC Barcelona",
+    "start": "2027-05-30",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://www.laliga.com/en-GB/clubs/fc-barcelona/next-matches"
+  },
+  {
+    "id": "nascar-5713",
+    "title": "Coca-Cola 600",
+    "start": "2027-05-30",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://cf.nascar.com/cacher/2027/race_list_basic.json"
+  },
+  {
+    "id": "real-liga-38",
+    "title": "Real Madrid – RC Deportivo",
+    "start": "2027-05-30",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://www.laliga.com/en-GB/clubs/real-madrid/next-matches"
+  },
+  {
+    "id": "wa-7220876",
+    "title": "Meeting International Mohammed VI d'Athletisme de Rabat",
+    "start": "2027-05-30",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://worldathletics.org/competition/calendar-results?startDate=2027-05-17&endDate=2027-05-31"
+  },
+  {
+    "id": "wa-7220879",
+    "title": "Olso Bislett Games",
+    "start": "2027-06-03",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://worldathletics.org/competition/calendar-results?startDate=2027-06-01&endDate=2027-06-08"
+  },
+  {
+    "id": "wrc-wrc-forum8-rally-japan-2027",
+    "title": "WRC FORUM8 Rally Japan 2027 · Rahmen",
+    "start": "2027-06-03",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://www.wrc.com/en/calendar"
+  },
+  {
+    "id": "f1-2027-monaco-sprint-qualifying",
+    "title": "Sprint Qualifying - Monaco Grand Prix",
+    "start": "2027-06-04T14:30:00.000Z",
+    "missing": [
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://www.formula1.com/en/racing/2027/monaco"
+  },
+  {
+    "id": "ucl-2027-final",
+    "title": "Champions League: Finale",
+    "start": "2027-06-05",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://www.uefa.com/uefachampionsleague/news/02a6-20d57cfcd03e-407c22a7f465-1000--2026-27-champions-league-teams-dates-draws-format-final-/"
+  },
+  {
+    "id": "f1-2027-r8-sprint",
+    "title": "Sprint - Monaco Grand Prix",
+    "start": "2027-06-05T10:00:00.000Z",
+    "missing": [
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://www.formula1.com/en/racing/2027/monaco"
+  },
+  {
+    "id": "f1-2027-r8-qualifying",
+    "title": "Qualifying - Monaco Grand Prix",
+    "start": "2027-06-05T14:00:00.000Z",
+    "missing": [
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://www.formula1.com/en/racing/2027/monaco"
+  },
+  {
+    "id": "wa-7220880",
+    "title": "BAUHAUS-Galan",
+    "start": "2027-06-06",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://worldathletics.org/competition/calendar-results?startDate=2027-06-01&endDate=2027-06-08"
+  },
+  {
+    "id": "f1-2027-r8",
+    "title": "Race - Monaco Grand Prix",
+    "start": "2027-06-06T13:00:00.000Z",
+    "missing": [
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://www.formula1.com/en/racing/2027/monaco"
+  },
+  {
+    "id": "wec-2027-r5",
+    "title": "WEC: 24 Stunden Le Mans · Wochenende",
+    "start": "2027-06-09",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US",
+      "location"
+    ],
+    "source": "https://www.fiawec.com/en/news/fia-wec-reveals-nine-round-2027-calendar-as-series-expands/13598"
+  },
+  {
+    "id": "unl-2027-25",
+    "title": "Nations League – Halbfinale 1",
+    "start": "2027-06-09T21:00:00+02:00",
+    "missing": [
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US",
+      "location"
+    ],
+    "source": "https://www.uefa.com/uefanationsleague/news/02a2-1fea18abbcbc-456e846509e7-1000/"
+  },
+  {
+    "id": "unl-2027-26",
+    "title": "Nations League – Halbfinale 2",
+    "start": "2027-06-10T21:00:00+02:00",
+    "missing": [
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US",
+      "location"
+    ],
+    "source": "https://www.uefa.com/uefanationsleague/news/02a2-1fea18abbcbc-456e846509e7-1000/"
+  },
+  {
+    "id": "motogp-87010858-4f81-4546-9cfb-2bc0684cc849",
+    "title": "GRAND PRIX OF CATALONIA · Rahmen",
+    "start": "2027-06-11",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://api.motogp.pulselive.com/motogp/v1/events?seasonYear=2027"
+  },
+  {
+    "id": "wa-7204670",
+    "title": "European Athletics Team Championships Second Division",
+    "start": "2027-06-13",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://worldathletics.org/competition/calendar-results?startDate=2027-06-09&endDate=2027-06-15"
+  },
+  {
+    "id": "wa-7240715",
+    "title": "European Athletics Team Championships Third Division",
+    "start": "2027-06-13",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://worldathletics.org/competition/calendar-results?startDate=2027-06-09&endDate=2027-06-15"
+  },
+  {
+    "id": "unl-2027-28",
+    "title": "Nations League – Finale",
+    "start": "2027-06-13T21:00:00+02:00",
+    "missing": [
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US",
+      "location"
+    ],
+    "source": "https://www.uefa.com/uefanationsleague/news/02a2-1fea18abbcbc-456e846509e7-1000/"
+  },
+  {
+    "id": "eq28-I-Türkiye-Azerbaijan",
+    "title": "Türkiye – Azerbaijan",
+    "start": "2027-06-15T20:45:00+02:00",
+    "missing": [
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US",
+      "location"
+    ],
+    "source": "https://editorial.uefa.com/resources/02ac-223fc7bd54f3-1a91ca1b4057-1000/eq_26-28_qualifying_group_stage_fixtures_by_group.pdf"
+  },
+  {
+    "id": "wa-7240714",
+    "title": "European Athletics Team Championships First Division",
+    "start": "2027-06-18",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://worldathletics.org/competition/calendar-results?startDate=2027-06-16&endDate=2027-06-30"
+  },
+  {
+    "id": "f1-2027-r9-qualifying",
+    "title": "Qualifying - Portuguese Grand Prix",
+    "start": "2027-06-19T15:00:00.000Z",
+    "missing": [
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://www.formula1.com/en/racing/2027/portugal"
+  },
+  {
+    "id": "f1-2027-r9",
+    "title": "Race - Portuguese Grand Prix",
+    "start": "2027-06-20T14:00:00.000Z",
+    "missing": [
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://www.formula1.com/en/racing/2027/portugal"
+  },
+  {
+    "id": "wrc-wrc-eko-acropolis-rally-greece-2027",
+    "title": "WRC EKO Acropolis Rally Greece 2027 · Rahmen",
+    "start": "2027-06-24",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://www.wrc.com/en/calendar"
+  },
+  {
+    "id": "motogp-42712efa-4a99-4af3-8869-66197fc5248c",
+    "title": "GRAND PRIX OF THE NETHERLANDS · Rahmen",
+    "start": "2027-06-25",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://api.motogp.pulselive.com/motogp/v1/events?seasonYear=2027"
+  },
+  {
+    "id": "wa-7220881",
+    "title": "Meeting de Paris",
+    "start": "2027-06-25",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://worldathletics.org/competition/calendar-results?startDate=2027-06-16&endDate=2027-06-30"
+  },
+  {
+    "id": "f1-2027-great-britain-sprint-qualifying",
+    "title": "Sprint Qualifying - British Grand Prix",
+    "start": "2027-07-02T15:30:00.000Z",
+    "missing": [
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://www.formula1.com/en/racing/2027/great-britain"
+  },
+  {
+    "id": "wa-7220878",
+    "title": "Prefontaine Classic",
+    "start": "2027-07-03",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://worldathletics.org/competition/calendar-results?startDate=2027-07-01&endDate=2027-07-16"
+  },
+  {
+    "id": "f1-2027-r10-sprint",
+    "title": "Sprint - British Grand Prix",
+    "start": "2027-07-03T11:00:00.000Z",
+    "missing": [
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://www.formula1.com/en/racing/2027/great-britain"
+  },
+  {
+    "id": "f1-2027-r10-qualifying",
+    "title": "Qualifying - British Grand Prix",
+    "start": "2027-07-03T15:00:00.000Z",
+    "missing": [
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://www.formula1.com/en/racing/2027/great-britain"
+  },
+  {
+    "id": "f1-2027-r10",
+    "title": "Race - British Grand Prix",
+    "start": "2027-07-04T14:00:00.000Z",
+    "missing": [
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://www.formula1.com/en/racing/2027/great-britain"
+  },
+  {
+    "id": "wrc-wrc-rally-d-italia-2027",
+    "title": "WRC Rally d'Italia 2027 · Rahmen",
+    "start": "2027-07-08",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://www.wrc.com/en/calendar"
+  },
+  {
+    "id": "motogp-5c4fc7f1-eeca-4f47-b6ef-9187d17da865",
+    "title": "GRAND PRIX OF GERMANY · Rahmen",
+    "start": "2027-07-09",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://api.motogp.pulselive.com/motogp/v1/events?seasonYear=2027"
+  },
+  {
+    "id": "wa-7220882",
+    "title": "Meeting International d’Athlétisme Herculis EBS",
+    "start": "2027-07-09",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://worldathletics.org/competition/calendar-results?startDate=2027-07-01&endDate=2027-07-16"
+  },
+  {
+    "id": "f1-2027-r11-qualifying",
+    "title": "Qualifying - Austrian Grand Prix",
+    "start": "2027-07-10T14:00:00.000Z",
+    "missing": [
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://www.formula1.com/en/racing/2027/austria"
+  },
+  {
+    "id": "f1-2027-r11",
+    "title": "Race - Austrian Grand Prix",
+    "start": "2027-07-11T13:00:00.000Z",
+    "missing": [
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://www.formula1.com/en/racing/2027/austria"
+  },
+  {
+    "id": "wa-7220885",
+    "title": "Athletissima Lausanne",
+    "start": "2027-07-13",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://worldathletics.org/competition/calendar-results?startDate=2027-07-01&endDate=2027-07-16"
+  },
+  {
+    "id": "motogp-519574ff-f733-4630-bbc8-5c8ae7040d16",
+    "title": "GRAND PRIX OF CZECHIA · Rahmen",
+    "start": "2027-07-16",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://api.motogp.pulselive.com/motogp/v1/events?seasonYear=2027"
+  },
+  {
+    "id": "wa-7220883",
+    "title": "London Athletics Meet",
+    "start": "2027-07-17",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://worldathletics.org/competition/calendar-results?startDate=2027-07-17&endDate=2027-07-31"
+  },
+  {
+    "id": "wrc-wrc-delfi-rally-estonia-2027",
+    "title": "WRC Delfi Rally Estonia 2027 · Rahmen",
+    "start": "2027-07-22",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://www.wrc.com/en/calendar"
+  },
+  {
+    "id": "f1-2027-r12-qualifying",
+    "title": "Qualifying - Belgian Grand Prix",
+    "start": "2027-07-24T14:00:00.000Z",
+    "missing": [
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://www.formula1.com/en/racing/2027/belgium"
+  },
+  {
+    "id": "fe-13-21",
+    "title": "Tokio E-Prix · Rennen 21",
+    "start": "2027-07-25",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://www.fiaformulae.com/en/news/races/season-13-calendar-where-will-formula-e-be-racing-in-202627"
+  },
+  {
+    "id": "f1-2027-r12",
+    "title": "Race - Belgian Grand Prix",
+    "start": "2027-07-25T13:00:00.000Z",
+    "missing": [
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://www.formula1.com/en/racing/2027/belgium"
+  },
+  {
+    "id": "wrc-wrc-secto-rally-finland-2027",
+    "title": "WRC Secto Rally Finland 2027 · Rahmen",
+    "start": "2027-07-29",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://www.wrc.com/en/calendar"
+  },
+  {
+    "id": "supergt-2027-4",
+    "title": "SUPER GT · Suzuka · GT500 / GT300",
+    "start": "2027-07-31",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://supergt.net/news_race_report/2027%E5%B9%B4%E3%81%AEsuper-gt%E3%82%AB%E3%83%AC%E3%83%B3%E3%83%80%E3%83%BC%EF%BC%88%E4%BA%88%E5%AE%9A%EF%BC%89%E3%82%92%E7%99%BA%E8%A1%A8"
+  },
+  {
+    "id": "f1-2027-r13-qualifying",
+    "title": "Qualifying - Hungarian Grand Prix",
+    "start": "2027-07-31T14:00:00.000Z",
+    "missing": [
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://www.formula1.com/en/racing/2027/hungary"
+  },
+  {
+    "id": "f1-2027-r13",
+    "title": "Race - Hungarian Grand Prix",
+    "start": "2027-08-01T13:00:00.000Z",
+    "missing": [
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://www.formula1.com/en/racing/2027/hungary"
+  },
+  {
+    "id": "motogp-adb67418-cf62-4369-b074-e998c2e0d951",
+    "title": "GRAND PRIX OF GREAT BRITAIN · Rahmen",
+    "start": "2027-08-13",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://api.motogp.pulselive.com/motogp/v1/events?seasonYear=2027"
+  },
+  {
+    "id": "wa-7220884",
+    "title": "Silesia Kamila Skolimowska Memorial",
+    "start": "2027-08-14",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://worldathletics.org/competition/calendar-results?startDate=2027-08-01&endDate=2027-08-31"
+  },
+  {
+    "id": "wa-7220886",
+    "title": "Memorial van Damme",
+    "start": "2027-08-20",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://worldathletics.org/competition/calendar-results?startDate=2027-08-01&endDate=2027-08-31"
+  },
+  {
+    "id": "wa-7245914",
+    "title": "Australian Cross Country Championships",
+    "start": "2027-08-21",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://worldathletics.org/competition/calendar-results?startDate=2027-08-01&endDate=2027-08-31"
+  },
+  {
+    "id": "wa-7220887",
+    "title": "Weltklasse Zürich",
+    "start": "2027-08-25",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://worldathletics.org/competition/calendar-results?startDate=2027-08-01&endDate=2027-08-31"
+  },
+  {
+    "id": "wrc-wrc-hankook-rally-us-2027",
+    "title": "WRC Hankook Rally US 2027 · Rahmen",
+    "start": "2027-08-26",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://www.wrc.com/en/calendar"
+  },
+  {
+    "id": "motogp-4cbd9219-9732-4f03-9a45-e3dac1d669f4",
+    "title": "GRAND PRIX OF AUSTRIA · Rahmen",
+    "start": "2027-08-27",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://api.motogp.pulselive.com/motogp/v1/events?seasonYear=2027"
+  },
+  {
+    "id": "wa-7249332",
+    "title": "Sydney Marathon",
+    "start": "2027-08-29",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://worldathletics.org/competition/calendar-results?startDate=2027-08-01&endDate=2027-08-31"
+  },
+  {
+    "id": "f1-2027-italy-sprint-qualifying",
+    "title": "Sprint Qualifying - Italian Grand Prix",
+    "start": "2027-09-03T14:30:00.000Z",
+    "missing": [
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://www.formula1.com/en/racing/2027/italy"
+  },
+  {
+    "id": "supergt-2027-1000km",
+    "title": "SUPER GT · Suzuka · GT300 / IGTC",
+    "start": "2027-09-04",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://supergt.net/news_race_report/2027%E5%B9%B4%E3%81%AEsuper-gt%E3%82%AB%E3%83%AC%E3%83%B3%E3%83%80%E3%83%BC%EF%BC%88%E4%BA%88%E5%AE%9A%EF%BC%89%E3%82%92%E7%99%BA%E8%A1%A8"
+  },
+  {
+    "id": "f1-2027-r14-sprint",
+    "title": "Sprint - Italian Grand Prix",
+    "start": "2027-09-04T10:00:00.000Z",
+    "missing": [
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://www.formula1.com/en/racing/2027/italy"
+  },
+  {
+    "id": "f1-2027-r14-qualifying",
+    "title": "Qualifying - Italian Grand Prix",
+    "start": "2027-09-04T14:00:00.000Z",
+    "missing": [
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://www.formula1.com/en/racing/2027/italy"
+  },
+  {
+    "id": "indy-2027-Laguna-Seca",
+    "title": "WeatherTech Raceway Laguna Seca",
+    "start": "2027-09-05",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB"
+    ],
+    "source": "https://www.indycar.com/Schedule/2027/Laguna-Seca"
+  },
+  {
+    "id": "nascar-5727",
+    "title": "Cook Out Southern 500",
+    "start": "2027-09-05",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://cf.nascar.com/cacher/2027/race_list_basic.json"
+  },
+  {
+    "id": "f1-2027-r14",
+    "title": "Race - Italian Grand Prix",
+    "start": "2027-09-05T13:00:00.000Z",
+    "missing": [
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://www.formula1.com/en/racing/2027/italy"
+  },
+  {
+    "id": "motogp-4e69f9e9-fb52-4549-ac1e-1177500d33f8",
+    "title": "GRAND PRIX OF SAN MARINO AND THE RIMINI RIVIERA · Rahmen",
+    "start": "2027-09-10",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://api.motogp.pulselive.com/motogp/v1/events?seasonYear=2027"
+  },
+  {
+    "id": "wa-7216591",
+    "title": "World Athletics Championships Beijing 2027",
+    "start": "2027-09-10",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://worldathletics.org/competitions/world-athletics-championships/iaaf-world-championships-chn-2027-7216591/timetable"
+  },
+  {
+    "id": "wec-2027-r7",
+    "title": "WEC: Lone Star Le Mans · Wochenende",
+    "start": "2027-09-10",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US",
+      "location"
+    ],
+    "source": "https://www.fiawec.com/en/news/fia-wec-reveals-nine-round-2027-calendar-as-series-expands/13598"
+  },
+  {
+    "id": "wa-phase-32898",
+    "title": "Half Marathon Race Walk · women · Final",
+    "start": "2027-09-11T07:00:00+08:00",
+    "missing": [
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://worldathletics.org/competitions/world-athletics-championships/beijing27/timetable"
+  },
+  {
+    "id": "wa-phase-32842",
+    "title": "Half Marathon Race Walk · men · Final",
+    "start": "2027-09-11T09:00:00+08:00",
+    "missing": [
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://worldathletics.org/competitions/world-athletics-championships/beijing27/timetable"
+  },
+  {
+    "id": "f1-2027-r15-qualifying",
+    "title": "Qualifying - Spanish Grand Prix",
+    "start": "2027-09-11T14:00:00.000Z",
+    "missing": [
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://www.formula1.com/en/racing/2027/spain"
+  },
+  {
+    "id": "wa-phase-32801",
+    "title": "100 Metres · men · Final",
+    "start": "2027-09-11T22:18:00+08:00",
+    "missing": [
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://worldathletics.org/competitions/world-athletics-championships/beijing27/timetable"
+  },
+  {
+    "id": "wa-phase-32907",
+    "title": "Marathon · women · Final",
+    "start": "2027-09-12T07:30:00+08:00",
+    "missing": [
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://worldathletics.org/competitions/world-athletics-championships/beijing27/timetable"
+  },
+  {
+    "id": "f1-2027-r15",
+    "title": "Race - Spanish Grand Prix",
+    "start": "2027-09-12T13:00:00.000Z",
+    "missing": [
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://www.formula1.com/en/racing/2027/spain"
+  },
+  {
+    "id": "wa-phase-32860",
+    "title": "100 Metres · women · Final",
+    "start": "2027-09-12T22:18:00+08:00",
+    "missing": [
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://worldathletics.org/competitions/world-athletics-championships/beijing27/timetable"
+  },
+  {
+    "id": "wa-phase-32916",
+    "title": "4x100 Metres Relay · mixed · Final",
+    "start": "2027-09-13T22:18:00+08:00",
+    "missing": [
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://worldathletics.org/competitions/world-athletics-championships/beijing27/timetable"
+  },
+  {
+    "id": "wa-phase-32863",
+    "title": "100 Metres Hurdles · women · Final",
+    "start": "2027-09-14T21:45:00+08:00",
+    "missing": [
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://worldathletics.org/competitions/world-athletics-championships/beijing27/timetable"
+  },
+  {
+    "id": "motogp-f119aae5-3e39-4cf3-9801-9fdec5b5c651",
+    "title": "GRAND PRIX OF ARAGON · Rahmen",
+    "start": "2027-09-17",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://api.motogp.pulselive.com/motogp/v1/events?seasonYear=2027"
+  },
+  {
+    "id": "wa-phase-32871",
+    "title": "200 Metres · women · Final",
+    "start": "2027-09-17T22:00:00+08:00",
+    "missing": [
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://worldathletics.org/competitions/world-athletics-championships/beijing27/timetable"
+  },
+  {
+    "id": "wa-phase-32815",
+    "title": "200 Metres · men · Final",
+    "start": "2027-09-17T22:15:00+08:00",
+    "missing": [
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://worldathletics.org/competitions/world-athletics-championships/beijing27/timetable"
+  },
+  {
+    "id": "wa-phase-32851",
+    "title": "Marathon Race Walk · men · Final",
+    "start": "2027-09-18T07:00:00+08:00",
+    "missing": [
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://worldathletics.org/competitions/world-athletics-championships/beijing27/timetable"
+  },
+  {
+    "id": "wa-phase-32908",
+    "title": "Marathon Race Walk · women · Final",
+    "start": "2027-09-18T07:00:00+08:00",
+    "missing": [
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://worldathletics.org/competitions/world-athletics-championships/beijing27/timetable"
+  },
+  {
+    "id": "wa-phase-32920",
+    "title": "Marathon · men · Final",
+    "start": "2027-09-19T07:30:00+08:00",
+    "missing": [
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://worldathletics.org/competitions/world-athletics-championships/beijing27/timetable"
+  },
+  {
+    "id": "wa-phase-32883",
+    "title": "4x100 Metres Relay · women · Final",
+    "start": "2027-09-19T21:07:00+08:00",
+    "missing": [
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://worldathletics.org/competitions/world-athletics-championships/beijing27/timetable"
+  },
+  {
+    "id": "wa-phase-32827",
+    "title": "4x100 Metres Relay · men · Final",
+    "start": "2027-09-19T21:20:00+08:00",
+    "missing": [
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://worldathletics.org/competitions/world-athletics-championships/beijing27/timetable"
+  },
+  {
+    "id": "f1-2027-r16-qualifying",
+    "title": "Qualifying - Azerbaijan Grand Prix",
+    "start": "2027-09-25T12:00:00.000Z",
+    "missing": [
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://www.formula1.com/en/racing/2027/azerbaijan"
+  },
+  {
+    "id": "eq28-I-Türkiye-QF4-DFT_BEL/GER",
+    "title": "Türkiye – QF4-DFT BEL/GER",
+    "start": "2027-09-25T20:45:00+02:00",
+    "missing": [
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US",
+      "location"
+    ],
+    "source": "https://editorial.uefa.com/resources/02ac-223fc7bd54f3-1a91ca1b4057-1000/eq_26-28_qualifying_group_stage_fixtures_by_group.pdf"
+  },
+  {
+    "id": "wa-7249333",
+    "title": "Generali Berlin Marathon",
+    "start": "2027-09-26",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://worldathletics.org/competition/calendar-results?startDate=2027-09-01&endDate=2027-09-30"
+  },
+  {
+    "id": "f1-2027-r16",
+    "title": "Race - Azerbaijan Grand Prix",
+    "start": "2027-09-26T11:00:00.000Z",
+    "missing": [
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://www.formula1.com/en/racing/2027/azerbaijan"
+  },
+  {
+    "id": "eq28-I-Azerbaijan-Türkiye",
+    "title": "Azerbaijan – Türkiye",
+    "start": "2027-09-28T18:00:00+02:00",
+    "missing": [
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US",
+      "location"
+    ],
+    "source": "https://editorial.uefa.com/resources/02ac-223fc7bd54f3-1a91ca1b4057-1000/eq_26-28_qualifying_group_stage_fixtures_by_group.pdf"
+  },
+  {
+    "id": "wrc-wrc-rally-scotland-2027",
+    "title": "WRC Rally Scotland 2027 · Rahmen",
+    "start": "2027-09-30",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://www.wrc.com/en/calendar"
+  },
+  {
+    "id": "motogp-211e69f0-b521-4df4-95c8-7f890b878a2b",
+    "title": "GRAND PRIX OF PORTUGAL · Rahmen",
+    "start": "2027-10-01",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://api.motogp.pulselive.com/motogp/v1/events?seasonYear=2027"
+  },
+  {
+    "id": "f1-2027-r17-qualifying",
+    "title": "Qualifying - Turkish Grand Prix",
+    "start": "2027-10-02T13:00:00.000Z",
+    "missing": [
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://www.formula1.com/en/racing/2027/turkey"
+  },
+  {
+    "id": "f1-2027-r17",
+    "title": "Race - Turkish Grand Prix",
+    "start": "2027-10-03T12:00:00.000Z",
+    "missing": [
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://www.formula1.com/en/racing/2027/turkey"
+  },
+  {
+    "id": "eq28-I-QF4-DFT_BEL/GER-Türkiye",
+    "title": "QF4-DFT BEL/GER – Türkiye",
+    "start": "2027-10-05T20:45:00+02:00",
+    "missing": [
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US",
+      "location"
+    ],
+    "source": "https://editorial.uefa.com/resources/02ac-223fc7bd54f3-1a91ca1b4057-1000/eq_26-28_qualifying_group_stage_fixtures_by_group.pdf"
+  },
+  {
+    "id": "wa-7250432",
+    "title": "Lithuanian Autumn Cross Country Championships",
+    "start": "2027-10-09",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://worldathletics.org/competition/calendar-results?startDate=2027-10-01&endDate=2027-10-31"
+  },
+  {
+    "id": "f1-2027-r18-qualifying",
+    "title": "Qualifying - Singapore Grand Prix",
+    "start": "2027-10-09T13:00:00.000Z",
+    "missing": [
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://www.formula1.com/en/racing/2027/singapore"
+  },
+  {
+    "id": "wa-7249326",
+    "title": "Bank of America Chicago Marathon",
+    "start": "2027-10-10",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://worldathletics.org/competition/calendar-results?startDate=2027-10-01&endDate=2027-10-31"
+  },
+  {
+    "id": "f1-2027-r18",
+    "title": "Race - Singapore Grand Prix",
+    "start": "2027-10-10T12:00:00.000Z",
+    "missing": [
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://www.formula1.com/en/racing/2027/singapore"
+  },
+  {
+    "id": "motogp-8a664b84-83d8-4eee-9425-e2e9f8af4da5",
+    "title": "GRAND PRIX OF JAPAN · Rahmen",
+    "start": "2027-10-15",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://api.motogp.pulselive.com/motogp/v1/events?seasonYear=2027"
+  },
+  {
+    "id": "wrc-wrc-rally-del-paraguay-2027",
+    "title": "WRC Rally del Paraguay 2027 · Rahmen",
+    "start": "2027-10-21",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://www.wrc.com/en/calendar"
+  },
+  {
+    "id": "motogp-440d38d4-f8db-41fc-810d-a0eb6edcbe7f",
+    "title": "GRAND PRIX OF MALAYSIA · Rahmen",
+    "start": "2027-10-22",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://api.motogp.pulselive.com/motogp/v1/events?seasonYear=2027"
+  },
+  {
+    "id": "f1-2027-r19-qualifying",
+    "title": "Qualifying - United States Grand Prix",
+    "start": "2027-10-23T21:00:00.000Z",
+    "missing": [
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://www.formula1.com/en/racing/2027/united-states"
+  },
+  {
+    "id": "f1-2027-r19",
+    "title": "Race - United States Grand Prix",
+    "start": "2027-10-24T20:00:00.000Z",
+    "missing": [
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://www.formula1.com/en/racing/2027/united-states"
+  },
+  {
+    "id": "motogp-5eabdb09-9562-48c5-b570-95f45340662c",
+    "title": "GRAND PRIX OF INDONESIA · Rahmen",
+    "start": "2027-10-29",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://api.motogp.pulselive.com/motogp/v1/events?seasonYear=2027"
+  },
+  {
+    "id": "f1-2027-r20-qualifying",
+    "title": "Qualifying - Mexican Grand Prix",
+    "start": "2027-10-30T21:00:00.000Z",
+    "missing": [
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://www.formula1.com/en/racing/2027/mexico"
+  },
+  {
+    "id": "f1-2027-r20",
+    "title": "Race - Mexican Grand Prix",
+    "start": "2027-10-31T20:00:00.000Z",
+    "missing": [
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://www.formula1.com/en/racing/2027/mexico"
+  },
+  {
+    "id": "wec-2027-r9",
+    "title": "WEC: 8 Stunden Bahrain · Wochenende",
+    "start": "2027-11-04",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US",
+      "location"
+    ],
+    "source": "https://www.fiawec.com/en/news/fia-wec-reveals-nine-round-2027-calendar-as-series-expands/13598"
+  },
+  {
+    "id": "wrc-wrc-rally-chile-biobío-2027",
+    "title": "WRC Rally Chile Biobío 2027 · Rahmen",
+    "start": "2027-11-04",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://www.wrc.com/en/calendar"
+  },
+  {
+    "id": "f1-2027-brazil-sprint-qualifying",
+    "title": "Sprint Qualifying - São Paulo Grand Prix",
+    "start": "2027-11-05T18:30:00.000Z",
+    "missing": [
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://www.formula1.com/en/racing/2027/brazil"
+  },
+  {
+    "id": "supergt-2027-7",
+    "title": "SUPER GT · Fuji · GT500 / GT300",
+    "start": "2027-11-06",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://supergt.net/news_race_report/2027%E5%B9%B4%E3%81%AEsuper-gt%E3%82%AB%E3%83%AC%E3%83%B3%E3%83%80%E3%83%BC%EF%BC%88%E4%BA%88%E5%AE%9A%EF%BC%89%E3%82%92%E7%99%BA%E8%A1%A8"
+  },
+  {
+    "id": "f1-2027-r21-sprint",
+    "title": "Sprint - São Paulo Grand Prix",
+    "start": "2027-11-06T14:00:00.000Z",
+    "missing": [
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://www.formula1.com/en/racing/2027/brazil"
+  },
+  {
+    "id": "f1-2027-r21-qualifying",
+    "title": "Qualifying - São Paulo Grand Prix",
+    "start": "2027-11-06T18:00:00.000Z",
+    "missing": [
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://www.formula1.com/en/racing/2027/brazil"
+  },
+  {
+    "id": "wa-7249327",
+    "title": "TCS New York City Marathon",
+    "start": "2027-11-07",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://worldathletics.org/competition/calendar-results?startDate=2027-11-01&endDate=2027-11-30"
+  },
+  {
+    "id": "f1-2027-r21",
+    "title": "Race - São Paulo Grand Prix",
+    "start": "2027-11-07T17:00:00.000Z",
+    "missing": [
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://www.formula1.com/en/racing/2027/brazil"
+  },
+  {
+    "id": "eq28-I-Türkiye-San_Marino",
+    "title": "Türkiye – San Marino",
+    "start": "2027-11-11T18:00:00+01:00",
+    "missing": [
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US",
+      "location"
+    ],
+    "source": "https://editorial.uefa.com/resources/02ac-223fc7bd54f3-1a91ca1b4057-1000/eq_26-28_qualifying_group_stage_fixtures_by_group.pdf"
+  },
+  {
+    "id": "motogp-de1c5927-dde4-4b23-ae70-7e2ab9320bf7",
+    "title": "GRAND PRIX OF AUSTRALIA · Rahmen",
+    "start": "2027-11-12",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://api.motogp.pulselive.com/motogp/v1/events?seasonYear=2027"
+  },
+  {
+    "id": "nascar-5736",
+    "title": "NASCAR Cup Series Championship Race",
+    "start": "2027-11-14",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://cf.nascar.com/cacher/2027/race_list_basic.json"
+  },
+  {
+    "id": "eq28-I-Slovakia-Türkiye",
+    "title": "Slovakia – Türkiye",
+    "start": "2027-11-14T20:45:00+01:00",
+    "missing": [
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US",
+      "location"
+    ],
+    "source": "https://editorial.uefa.com/resources/02ac-223fc7bd54f3-1a91ca1b4057-1000/eq_26-28_qualifying_group_stage_fixtures_by_group.pdf"
+  },
+  {
+    "id": "supergt-2027-8",
+    "title": "SUPER GT · Motegi · GT500 / GT300",
+    "start": "2027-11-20",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://supergt.net/news_race_report/2027%E5%B9%B4%E3%81%AEsuper-gt%E3%82%AB%E3%83%AC%E3%83%B3%E3%83%80%E3%83%BC%EF%BC%88%E4%BA%88%E5%AE%9A%EF%BC%89%E3%82%92%E7%99%BA%E8%A1%A8"
+  },
+  {
+    "id": "wa-7249869",
+    "title": "Polish Cross Country Championships",
+    "start": "2027-11-20",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://worldathletics.org/competition/calendar-results?startDate=2027-11-01&endDate=2027-11-30"
+  },
+  {
+    "id": "f1-2027-r22-qualifying",
+    "title": "Qualifying - Las Vegas Grand Prix",
+    "start": "2027-11-20T04:00:00.000Z",
+    "missing": [
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://www.formula1.com/en/racing/2027/las-vegas"
+  },
+  {
+    "id": "f1-2027-r22",
+    "title": "Race - Las Vegas Grand Prix",
+    "start": "2027-11-21T04:00:00.000Z",
+    "missing": [
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://www.formula1.com/en/racing/2027/las-vegas"
+  },
+  {
+    "id": "wrc-wrc-rally-saudi-arabia-2027",
+    "title": "WRC Rally Saudi Arabia 2027 · Rahmen",
+    "start": "2027-11-24",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://www.wrc.com/en/calendar"
+  },
+  {
+    "id": "motogp-196eecc2-c3c7-41d5-a472-fbe01d8515bb",
+    "title": "GRAND PRIX OF VALENCIA · Rahmen",
+    "start": "2027-11-26",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://api.motogp.pulselive.com/motogp/v1/events?seasonYear=2027"
+  },
+  {
+    "id": "f1-2027-qatar-sprint-qualifying",
+    "title": "Sprint Qualifying - Qatar Grand Prix",
+    "start": "2027-12-03T17:30:00.000Z",
+    "missing": [
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://www.formula1.com/en/racing/2027/qatar"
+  },
+  {
+    "id": "f1-2027-r23-sprint",
+    "title": "Sprint - Qatar Grand Prix",
+    "start": "2027-12-04T14:00:00.000Z",
+    "missing": [
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://www.formula1.com/en/racing/2027/qatar"
+  },
+  {
+    "id": "f1-2027-r23-qualifying",
+    "title": "Qualifying - Qatar Grand Prix",
+    "start": "2027-12-04T18:00:00.000Z",
+    "missing": [
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://www.formula1.com/en/racing/2027/qatar"
+  },
+  {
+    "id": "f1-2027-r23",
+    "title": "Race - Qatar Grand Prix",
+    "start": "2027-12-05T16:00:00.000Z",
+    "missing": [
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://www.formula1.com/en/racing/2027/qatar"
+  },
+  {
+    "id": "f1-2027-united-arab-emirates-sprint-qualifying",
+    "title": "Sprint Qualifying - Abu Dhabi Grand Prix",
+    "start": "2027-12-10T13:30:00.000Z",
+    "missing": [
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://www.formula1.com/en/racing/2027/united-arab-emirates"
+  },
+  {
+    "id": "f1-2027-r24-sprint",
+    "title": "Sprint - Abu Dhabi Grand Prix",
+    "start": "2027-12-11T10:00:00.000Z",
+    "missing": [
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://www.formula1.com/en/racing/2027/united-arab-emirates"
+  },
+  {
+    "id": "f1-2027-r24-qualifying",
+    "title": "Qualifying - Abu Dhabi Grand Prix",
+    "start": "2027-12-11T14:00:00.000Z",
+    "missing": [
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://www.formula1.com/en/racing/2027/united-arab-emirates"
+  },
+  {
+    "id": "wa-7204675",
+    "title": "33rd SPAR European Cross Country Championships",
+    "start": "2027-12-12",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://worldathletics.org/competition/calendar-results?startDate=2027-12-01&endDate=2027-12-31"
+  },
+  {
+    "id": "f1-2027-r24",
+    "title": "Race - Abu Dhabi Grand Prix",
+    "start": "2027-12-12T13:00:00.000Z",
+    "missing": [
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://www.formula1.com/en/racing/2027/united-arab-emirates"
+  },
+  {
+    "id": "wa-7240486",
+    "title": "World Athletics Indoor Championships Odisha 2028",
+    "start": "2028-03-03",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://worldathletics.org/competitions/world-athletics-indoor-championships/iaaf-world-indoor-championships-ind-2028-7240486/timetable"
+  },
+  {
+    "id": "wa-7216921",
+    "title": "World Athletics Relays Nassau 2028",
+    "start": "2028-04-22",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://worldathletics.org/competitions/world-athletics-relays/iaaf-world-relays-bah-2028-7216921/timetable"
+  },
+  {
+    "id": "wa-7246845",
+    "title": "Wanda Diamond League Xiamen",
+    "start": "2028-04-22",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://worldathletics.org/competition/calendar-results?startDate=2028-01-01&endDate=2034-12-31"
+  },
+  {
+    "id": "wa-7246846",
+    "title": "Wanda Diamond League Shanghai",
+    "start": "2028-05-06",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://worldathletics.org/competition/calendar-results?startDate=2028-01-01&endDate=2034-12-31"
+  },
+  {
+    "id": "wa-7246847",
+    "title": "Doha Meeting",
+    "start": "2028-05-12",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://worldathletics.org/competition/calendar-results?startDate=2028-01-01&endDate=2034-12-31"
+  },
+  {
+    "id": "wa-7246848",
+    "title": "Meeting International Mohammed VI d'Athletisme de Rabat",
+    "start": "2028-05-21",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://worldathletics.org/competition/calendar-results?startDate=2028-01-01&endDate=2034-12-31"
+  },
+  {
+    "id": "wa-7246849",
+    "title": "Oslo Bislett Games",
+    "start": "2028-05-24",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://worldathletics.org/competition/calendar-results?startDate=2028-01-01&endDate=2034-12-31"
+  },
+  {
+    "id": "wa-7246850",
+    "title": "Golden Gala",
+    "start": "2028-05-26",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://worldathletics.org/competition/calendar-results?startDate=2028-01-01&endDate=2034-12-31"
+  },
+  {
+    "id": "wa-7246851",
+    "title": "BAUHAUS-Galan",
+    "start": "2028-05-28",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://worldathletics.org/competition/calendar-results?startDate=2028-01-01&endDate=2034-12-31"
+  },
+  {
+    "id": "wa-7226237",
+    "title": "European Athletics Championships",
+    "start": "2028-06-03",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://worldathletics.org/competition/calendar-results?startDate=2028-01-01&endDate=2034-12-31"
+  },
+  {
+    "id": "wa-7246852",
+    "title": "London Athletics Meet",
+    "start": "2028-07-01",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://worldathletics.org/competition/calendar-results?startDate=2028-01-01&endDate=2034-12-31"
+  },
+  {
+    "id": "euro28-0704-wembleystadium",
+    "title": "EM 2028 · Halbfinale 1",
+    "start": "2028-07-04",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://www.uefa.com/euro2028/news/029f-1f316a6367f1-98285072ea82-1000--euro-2028-fixtures-by-venue-which-games-take-place-where/"
+  },
+  {
+    "id": "euro28-0705-wembleystadium",
+    "title": "EM 2028 · Halbfinale 2",
+    "start": "2028-07-05",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://www.uefa.com/euro2028/news/029f-1f316a6367f1-98285072ea82-1000--euro-2028-fixtures-by-venue-which-games-take-place-where/"
+  },
+  {
+    "id": "euro28-0709-wembleystadium",
+    "title": "EM 2028 · Finale",
+    "start": "2028-07-09T18:00:00+02:00",
+    "missing": [
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://www.uefa.com/euro2028/news/029f-1f316a6367f1-98285072ea82-1000--euro-2028-fixtures-by-venue-which-games-take-place-where/"
+  },
+  {
+    "id": "la28-open",
+    "title": "Los Angeles 2028 · Eröffnungsfeier",
+    "start": "2028-07-14",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://la28.org/en/newsroom/LA28_Announces_Games_Dates.html"
+  },
+  {
+    "id": "la28-close",
+    "title": "Los Angeles 2028 · Abschluss der Spiele",
+    "start": "2028-07-30",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://la28.org/en/newsroom/LA28_Announces_Games_Dates.html"
+  },
+  {
+    "id": "wa-7246853",
+    "title": "Prefontaine Classic",
+    "start": "2028-08-05",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://worldathletics.org/competition/calendar-results?startDate=2028-01-01&endDate=2034-12-31"
+  },
+  {
+    "id": "wa-7246854",
+    "title": "Meeting International d’Athlétisme Herculis EBS",
+    "start": "2028-08-11",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://worldathletics.org/competition/calendar-results?startDate=2028-01-01&endDate=2034-12-31"
+  },
+  {
+    "id": "wa-7246855",
+    "title": "Meeting de Paris",
+    "start": "2028-08-17",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://worldathletics.org/competition/calendar-results?startDate=2028-01-01&endDate=2034-12-31"
+  },
+  {
+    "id": "wa-7246856",
+    "title": "Silesia Kamila Skolimowska Memorial",
+    "start": "2028-08-20",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://worldathletics.org/competition/calendar-results?startDate=2028-01-01&endDate=2034-12-31"
+  },
+  {
+    "id": "wa-7246857",
+    "title": "Memorial van Damme",
+    "start": "2028-08-25",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://worldathletics.org/competition/calendar-results?startDate=2028-01-01&endDate=2034-12-31"
+  },
+  {
+    "id": "wa-7246858",
+    "title": "Athletissima Lausanne",
+    "start": "2028-09-01",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://worldathletics.org/competition/calendar-results?startDate=2028-01-01&endDate=2034-12-31"
+  },
+  {
+    "id": "wa-7246859",
+    "title": "Weltklasse Zürich",
+    "start": "2028-09-06",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://worldathletics.org/competition/calendar-results?startDate=2028-01-01&endDate=2034-12-31"
+  },
+  {
+    "id": "wa-7241088",
+    "title": "34th SPAR European Cross Country Championships",
+    "start": "2028-12-10",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://worldathletics.org/competition/calendar-results?startDate=2028-01-01&endDate=2034-12-31"
+  },
+  {
+    "id": "wa-7241077",
+    "title": "European Athletics Indoor Championships",
+    "start": "2029-03-01",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://worldathletics.org/competition/calendar-results?startDate=2028-01-01&endDate=2034-12-31"
+  },
+  {
+    "id": "wa-7241079",
+    "title": "European Athletics Team Championships Second Division",
+    "start": "2029-06-19",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://worldathletics.org/competition/calendar-results?startDate=2028-01-01&endDate=2034-12-31"
+  },
+  {
+    "id": "wa-7241080",
+    "title": "European Athletics Team Championships Third Division",
+    "start": "2029-06-19",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://worldathletics.org/competition/calendar-results?startDate=2028-01-01&endDate=2034-12-31"
+  },
+  {
+    "id": "wa-7241078",
+    "title": "European Athletics Team Championships First Division",
+    "start": "2029-06-22",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://worldathletics.org/competition/calendar-results?startDate=2028-01-01&endDate=2034-12-31"
+  },
+  {
+    "id": "wa-7250322",
+    "title": "World Athletics Championships Nairobi 2029",
+    "start": "2029-09-08",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://worldathletics.org/competitions/world-athletics-championships/iaaf-world-championships-ken-2029-7250322/timetable"
+  },
+  {
+    "id": "wa-7241089",
+    "title": "35th SPAR European Cross Country Championships",
+    "start": "2029-12-09",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://worldathletics.org/competition/calendar-results?startDate=2028-01-01&endDate=2034-12-31"
+  },
+  {
+    "id": "wa-7240487",
+    "title": "World Athletics Indoor Championships Astana 2030",
+    "start": "2030-03-15",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://worldathletics.org/competitions/world-athletics-indoor-championships/iaaf-world-indoor-championships-kaz-2030-7240487/timetable"
+  },
+  {
+    "id": "worldcup2030-final",
+    "title": "WM 2030 · Finale (vorgesehen)",
+    "start": "2030-07-21",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US",
+      "location"
+    ],
+    "source": "https://inside.fifa.com/tournament-organisation/world-cup-2030"
+  }
+]
