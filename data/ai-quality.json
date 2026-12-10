@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-10T14:17:51.528174+00:00",
+  "checked": "2026-12-10T14:40:07.381171+00:00",
   "processed": 12,
   "pages": 0,
   "ai_calls": 0,
@@ -73,6 +73,78 @@
     },
     "real-copa-r32": {
       "checked": "2026-12-10T14:17:51.528174+00:00",
+      "errors": [],
+      "pages": 0,
+      "calls": 0
+    },
+    "wa-7246635": {
+      "checked": "2026-12-10T14:40:07.381171+00:00",
+      "errors": [],
+      "pages": 0,
+      "calls": 0
+    },
+    "tff-317925": {
+      "checked": "2026-12-10T14:40:07.381171+00:00",
+      "errors": [],
+      "pages": 0,
+      "calls": 0
+    },
+    "juve-2627-seriea-16": {
+      "checked": "2026-12-10T14:40:07.381171+00:00",
+      "errors": [],
+      "pages": 0,
+      "calls": 0
+    },
+    "barca-liga-17": {
+      "checked": "2026-12-10T14:40:07.381171+00:00",
+      "errors": [],
+      "pages": 0,
+      "calls": 0
+    },
+    "real-liga-17": {
+      "checked": "2026-12-10T14:40:07.381171+00:00",
+      "errors": [],
+      "pages": 0,
+      "calls": 0
+    },
+    "tff-376884": {
+      "checked": "2026-12-10T14:40:07.381171+00:00",
+      "errors": [],
+      "pages": 0,
+      "calls": 0
+    },
+    "oktagon-100-jotko-muradov": {
+      "checked": "2026-12-10T14:40:07.381171+00:00",
+      "errors": [],
+      "pages": 0,
+      "calls": 0
+    },
+    "oktagon-100": {
+      "checked": "2026-12-10T14:40:07.381171+00:00",
+      "errors": [],
+      "pages": 0,
+      "calls": 0
+    },
+    "barca-liga-18": {
+      "checked": "2026-12-10T14:40:07.381171+00:00",
+      "errors": [],
+      "pages": 0,
+      "calls": 0
+    },
+    "real-liga-18": {
+      "checked": "2026-12-10T14:40:07.381171+00:00",
+      "errors": [],
+      "pages": 0,
+      "calls": 0
+    },
+    "juve-2627-seriea-17": {
+      "checked": "2026-12-10T14:40:07.381171+00:00",
+      "errors": [],
+      "pages": 0,
+      "calls": 0
+    },
+    "juve-2627-seriea-18": {
+      "checked": "2026-12-10T14:40:07.381171+00:00",
       "errors": [],
       "pages": 0,
       "calls": 0
