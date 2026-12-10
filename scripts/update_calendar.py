@@ -22,6 +22,39 @@ def utc(value):
 def when(key,value):
     if len(value)==10:return key+";VALUE=DATE:"+date.fromisoformat(value).strftime("%Y%m%d")
     return key+":"+utc(value)
+def personal_events(events):
+    """Keep full database for website; select a compact subscription."""
+    import re
+    top=r'real madrid|barcelona|galatasaray|juventus|bayern|dortmund|liverpool|arsenal|chelsea|manchester city|manchester united|paris saint|psg|inter milan|ac milan|atlético|atletico'
+    nations=r'germany|deutschland|france|frankreich|spain|spanien|england|portugal|italy|italien|netherlands|niederlande|brazil|brasilien|argentina|argentinien'
+    def keep(e):
+        a=set(e['areas']); t=e['title'].lower(); r=str(e.get('round') or '').lower(); c=e['competition'].lower(); x=t+' '+r
+        if a & {1,2,3,4,5,12}:return True
+        if a & {7,8,9,10,11,6}:
+            if re.search(r'final|viertel|halbfinal|achtelfinal|round of 16|quarter|semi|eröffnung|opening',x):return True
+            return len(re.findall(top if 6 in a else nations,t))>=2
+        if a & {15,18,19}:return True
+        if 22 in a:return bool(re.match(r'qualifying|sprint|race\b',t)) and 'practice' not in t
+        if 23 in a:return 'test' not in t and ('grand prix' in t or bool(re.search(r'qualifying|sprint|race',t)))
+        if 24 in a:return bool(re.search(r'daytona 500|coca.cola 600|southern 500|brickyard|championship|finale',t))
+        if 25 in a:return bool(re.search(r'indianapolis 500|indy 500|finale|championship',t)) or e is last.get(25)
+        if 26 in a:return bool(re.search(r'monaco|berlin|london|finale',t)) or e is last.get(26)
+        if 27 in a:return bool(re.search(r'le mans|spa|silverstone|bahrain',t))
+        if 28 in a:return 'rahmen' in t or 'stage' not in t and 'etappe' not in t
+        if 29 in a:return bool(re.search(r'suzuka|fuji',t)) or e is last.get(29)
+        if 30 in a:return bool(re.search(r'eröffnung|abschluss|opening|closing|final',x))
+        if 31 in a:return ('world athletics championships' in t or ('final' in r and 'semi' not in r and bool(re.search(r'100 metres|200 metres|4x100|marathon|decathlon|heptathlon',t))))
+        if a & {32,33,34,38,39,40,41}:return not bool(re.search(r'qualification|preliminary|round 1',x))
+        if 35 in a:return True
+        if a & {36,37,43}:return False
+        if 42 in a:return 'marathon' in t and not re.search(r'half|halb|relay',t) and bool(re.search(r'berlin|london|boston|chicago|new york|tokyo|sydney|paris',t))
+        if 44 in a:return bool(re.search(r'fury|joshua|bivol|usyk|canelo|ennis|titel|world title|championship',x))
+        if 45 in a:return bool(re.search(r'/ufc-\d+(?:/|$)',e['source'])) or bool(re.search(r'oliveira|pereira|topuria|makhachev|saint denis',t))
+        if 46 in a:return 'oktagon' in t or 'hauptkampf' in r
+        return False
+    last={n:max((e for e in events if n in e['areas'] and e['start'][:4] in ('2026','2027')),key=lambda e:e['start'],default=None) for n in (25,26,29)}
+    return [e for e in events if keep(e)]
+
 def render(events):
     lines=["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//Sportzentrale//Kalender//DE","CALSCALE:GREGORIAN","METHOD:PUBLISH","X-WR-CALNAME:Sportzentrale","X-WR-TIMEZONE:Europe/Berlin"]
     seen=set()
@@ -56,7 +89,7 @@ def render(events):
     return ("\r\n".join(map(fold,lines+["END:VCALENDAR"]))+"\r\n").encode()
 if __name__=="__main__":
     events=json.loads((ROOT/'data/events.json').read_text())
-    content=render(events)
+    content=render(personal_events(events))
     assert max(map(len,content.split(b'\r\n')))<=75
     (ROOT/'sportkalender.ics').write_bytes(content)
     print(f"{len(events)} VEVENTs")
