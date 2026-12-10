@@ -1,0 +1,88 @@
+name: Recherche-Praxistest
+on:
+  workflow_dispatch:
+  push:
+    paths: ['.github/workflows/research-probe.yml']
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Browser installieren
+        run: |
+          pip install playwright
+          python -m playwright install --with-deps chromium
+      - name: Echte Quellen testen
+        run: |
+          python - <<'PY'
+          import json, re
+          from playwright.sync_api import sync_playwright
+          urls = {
+            'DE':'https://www.sport.de/tv-programm/',
+            'TR':'https://www.trtspor.com.tr/yayin-akisi',
+            'GB':'https://www.live-footballontv.com/',
+            'US':'https://www.espn.com/watch/schedule',
+            'international':'https://www.livesoccertv.com/',
+            'boxing':'https://www.matchroomboxing.com/events/',
+            'mma':'https://www.ufc.com/events',
+            'motorsport':'https://www.formula1.com/en/racing/2027',
+            'athletics':'https://worldathletics.org/competition/calendar-results',
+            'basketball':'https://www.fiba.basketball/'
+          }
+          report={}
+          with sync_playwright() as p:
+              browser=p.chromium.launch()
+              for key,url in urls.items():
+                  page=browser.new_page(locale='en-GB')
+                  try:
+                      response=page.goto(url,wait_until='domcontentloaded',timeout=20000)
+                      page.wait_for_timeout(2500)
+                      body=page.locator('body').inner_text(timeout=5000)
+                      blocked=bool(re.search(r'access denied|verify you are human|just a moment|captcha',body[:1500],re.I))
+                      lines=[x.strip() for x in body.splitlines() if x.strip()]
+                      report[key]={'url':page.url,'http':response.status if response else None,'blocked':blocked,'characters':len(body),'sample':lines[:180]}
+                  except Exception as exc:
+                      report[key]={'url':url,'error':str(exc)}
+                  finally:
+                      page.close()
+                  print(key,json.dumps({k:v for k,v in report[key].items() if k!='sample'}),flush=True)
+              browser.close()
+          with open('research-probe.json','w') as f: json.dump(report,f,ensure_ascii=False,indent=2)
+          PY
+      - name: KI anhand echter Quelltexte testen
+        run: |
+          curl -fsSL https://ollama.com/install.sh -o /tmp/install.sh
+          sh /tmp/install.sh
+          nohup ollama serve >/tmp/ollama.log 2>&1 &
+          for i in {1..30}; do curl -fsS http://127.0.0.1:11434/api/tags && break; sleep 2; done
+          ollama pull qwen2.5:7b
+          python - <<'PY'
+          import json, urllib.request
+          report=json.load(open('research-probe.json'))
+          results={}
+          for key,row in report.items():
+              if row.get('blocked') or row.get('http')!=200 or not row.get('sample'): continue
+              source='\n'.join(row['sample'])[:10000]
+              prompt='Extrahiere einen konkreten Sporttermin mit Datum, Uhrzeit und Sender nur soweit explizit belegt. Schreibe eine individuelle deutsche Kurzinfo. Keine Vermutungen. Gib JSON mit title,date,time,channel,summary,evidence zurück. Evidence muss ein wörtlicher Ausschnitt sein. Wenn kein Termin vorhanden, title leer lassen. Quelltext:\n'+source
+              try:
+                  req=urllib.request.Request('http://127.0.0.1:11434/api/generate',data=json.dumps({'model':'qwen2.5:7b','prompt':prompt,'stream':False,'format':'json','options':{'temperature':0,'num_predict':350}}).encode(),headers={'Content-Type':'application/json'})
+                  with urllib.request.urlopen(req,timeout=90) as r: answer=json.loads(json.load(r)['response'])
+                  evidence=answer.get('evidence','')
+                  results[key]={'answer':answer,'evidence_exact':isinstance(evidence,str) and bool(evidence) and evidence in source}
+              except Exception as exc: results[key]={'error':str(exc)}
+              print(key,json.dumps(results[key],ensure_ascii=False),flush=True)
+          with open('research-ai-probe.json','w') as f: json.dump(results,f,ensure_ascii=False,indent=2)
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: research-probe
+          path: research-*-probe.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: browser-probe
+          path: research-probe.json
