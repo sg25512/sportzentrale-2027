@@ -63,35 +63,17 @@ def render(events):
         if uid in seen or not e['source'].startswith('https://'):raise ValueError(uid)
         seen.add(uid)
         stamp=utc(e['updated'])
-        desc=[]
-        if e.get('research_summary'):
-            desc.extend(["KURZINFO",e['research_summary']])
-        if e.get('description'):desc.append(e['description'])
-        for field,label in [('round','Phase / Spieltag'),('location','Austragungsort')]:
+        desc=["Wettbewerb: "+e['competition']]
+        for field,label in [('round','Phase / Spieltag'),('season','Saison'),('location','Austragungsort'),('country','Land')]:
             if e.get(field):desc.append(label+": "+str(e[field]))
-        if e.get('summary_source'):desc.append("Hintergrundquelle: "+e['summary_source'])
-        desc.append("ZEITEN")
-        if e.get('end') and len(e['end'])>10:
-            desc.append("Ende (Berlin): "+datetime.fromisoformat(e['end']).astimezone(ZoneInfo("Europe/Berlin")).strftime("%d.%m.%Y %H:%M"))
-
-        if len(e['start'])==10:desc.append("Ganztägige Anzeige · Uhrzeit offen")
+        if e.get('description'):desc.append(e['description'])
+        if len(e['start'])==10:desc.append("Uhrzeit noch offen – ganztägige Anzeige.")
         else:
             dt=datetime.fromisoformat(e['start'])
-            desc.append("Berlin: "+dt.astimezone(ZoneInfo("Europe/Berlin")).strftime("%d.%m.%Y %H:%M %Z"))
-            if e.get('zone'):desc.append("Ortszeit: "+dt.astimezone(ZoneInfo(e['zone'])).strftime("%H:%M %Z"))
-        desc.append('TV UND STREAMING')
-        for code in ('DE','TR','GB','US'):
-            details=e.get('broadcast',{}).get(code,[])
-            exact=[b['channel'] for b in details if b.get('access')=='Einzeltermin: Quellenbeleg' and b.get('channel')]
-            channels=list(dict.fromkeys(e.get('tv',{}).get(code,[])+exact))
-            desc.append(code+": "+(", ".join(channels) or ("Konkrete Übertragung offen; Anbieterhinweise unten" if details else "Übertragung nicht verifiziert")))
-            for b in details:
-                if not b.get('source','').startswith('https://'):continue
-                parts=[b.get('channel',''),b.get('platform',''),b.get('access','')]
-                if b.get('start'):
-                    parts.append("Sendebeginn: "+datetime.fromisoformat(b['start']).astimezone(ZoneInfo("Europe/Berlin")).strftime("%d.%m.%Y %H:%M %Z"))
-                desc.append(" · ".join(filter(None,parts))+" | "+b['source'])
-        desc.append('Veranstaltungsquelle: '+e['source'])
+            desc.append("Beginn (Berlin): "+dt.astimezone(ZoneInfo("Europe/Berlin")).strftime("%d.%m.%Y %H:%M %Z"))
+        if e.get('end') and len(e['end'])>10:
+            desc.append("Ende (Berlin): "+datetime.fromisoformat(e['end']).astimezone(ZoneInfo("Europe/Berlin")).strftime("%d.%m.%Y %H:%M"))
+        desc.extend(["","Aktuelle Veranstaltungsinformationen und Zeitplan:",e['source']])
         lines+=["BEGIN:VEVENT","UID:"+esc(uid)+"@sportzentrale-2027","DTSTAMP:"+stamp,"LAST-MODIFIED:"+stamp,"SEQUENCE:"+str(e['sequence']),when("DTSTART",e['start'])]
         if e.get('end'):
             if len(e['end'])==10 and len(e['start'])!=10:raise ValueError(uid)
