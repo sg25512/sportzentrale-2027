@@ -1,0 +1,1355 @@
+[
+ {
+  "id": "ucl-2027-md7-Bodø/Glimt",
+  "title": "Bodø/Glimt – Atlético de Madrid",
+  "start": "2027-01-19T18:45:00+01:00",
+  "source": "https://www.uefa.com/uefachampionsleague/news/02a8-2174c9e9019d-f909a77bd77a-1000--2026-27-champions-league-all-the-league-phase-fixtures-and-results-a/",
+  "areas": [
+   6
+  ],
+  "sport": "Fußball",
+  "competition": "Champions League",
+  "home": "Bodø/Glimt",
+  "away": "Atlético de Madrid",
+  "round": "7",
+  "favorite": false,
+  "checked": "2026-12-10"
+ },
+ {
+  "id": "ucl-2027-md7-Galatasaray",
+  "title": "Galatasaray – Feyenoord",
+  "start": "2027-01-19T18:45:00+01:00",
+  "source": "https://www.uefa.com/uefachampionsleague/news/02a8-2174c9e9019d-f909a77bd77a-1000--2026-27-champions-league-all-the-league-phase-fixtures-and-results-a/",
+  "areas": [
+   6,
+   2
+  ],
+  "sport": "Fußball",
+  "competition": "Champions League",
+  "home": "Galatasaray",
+  "away": "Feyenoord",
+  "round": "7",
+  "favorite": true,
+  "checked": "2026-12-10"
+ },
+ {
+  "id": "ucl-2027-md7-AEK Athens",
+  "title": "AEK Athens – Roma",
+  "start": "2027-01-19T21:00:00+01:00",
+  "source": "https://www.uefa.com/uefachampionsleague/news/02a8-2174c9e9019d-f909a77bd77a-1000--2026-27-champions-league-all-the-league-phase-fixtures-and-results-a/",
+  "areas": [
+   6
+  ],
+  "sport": "Fußball",
+  "competition": "Champions League",
+  "home": "AEK Athens",
+  "away": "Roma",
+  "round": "7",
+  "favorite": false,
+  "checked": "2026-12-10"
+ },
+ {
+  "id": "ucl-2027-md7-Aston Villa",
+  "title": "Aston Villa – Borussia Dortmund",
+  "start": "2027-01-19T21:00:00+01:00",
+  "source": "https://www.uefa.com/uefachampionsleague/news/02a8-2174c9e9019d-f909a77bd77a-1000--2026-27-champions-league-all-the-league-phase-fixtures-and-results-a/",
+  "areas": [
+   6
+  ],
+  "sport": "Fußball",
+  "competition": "Champions League",
+  "home": "Aston Villa",
+  "away": "Borussia Dortmund",
+  "round": "7",
+  "favorite": false,
+  "checked": "2026-12-10"
+ },
+ {
+  "id": "ucl-2027-md7-Inter",
+  "title": "Inter – Liverpool",
+  "start": "2027-01-19T21:00:00+01:00",
+  "source": "https://www.uefa.com/uefachampionsleague/news/02a8-2174c9e9019d-f909a77bd77a-1000--2026-27-champions-league-all-the-league-phase-fixtures-and-results-a/",
+  "areas": [
+   6
+  ],
+  "sport": "Fußball",
+  "competition": "Champions League",
+  "home": "Inter",
+  "away": "Liverpool",
+  "round": "7",
+  "favorite": false,
+  "checked": "2026-12-10"
+ },
+ {
+  "id": "ucl-2027-md7-Porto",
+  "title": "Porto – Slavia Praha",
+  "start": "2027-01-19T21:00:00+01:00",
+  "source": "https://www.uefa.com/uefachampionsleague/news/02a8-2174c9e9019d-f909a77bd77a-1000--2026-27-champions-league-all-the-league-phase-fixtures-and-results-a/",
+  "areas": [
+   6
+  ],
+  "sport": "Fußball",
+  "competition": "Champions League",
+  "home": "Porto",
+  "away": "Slavia Praha",
+  "round": "7",
+  "favorite": false,
+  "checked": "2026-12-10"
+ },
+ {
+  "id": "ucl-2027-md7-Lille",
+  "title": "Lille – Slovan Bratislava",
+  "start": "2027-01-19T21:00:00+01:00",
+  "source": "https://www.uefa.com/uefachampionsleague/news/02a8-2174c9e9019d-f909a77bd77a-1000--2026-27-champions-league-all-the-league-phase-fixtures-and-results-a/",
+  "areas": [
+   6
+  ],
+  "sport": "Fußball",
+  "competition": "Champions League",
+  "home": "Lille",
+  "away": "Slovan Bratislava",
+  "round": "7",
+  "favorite": false,
+  "checked": "2026-12-10"
+ },
+ {
+  "id": "ucl-2027-md7-Stuttgart",
+  "title": "Stuttgart – Club Brugge",
+  "start": "2027-01-19T21:00:00+01:00",
+  "source": "https://www.uefa.com/uefachampionsleague/news/02a8-2174c9e9019d-f909a77bd77a-1000--2026-27-champions-league-all-the-league-phase-fixtures-and-results-a/",
+  "areas": [
+   6
+  ],
+  "sport": "Fußball",
+  "competition": "Champions League",
+  "home": "Stuttgart",
+  "away": "Club Brugge",
+  "round": "7",
+  "favorite": false,
+  "checked": "2026-12-10"
+ },
+ {
+  "id": "ucl-2027-md7-Fenerbahçe",
+  "title": "Fenerbahçe – Villarreal",
+  "start": "2027-01-20T18:45:00+01:00",
+  "source": "https://www.uefa.com/uefachampionsleague/news/02a8-2174c9e9019d-f909a77bd77a-1000--2026-27-champions-league-all-the-league-phase-fixtures-and-results-a/",
+  "areas": [
+   6
+  ],
+  "sport": "Fußball",
+  "competition": "Champions League",
+  "home": "Fenerbahçe",
+  "away": "Villarreal",
+  "round": "7",
+  "favorite": false,
+  "checked": "2026-12-10"
+ },
+ {
+  "id": "ucl-2027-md7-Sabah",
+  "title": "Sabah – Napoli",
+  "start": "2027-01-20T18:45:00+01:00",
+  "source": "https://www.uefa.com/uefachampionsleague/news/02a8-2174c9e9019d-f909a77bd77a-1000--2026-27-champions-league-all-the-league-phase-fixtures-and-results-a/",
+  "areas": [
+   6
+  ],
+  "sport": "Fußball",
+  "competition": "Champions League",
+  "home": "Sabah",
+  "away": "Napoli",
+  "round": "7",
+  "favorite": false,
+  "checked": "2026-12-10"
+ },
+ {
+  "id": "ucl-2027-md7-Como",
+  "title": "Como – Paris Saint-Germain",
+  "start": "2027-01-20T21:00:00+01:00",
+  "source": "https://www.uefa.com/uefachampionsleague/news/02a8-2174c9e9019d-f909a77bd77a-1000--2026-27-champions-league-all-the-league-phase-fixtures-and-results-a/",
+  "areas": [
+   6
+  ],
+  "sport": "Fußball",
+  "competition": "Champions League",
+  "home": "Como",
+  "away": "Paris Saint-Germain",
+  "round": "7",
+  "favorite": false,
+  "checked": "2026-12-10"
+ },
+ {
+  "id": "ucl-2027-md7-Manchester United",
+  "title": "Manchester United – Bayern München",
+  "start": "2027-01-20T21:00:00+01:00",
+  "source": "https://www.uefa.com/uefachampionsleague/news/02a8-2174c9e9019d-f909a77bd77a-1000--2026-27-champions-league-all-the-league-phase-fixtures-and-results-a/",
+  "areas": [
+   6
+  ],
+  "sport": "Fußball",
+  "competition": "Champions League",
+  "home": "Manchester United",
+  "away": "Bayern München",
+  "round": "7",
+  "favorite": false,
+  "checked": "2026-12-10"
+ },
+ {
+  "id": "ucl-2027-md7-Leipzig",
+  "title": "Leipzig – Shakhtar Donetsk",
+  "start": "2027-01-20T21:00:00+01:00",
+  "source": "https://www.uefa.com/uefachampionsleague/news/02a8-2174c9e9019d-f909a77bd77a-1000--2026-27-champions-league-all-the-league-phase-fixtures-and-results-a/",
+  "areas": [
+   6
+  ],
+  "sport": "Fußball",
+  "competition": "Champions League",
+  "home": "Leipzig",
+  "away": "Shakhtar Donetsk",
+  "round": "7",
+  "favorite": false,
+  "checked": "2026-12-10"
+ },
+ {
+  "id": "ucl-2027-md7-Lens",
+  "title": "Lens – Manchester City",
+  "start": "2027-01-20T21:00:00+01:00",
+  "source": "https://www.uefa.com/uefachampionsleague/news/02a8-2174c9e9019d-f909a77bd77a-1000--2026-27-champions-league-all-the-league-phase-fixtures-and-results-a/",
+  "areas": [
+   6
+  ],
+  "sport": "Fußball",
+  "competition": "Champions League",
+  "home": "Lens",
+  "away": "Manchester City",
+  "round": "7",
+  "favorite": false,
+  "checked": "2026-12-10"
+ },
+ {
+  "id": "ucl-2027-md7-Real Betis",
+  "title": "Real Betis – Arsenal",
+  "start": "2027-01-20T21:00:00+01:00",
+  "source": "https://www.uefa.com/uefachampionsleague/news/02a8-2174c9e9019d-f909a77bd77a-1000--2026-27-champions-league-all-the-league-phase-fixtures-and-results-a/",
+  "areas": [
+   6
+  ],
+  "sport": "Fußball",
+  "competition": "Champions League",
+  "home": "Real Betis",
+  "away": "Arsenal",
+  "round": "7",
+  "favorite": false,
+  "checked": "2026-12-10"
+ },
+ {
+  "id": "ucl-2027-md7-Viking",
+  "title": "Viking – PSV Eindhoven",
+  "start": "2027-01-20T21:00:00+01:00",
+  "source": "https://www.uefa.com/uefachampionsleague/news/02a8-2174c9e9019d-f909a77bd77a-1000--2026-27-champions-league-all-the-league-phase-fixtures-and-results-a/",
+  "areas": [
+   6
+  ],
+  "sport": "Fußball",
+  "competition": "Champions League",
+  "home": "Viking",
+  "away": "PSV Eindhoven",
+  "round": "7",
+  "favorite": false,
+  "checked": "2026-12-10"
+ },
+ {
+  "id": "ucl-2027-md8-Arsenal",
+  "title": "Arsenal – Sabah",
+  "start": "2027-01-27T21:00:00+01:00",
+  "source": "https://www.uefa.com/uefachampionsleague/news/02a8-2174c9e9019d-f909a77bd77a-1000--2026-27-champions-league-all-the-league-phase-fixtures-and-results-a/",
+  "areas": [
+   6
+  ],
+  "sport": "Fußball",
+  "competition": "Champions League",
+  "home": "Arsenal",
+  "away": "Sabah",
+  "round": "8",
+  "favorite": false,
+  "checked": "2026-12-10"
+ },
+ {
+  "id": "ucl-2027-md8-Roma",
+  "title": "Roma – Lille",
+  "start": "2027-01-27T21:00:00+01:00",
+  "source": "https://www.uefa.com/uefachampionsleague/news/02a8-2174c9e9019d-f909a77bd77a-1000--2026-27-champions-league-all-the-league-phase-fixtures-and-results-a/",
+  "areas": [
+   6
+  ],
+  "sport": "Fußball",
+  "competition": "Champions League",
+  "home": "Roma",
+  "away": "Lille",
+  "round": "8",
+  "favorite": false,
+  "checked": "2026-12-10"
+ },
+ {
+  "id": "ucl-2027-md8-Atlético de Madrid",
+  "title": "Atlético de Madrid – Fenerbahçe",
+  "start": "2027-01-27T21:00:00+01:00",
+  "source": "https://www.uefa.com/uefachampionsleague/news/02a8-2174c9e9019d-f909a77bd77a-1000--2026-27-champions-league-all-the-league-phase-fixtures-and-results-a/",
+  "areas": [
+   6
+  ],
+  "sport": "Fußball",
+  "competition": "Champions League",
+  "home": "Atlético de Madrid",
+  "away": "Fenerbahçe",
+  "round": "8",
+  "favorite": false,
+  "checked": "2026-12-10"
+ },
+ {
+  "id": "ucl-2027-md8-Borussia Dortmund",
+  "title": "Borussia Dortmund – AEK Athens",
+  "start": "2027-01-27T21:00:00+01:00",
+  "source": "https://www.uefa.com/uefachampionsleague/news/02a8-2174c9e9019d-f909a77bd77a-1000--2026-27-champions-league-all-the-league-phase-fixtures-and-results-a/",
+  "areas": [
+   6
+  ],
+  "sport": "Fußball",
+  "competition": "Champions League",
+  "home": "Borussia Dortmund",
+  "away": "AEK Athens",
+  "round": "8",
+  "favorite": false,
+  "checked": "2026-12-10"
+ },
+ {
+  "id": "ucl-2027-md8-Club Brugge",
+  "title": "Club Brugge – Bodø/Glimt",
+  "start": "2027-01-27T21:00:00+01:00",
+  "source": "https://www.uefa.com/uefachampionsleague/news/02a8-2174c9e9019d-f909a77bd77a-1000--2026-27-champions-league-all-the-league-phase-fixtures-and-results-a/",
+  "areas": [
+   6
+  ],
+  "sport": "Fußball",
+  "competition": "Champions League",
+  "home": "Club Brugge",
+  "away": "Bodø/Glimt",
+  "round": "8",
+  "favorite": false,
+  "checked": "2026-12-10"
+ },
+ {
+  "id": "ucl-2027-md8-Bayern München",
+  "title": "Bayern München – Real Betis",
+  "start": "2027-01-27T21:00:00+01:00",
+  "source": "https://www.uefa.com/uefachampionsleague/news/02a8-2174c9e9019d-f909a77bd77a-1000--2026-27-champions-league-all-the-league-phase-fixtures-and-results-a/",
+  "areas": [
+   6
+  ],
+  "sport": "Fußball",
+  "competition": "Champions League",
+  "home": "Bayern München",
+  "away": "Real Betis",
+  "round": "8",
+  "favorite": false,
+  "checked": "2026-12-10"
+ },
+ {
+  "id": "ucl-2027-md8-Feyenoord",
+  "title": "Feyenoord – Leipzig",
+  "start": "2027-01-27T21:00:00+01:00",
+  "source": "https://www.uefa.com/uefachampionsleague/news/02a8-2174c9e9019d-f909a77bd77a-1000--2026-27-champions-league-all-the-league-phase-fixtures-and-results-a/",
+  "areas": [
+   6
+  ],
+  "sport": "Fußball",
+  "competition": "Champions League",
+  "home": "Feyenoord",
+  "away": "Leipzig",
+  "round": "8",
+  "favorite": false,
+  "checked": "2026-12-10"
+ },
+ {
+  "id": "ucl-2027-md8-LASK",
+  "title": "LASK – Porto",
+  "start": "2027-01-27T21:00:00+01:00",
+  "source": "https://www.uefa.com/uefachampionsleague/news/02a8-2174c9e9019d-f909a77bd77a-1000--2026-27-champions-league-all-the-league-phase-fixtures-and-results-a/",
+  "areas": [
+   6
+  ],
+  "sport": "Fußball",
+  "competition": "Champions League",
+  "home": "LASK",
+  "away": "Porto",
+  "round": "8",
+  "favorite": false,
+  "checked": "2026-12-10"
+ },
+ {
+  "id": "ucl-2027-md8-Liverpool",
+  "title": "Liverpool – Lens",
+  "start": "2027-01-27T21:00:00+01:00",
+  "source": "https://www.uefa.com/uefachampionsleague/news/02a8-2174c9e9019d-f909a77bd77a-1000--2026-27-champions-league-all-the-league-phase-fixtures-and-results-a/",
+  "areas": [
+   6
+  ],
+  "sport": "Fußball",
+  "competition": "Champions League",
+  "home": "Liverpool",
+  "away": "Lens",
+  "round": "8",
+  "favorite": false,
+  "checked": "2026-12-10"
+ },
+ {
+  "id": "ucl-2027-md8-Manchester City",
+  "title": "Manchester City – Sporting CP",
+  "start": "2027-01-27T21:00:00+01:00",
+  "source": "https://www.uefa.com/uefachampionsleague/news/02a8-2174c9e9019d-f909a77bd77a-1000--2026-27-champions-league-all-the-league-phase-fixtures-and-results-a/",
+  "areas": [
+   6
+  ],
+  "sport": "Fußball",
+  "competition": "Champions League",
+  "home": "Manchester City",
+  "away": "Sporting CP",
+  "round": "8",
+  "favorite": false,
+  "checked": "2026-12-10"
+ },
+ {
+  "id": "ucl-2027-md8-Paris Saint-Germain",
+  "title": "Paris Saint-Germain – Galatasaray",
+  "start": "2027-01-27T21:00:00+01:00",
+  "source": "https://www.uefa.com/uefachampionsleague/news/02a8-2174c9e9019d-f909a77bd77a-1000--2026-27-champions-league-all-the-league-phase-fixtures-and-results-a/",
+  "areas": [
+   6,
+   2
+  ],
+  "sport": "Fußball",
+  "competition": "Champions League",
+  "home": "Paris Saint-Germain",
+  "away": "Galatasaray",
+  "round": "8",
+  "favorite": true,
+  "checked": "2026-12-10"
+ },
+ {
+  "id": "ucl-2027-md8-PSV Eindhoven",
+  "title": "PSV Eindhoven – Stuttgart",
+  "start": "2027-01-27T21:00:00+01:00",
+  "source": "https://www.uefa.com/uefachampionsleague/news/02a8-2174c9e9019d-f909a77bd77a-1000--2026-27-champions-league-all-the-league-phase-fixtures-and-results-a/",
+  "areas": [
+   6
+  ],
+  "sport": "Fußball",
+  "competition": "Champions League",
+  "home": "PSV Eindhoven",
+  "away": "Stuttgart",
+  "round": "8",
+  "favorite": false,
+  "checked": "2026-12-10"
+ },
+ {
+  "id": "ucl-2027-md8-Slavia Praha",
+  "title": "Slavia Praha – Aston Villa",
+  "start": "2027-01-27T21:00:00+01:00",
+  "source": "https://www.uefa.com/uefachampionsleague/news/02a8-2174c9e9019d-f909a77bd77a-1000--2026-27-champions-league-all-the-league-phase-fixtures-and-results-a/",
+  "areas": [
+   6
+  ],
+  "sport": "Fußball",
+  "competition": "Champions League",
+  "home": "Slavia Praha",
+  "away": "Aston Villa",
+  "round": "8",
+  "favorite": false,
+  "checked": "2026-12-10"
+ },
+ {
+  "id": "ucl-2027-md8-Napoli",
+  "title": "Napoli – Viking",
+  "start": "2027-01-27T21:00:00+01:00",
+  "source": "https://www.uefa.com/uefachampionsleague/news/02a8-2174c9e9019d-f909a77bd77a-1000--2026-27-champions-league-all-the-league-phase-fixtures-and-results-a/",
+  "areas": [
+   6
+  ],
+  "sport": "Fußball",
+  "competition": "Champions League",
+  "home": "Napoli",
+  "away": "Viking",
+  "round": "8",
+  "favorite": false,
+  "checked": "2026-12-10"
+ },
+ {
+  "id": "ucl-2027-md8-Villarreal",
+  "title": "Villarreal – Manchester United",
+  "start": "2027-01-27T21:00:00+01:00",
+  "source": "https://www.uefa.com/uefachampionsleague/news/02a8-2174c9e9019d-f909a77bd77a-1000--2026-27-champions-league-all-the-league-phase-fixtures-and-results-a/",
+  "areas": [
+   6
+  ],
+  "sport": "Fußball",
+  "competition": "Champions League",
+  "home": "Villarreal",
+  "away": "Manchester United",
+  "round": "8",
+  "favorite": false,
+  "checked": "2026-12-10"
+ },
+ {
+  "id": "ucl-2027-md8-Slovan Bratislava",
+  "title": "Slovan Bratislava – Inter",
+  "start": "2027-01-27T21:00:00+01:00",
+  "source": "https://www.uefa.com/uefachampionsleague/news/02a8-2174c9e9019d-f909a77bd77a-1000--2026-27-champions-league-all-the-league-phase-fixtures-and-results-a/",
+  "areas": [
+   6
+  ],
+  "sport": "Fußball",
+  "competition": "Champions League",
+  "home": "Slovan Bratislava",
+  "away": "Inter",
+  "round": "8",
+  "favorite": false,
+  "checked": "2026-12-10"
+ },
+ {
+  "id": "juve-2627-seriea-15",
+  "title": "Juventus – Monza",
+  "start": "2026-12-14T20:45:00+01:00",
+  "source": "https://www.juventus.com/it/news/articoli/serie-a-2026-27-anticipi-e-posticipi-dalla-giornata-tredici-alla-diciannove",
+  "areas": [
+   3
+  ],
+  "sport": "Fußball",
+  "competition": "Serie A",
+  "home": "Juventus",
+  "away": "Monza",
+  "round": "15",
+  "favorite": true,
+  "checked": "2026-12-10"
+ },
+ {
+  "id": "juve-2627-seriea-16",
+  "title": "Roma – Juventus",
+  "start": "2026-12-19T20:45:00+01:00",
+  "source": "https://www.juventus.com/it/news/articoli/serie-a-2026-27-anticipi-e-posticipi-dalla-giornata-tredici-alla-diciannove",
+  "areas": [
+   3
+  ],
+  "sport": "Fußball",
+  "competition": "Serie A",
+  "home": "Roma",
+  "away": "Juventus",
+  "round": "16",
+  "favorite": true,
+  "checked": "2026-12-10"
+ },
+ {
+  "id": "juve-2627-seriea-17",
+  "title": "Bologna – Juventus",
+  "start": "2027-01-03T20:45:00+01:00",
+  "source": "https://www.juventus.com/it/news/articoli/serie-a-2026-27-anticipi-e-posticipi-dalla-giornata-tredici-alla-diciannove",
+  "areas": [
+   3
+  ],
+  "sport": "Fußball",
+  "competition": "Serie A",
+  "home": "Bologna",
+  "away": "Juventus",
+  "round": "17",
+  "favorite": true,
+  "checked": "2026-12-10"
+ },
+ {
+  "id": "juve-2627-seriea-18",
+  "title": "Juventus – Torino",
+  "start": "2027-01-06T12:30:00+01:00",
+  "source": "https://www.juventus.com/it/news/articoli/serie-a-2026-27-anticipi-e-posticipi-dalla-giornata-tredici-alla-diciannove",
+  "areas": [
+   3
+  ],
+  "sport": "Fußball",
+  "competition": "Serie A",
+  "home": "Juventus",
+  "away": "Torino",
+  "round": "18",
+  "favorite": true,
+  "checked": "2026-12-10"
+ },
+ {
+  "id": "juve-2627-seriea-19",
+  "title": "Inter – Juventus",
+  "start": "2027-01-10T20:45:00+01:00",
+  "source": "https://www.juventus.com/it/news/articoli/serie-a-2026-27-anticipi-e-posticipi-dalla-giornata-tredici-alla-diciannove",
+  "areas": [
+   3
+  ],
+  "sport": "Fußball",
+  "competition": "Serie A",
+  "home": "Inter",
+  "away": "Juventus",
+  "round": "19",
+  "favorite": true,
+  "checked": "2026-12-10"
+ },
+ {
+  "id": "tff-376884",
+  "title": "Galatasaray – Muş Spor",
+  "start": "2026-12-23T20:30:00+03:00",
+  "source": "https://www.tff.org/Default.aspx?macId=376884&pageId=29",
+  "areas": [
+   2
+  ],
+  "sport": "Fußball",
+  "competition": "Türkiye Kupası",
+  "home": "Galatasaray",
+  "away": "Muş Spor",
+  "favorite": true,
+  "location": "RAMS Park, İstanbul",
+  "round": "5",
+  "checked": "2026-12-10"
+ },
+ {
+  "id": "fiba27-ltu-tur",
+  "title": "Litauen – Türkei",
+  "start": "2027-02-26",
+  "source": "https://www.fiba.basketball/en/events/fiba-basketball-world-cup-2027-european-qualifiers",
+  "areas": [
+   12
+  ],
+  "sport": "Basketball",
+  "competition": "WM-Qualifikation",
+  "home": "Litauen",
+  "away": "Türkei",
+  "favorite": true,
+  "checked": "2026-12-10"
+ },
+ {
+  "id": "oktagon-100",
+  "title": "OKTAGON 100",
+  "start": "2026-12-29T17:00:00+01:00",
+  "source": "https://oktagonmma.com/en/events/oktagon-100-prague/",
+  "areas": [
+   46
+  ],
+  "sport": "MMA",
+  "competition": "OKTAGON",
+  "location": "O2 arena, Prag",
+  "checked": "2026-12-10"
+ },
+ {
+  "id": "oktagon-100-jotko-muradov",
+  "title": "Jotko – Muradov",
+  "start": "2026-12-29",
+  "source": "https://oktagonmma.com/en/events/oktagon-100-prague/",
+  "areas": [
+   46
+  ],
+  "sport": "MMA",
+  "competition": "OKTAGON",
+  "home": "Jotko",
+  "away": "Muradov",
+  "location": "O2 arena, Prag",
+  "round": "Hauptkampf · Mittelgewicht",
+  "checked": "2026-12-10"
+ },
+ {
+  "id": "fe-13-1",
+  "title": "Mexiko-Stadt E-Prix · Rennen 1",
+  "start": "2027-01-16",
+  "source": "https://www.fiaformulae.com/en/news/races/season-13-calendar-where-will-formula-e-be-racing-in-202627",
+  "areas": [
+   26
+  ],
+  "sport": "Motorsport",
+  "competition": "Formel E",
+  "location": "Autódromo Hermanos Rodríguez",
+  "round": "1",
+  "checked": "2026-12-10"
+ },
+ {
+  "id": "fe-13-2",
+  "title": "Austin E-Prix · Rennen 2",
+  "start": "2027-02-06",
+  "source": "https://www.fiaformulae.com/en/news/races/season-13-calendar-where-will-formula-e-be-racing-in-202627",
+  "areas": [
+   26
+  ],
+  "sport": "Motorsport",
+  "competition": "Formel E",
+  "location": "Circuit of the Americas",
+  "round": "2",
+  "checked": "2026-12-10"
+ },
+ {
+  "id": "fe-13-3",
+  "title": "Miami E-Prix · Rennen 3",
+  "start": "2027-02-20",
+  "source": "https://www.fiaformulae.com/en/news/races/season-13-calendar-where-will-formula-e-be-racing-in-202627",
+  "areas": [
+   26
+  ],
+  "sport": "Motorsport",
+  "competition": "Formel E",
+  "location": "Miami International Autodrome",
+  "round": "3",
+  "checked": "2026-12-10"
+ },
+ {
+  "id": "fe-13-4",
+  "title": "São Paulo E-Prix · Rennen 4",
+  "start": "2027-03-13",
+  "source": "https://www.fiaformulae.com/en/news/races/season-13-calendar-where-will-formula-e-be-racing-in-202627",
+  "areas": [
+   26
+  ],
+  "sport": "Motorsport",
+  "competition": "Formel E",
+  "location": "Anhembi Sambadrome Circuit",
+  "round": "4",
+  "checked": "2026-12-10"
+ },
+ {
+  "id": "fe-13-5",
+  "title": "Sanya E-Prix · Rennen 5",
+  "start": "2027-04-03",
+  "source": "https://www.fiaformulae.com/en/news/races/season-13-calendar-where-will-formula-e-be-racing-in-202627",
+  "areas": [
+   26
+  ],
+  "sport": "Motorsport",
+  "competition": "Formel E",
+  "location": "Haitang Bay Circuit",
+  "round": "5",
+  "checked": "2026-12-10"
+ },
+ {
+  "id": "fe-13-6",
+  "title": "Jeddah E-Prix · Rennen 6",
+  "start": "2027-04-16",
+  "source": "https://www.fiaformulae.com/en/news/races/season-13-calendar-where-will-formula-e-be-racing-in-202627",
+  "areas": [
+   26
+  ],
+  "sport": "Motorsport",
+  "competition": "Formel E",
+  "location": "Jeddah Corniche Circuit",
+  "round": "6",
+  "checked": "2026-12-10"
+ },
+ {
+  "id": "fe-13-7",
+  "title": "Jeddah E-Prix · Rennen 7",
+  "start": "2027-04-17",
+  "source": "https://www.fiaformulae.com/en/news/races/season-13-calendar-where-will-formula-e-be-racing-in-202627",
+  "areas": [
+   26
+  ],
+  "sport": "Motorsport",
+  "competition": "Formel E",
+  "location": "Jeddah Corniche Circuit",
+  "round": "7",
+  "checked": "2026-12-10"
+ },
+ {
+  "id": "fe-13-8",
+  "title": "Monaco E-Prix · Rennen 8",
+  "start": "2027-05-01",
+  "source": "https://www.fiaformulae.com/en/news/races/season-13-calendar-where-will-formula-e-be-racing-in-202627",
+  "areas": [
+   26
+  ],
+  "sport": "Motorsport",
+  "competition": "Formel E",
+  "location": "Circuit de Monaco",
+  "round": "8",
+  "checked": "2026-12-10"
+ },
+ {
+  "id": "fe-13-9",
+  "title": "Monaco E-Prix · Rennen 9",
+  "start": "2027-05-02",
+  "source": "https://www.fiaformulae.com/en/news/races/season-13-calendar-where-will-formula-e-be-racing-in-202627",
+  "areas": [
+   26
+  ],
+  "sport": "Motorsport",
+  "competition": "Formel E",
+  "location": "Circuit de Monaco",
+  "round": "9",
+  "checked": "2026-12-10"
+ },
+ {
+  "id": "fe-13-10",
+  "title": "Berlin E-Prix · Rennen 10",
+  "start": "2027-05-08",
+  "source": "https://www.fiaformulae.com/en/news/races/season-13-calendar-where-will-formula-e-be-racing-in-202627",
+  "areas": [
+   26
+  ],
+  "sport": "Motorsport",
+  "competition": "Formel E",
+  "location": "Tempelhof Airport Street Circuit",
+  "round": "10",
+  "checked": "2026-12-10"
+ },
+ {
+  "id": "fe-13-11",
+  "title": "Berlin E-Prix · Rennen 11",
+  "start": "2027-05-09",
+  "source": "https://www.fiaformulae.com/en/news/races/season-13-calendar-where-will-formula-e-be-racing-in-202627",
+  "areas": [
+   26
+  ],
+  "sport": "Motorsport",
+  "competition": "Formel E",
+  "location": "Tempelhof Airport Street Circuit",
+  "round": "11",
+  "checked": "2026-12-10"
+ },
+ {
+  "id": "fe-13-12",
+  "title": "London E-Prix · Rennen 12",
+  "start": "2027-05-29",
+  "source": "https://www.fiaformulae.com/en/news/races/season-13-calendar-where-will-formula-e-be-racing-in-202627",
+  "areas": [
+   26
+  ],
+  "sport": "Motorsport",
+  "competition": "Formel E",
+  "location": "Brands Hatch",
+  "round": "12",
+  "checked": "2026-12-10"
+ },
+ {
+  "id": "fe-13-13",
+  "title": "London E-Prix · Rennen 13",
+  "start": "2027-05-30",
+  "source": "https://www.fiaformulae.com/en/news/races/season-13-calendar-where-will-formula-e-be-racing-in-202627",
+  "areas": [
+   26
+  ],
+  "sport": "Motorsport",
+  "competition": "Formel E",
+  "location": "Brands Hatch",
+  "round": "13",
+  "checked": "2026-12-10"
+ },
+ {
+  "id": "fe-13-14",
+  "title": "Zandvoort E-Prix · Rennen 14",
+  "start": "2027-06-18",
+  "source": "https://www.fiaformulae.com/en/news/races/season-13-calendar-where-will-formula-e-be-racing-in-202627",
+  "areas": [
+   26
+  ],
+  "sport": "Motorsport",
+  "competition": "Formel E",
+  "location": "Circuit Zandvoort",
+  "round": "14",
+  "checked": "2026-12-10"
+ },
+ {
+  "id": "fe-13-15",
+  "title": "Zandvoort E-Prix · Rennen 15",
+  "start": "2027-06-19",
+  "source": "https://www.fiaformulae.com/en/news/races/season-13-calendar-where-will-formula-e-be-racing-in-202627",
+  "areas": [
+   26
+  ],
+  "sport": "Motorsport",
+  "competition": "Formel E",
+  "location": "Circuit Zandvoort",
+  "round": "15",
+  "checked": "2026-12-10"
+ },
+ {
+  "id": "fe-13-16",
+  "title": "Madrid E-Prix · Rennen 16",
+  "start": "2027-06-26",
+  "source": "https://www.fiaformulae.com/en/news/races/season-13-calendar-where-will-formula-e-be-racing-in-202627",
+  "areas": [
+   26
+  ],
+  "sport": "Motorsport",
+  "competition": "Formel E",
+  "location": "Circuito de Madrid Jarama-RACE",
+  "round": "16",
+  "checked": "2026-12-10"
+ },
+ {
+  "id": "fe-13-17",
+  "title": "Madrid E-Prix · Rennen 17",
+  "start": "2027-06-27",
+  "source": "https://www.fiaformulae.com/en/news/races/season-13-calendar-where-will-formula-e-be-racing-in-202627",
+  "areas": [
+   26
+  ],
+  "sport": "Motorsport",
+  "competition": "Formel E",
+  "location": "Circuito de Madrid Jarama-RACE",
+  "round": "17",
+  "checked": "2026-12-10"
+ },
+ {
+  "id": "fe-13-18",
+  "title": "Shanghai E-Prix · Rennen 18",
+  "start": "2027-07-10",
+  "source": "https://www.fiaformulae.com/en/news/races/season-13-calendar-where-will-formula-e-be-racing-in-202627",
+  "areas": [
+   26
+  ],
+  "sport": "Motorsport",
+  "competition": "Formel E",
+  "location": "Shanghai International Circuit",
+  "round": "18",
+  "checked": "2026-12-10"
+ },
+ {
+  "id": "fe-13-19",
+  "title": "Shanghai E-Prix · Rennen 19",
+  "start": "2027-07-11",
+  "source": "https://www.fiaformulae.com/en/news/races/season-13-calendar-where-will-formula-e-be-racing-in-202627",
+  "areas": [
+   26
+  ],
+  "sport": "Motorsport",
+  "competition": "Formel E",
+  "location": "Shanghai International Circuit",
+  "round": "19",
+  "checked": "2026-12-10"
+ },
+ {
+  "id": "fe-13-20",
+  "title": "Tokio E-Prix · Rennen 20",
+  "start": "2027-07-24",
+  "source": "https://www.fiaformulae.com/en/news/races/season-13-calendar-where-will-formula-e-be-racing-in-202627",
+  "areas": [
+   26
+  ],
+  "sport": "Motorsport",
+  "competition": "Formel E",
+  "location": "Tokyo Street Circuit",
+  "round": "20",
+  "checked": "2026-12-10"
+ },
+ {
+  "id": "fe-13-21",
+  "title": "Tokio E-Prix · Rennen 21",
+  "start": "2027-07-25",
+  "source": "https://www.fiaformulae.com/en/news/races/season-13-calendar-where-will-formula-e-be-racing-in-202627",
+  "areas": [
+   26
+  ],
+  "sport": "Motorsport",
+  "competition": "Formel E",
+  "location": "Tokyo Street Circuit",
+  "round": "21",
+  "checked": "2026-12-10"
+ },
+ {
+  "id": "la28-open",
+  "title": "Los Angeles 2028 · Eröffnungsfeier",
+  "start": "2028-07-14",
+  "source": "https://la28.org/en/newsroom/LA28_Announces_Games_Dates.html",
+  "areas": [
+   30
+  ],
+  "sport": "Olympia",
+  "competition": "Olympische Sommerspiele",
+  "location": "Los Angeles",
+  "checked": "2026-12-10"
+ },
+ {
+  "id": "la28-close",
+  "title": "Los Angeles 2028 · Abschluss der Spiele",
+  "start": "2028-07-30",
+  "source": "https://la28.org/en/newsroom/LA28_Announces_Games_Dates.html",
+  "areas": [
+   30
+  ],
+  "sport": "Olympia",
+  "competition": "Olympische Sommerspiele",
+  "location": "Los Angeles",
+  "checked": "2026-12-10"
+ },
+ {
+  "id": "nba-cup-26-final",
+  "title": "NBA Cup · Finale",
+  "start": "2026-12-11",
+  "source": "https://pr.nba.com/2026-27-nba-regular-season-schedule/",
+  "areas": [
+   15
+  ],
+  "sport": "Basketball",
+  "competition": "NBA Cup",
+  "location": "Hinkle Fieldhouse, Indianapolis",
+  "tv": {
+   "US": [
+    "Prime Video"
+   ]
+  },
+  "checked": "2026-12-10"
+ },
+ {
+  "id": "nba-allstar-27",
+  "title": "NBA All-Star Weekend · Rahmen",
+  "start": "2027-02-19",
+  "source": "https://pr.nba.com/2026-27-nba-regular-season-schedule/",
+  "areas": [
+   19
+  ],
+  "sport": "Basketball",
+  "competition": "NBA All-Star Weekend",
+  "location": "Phoenix",
+  "end": "2027-02-22",
+  "checked": "2026-12-10"
+ },
+ {
+  "id": "wlmma-92",
+  "title": "We Love MMA 92",
+  "start": "2026-12-12T19:00:00+01:00",
+  "source": "https://welovemma.de/events/",
+  "areas": [
+   47
+  ],
+  "sport": "MMA",
+  "competition": "We Love MMA",
+  "location": "Uber Arena, Berlin",
+  "country": "DE",
+  "checked": "2026-12-10"
+ },
+ {
+  "id": "wlmma-93",
+  "title": "We Love MMA 93",
+  "start": "2027-02-13T19:00:00+01:00",
+  "source": "https://welovemma.de/events/",
+  "areas": [
+   47
+  ],
+  "sport": "MMA",
+  "competition": "We Love MMA",
+  "location": "Kleine Olympiahalle, München",
+  "country": "DE",
+  "checked": "2026-12-10"
+ },
+ {
+  "id": "wlmma-94",
+  "title": "We Love MMA 94",
+  "start": "2027-03-20T19:00:00+01:00",
+  "source": "https://welovemma.de/events/",
+  "areas": [
+   47
+  ],
+  "sport": "MMA",
+  "competition": "We Love MMA",
+  "location": "Swiss Life Hall, Hannover",
+  "country": "DE",
+  "checked": "2026-12-10"
+ },
+ {
+  "id": "wlmma-95",
+  "title": "We Love MMA 95",
+  "start": "2027-04-24T19:00:00+02:00",
+  "source": "https://welovemma.de/events/",
+  "areas": [
+   47
+  ],
+  "sport": "MMA",
+  "competition": "We Love MMA",
+  "location": "Castello, Düsseldorf",
+  "country": "DE",
+  "checked": "2026-12-10"
+ },
+ {
+  "id": "wlmma-96",
+  "title": "We Love MMA 96",
+  "start": "2027-05-22T19:00:00+02:00",
+  "source": "https://welovemma.de/events/",
+  "areas": [
+   47
+  ],
+  "sport": "MMA",
+  "competition": "We Love MMA",
+  "location": "Messe Erfurt, Erfurt",
+  "country": "DE",
+  "checked": "2026-12-10"
+ },
+ {
+  "id": "wlmma-97",
+  "title": "We Love MMA 97",
+  "start": "2027-09-25T19:00:00+02:00",
+  "source": "https://welovemma.de/events/",
+  "areas": [
+   47
+  ],
+  "sport": "MMA",
+  "competition": "We Love MMA",
+  "location": "Ballsport Arena, Dresden",
+  "country": "DE",
+  "checked": "2026-12-10"
+ },
+ {
+  "id": "wlmma-98",
+  "title": "We Love MMA 98",
+  "start": "2027-10-09T19:00:00+02:00",
+  "source": "https://welovemma.de/events/",
+  "areas": [
+   47
+  ],
+  "sport": "MMA",
+  "competition": "We Love MMA",
+  "location": "Porsche Arena, Stuttgart",
+  "country": "DE",
+  "checked": "2026-12-10"
+ },
+ {
+  "id": "wlmma-99",
+  "title": "We Love MMA 99",
+  "start": "2027-11-20T19:00:00+01:00",
+  "source": "https://welovemma.de/events/",
+  "areas": [
+   47
+  ],
+  "sport": "MMA",
+  "competition": "We Love MMA",
+  "location": "Barclays Arena, Hamburg",
+  "country": "DE",
+  "checked": "2026-12-10"
+ },
+ {
+  "id": "box-monaco-7",
+  "title": "Monte-Carlo Showdown VII",
+  "start": "2026-12-12",
+  "source": "https://www.matchroomboxing.com/news/monte-carlo-showdown-vii-date-confirmed/",
+  "areas": [
+   44
+  ],
+  "sport": "Boxen",
+  "competition": "Matchroom Boxing",
+  "location": "Salle des Étoiles, Sporting Monte-Carlo",
+  "checked": "2026-12-10"
+ },
+ {
+  "id": "ucl-2027-draw-playoff",
+  "title": "Champions League: Auslosung Play-offs",
+  "start": "2027-01-29",
+  "source": "https://www.uefa.com/uefachampionsleague/news/02a6-20d57cfcd03e-407c22a7f465-1000--2026-27-champions-league-teams-dates-draws-format-final-/",
+  "areas": [
+   6
+  ],
+  "sport": "Fußball",
+  "competition": "Champions League",
+  "location": "",
+  "checked": "2026-12-10"
+ },
+ {
+  "id": "ucl-2027-draw-ko",
+  "title": "Champions League: Auslosung K.-o.-Phase",
+  "start": "2027-02-26",
+  "source": "https://www.uefa.com/uefachampionsleague/news/02a6-20d57cfcd03e-407c22a7f465-1000--2026-27-champions-league-teams-dates-draws-format-final-/",
+  "areas": [
+   6
+  ],
+  "sport": "Fußball",
+  "competition": "Champions League",
+  "location": "",
+  "checked": "2026-12-10"
+ },
+ {
+  "id": "ucl-2027-final",
+  "title": "Champions League: Finale",
+  "start": "2027-06-05",
+  "source": "https://www.uefa.com/uefachampionsleague/news/02a6-20d57cfcd03e-407c22a7f465-1000--2026-27-champions-league-teams-dates-draws-format-final-/",
+  "areas": [
+   6
+  ],
+  "sport": "Fußball",
+  "competition": "Champions League",
+  "location": "Estadio Metropolitano, Madrid",
+  "checked": "2026-12-10"
+ },
+ {
+  "id": "wec-2027-r1",
+  "title": "WEC: Katar 1812 km · Wochenende",
+  "start": "2027-03-25",
+  "source": "https://www.fiawec.com/en/news/fia-wec-reveals-nine-round-2027-calendar-as-series-expands/13598",
+  "areas": [
+   27
+  ],
+  "sport": "Motorsport",
+  "competition": "WEC",
+  "end": "2027-03-28",
+  "description": "Offizieller Veranstaltungszeitraum. Start der einzelnen Sessions gesondert zu prüfen.",
+  "checked": "2026-12-10"
+ },
+ {
+  "id": "wec-2027-r2",
+  "title": "WEC: 6 Stunden Imola · Wochenende",
+  "start": "2027-04-09",
+  "source": "https://www.fiawec.com/en/news/fia-wec-reveals-nine-round-2027-calendar-as-series-expands/13598",
+  "areas": [
+   27
+  ],
+  "sport": "Motorsport",
+  "competition": "WEC",
+  "end": "2027-04-12",
+  "description": "Offizieller Veranstaltungszeitraum. Start der einzelnen Sessions gesondert zu prüfen.",
+  "checked": "2026-12-10"
+ },
+ {
+  "id": "wec-2027-r3",
+  "title": "WEC: 6 Stunden Silverstone · Wochenende",
+  "start": "2027-04-23",
+  "source": "https://www.fiawec.com/en/news/fia-wec-reveals-nine-round-2027-calendar-as-series-expands/13598",
+  "areas": [
+   27
+  ],
+  "sport": "Motorsport",
+  "competition": "WEC",
+  "end": "2027-04-26",
+  "description": "Offizieller Veranstaltungszeitraum. Start der einzelnen Sessions gesondert zu prüfen.",
+  "checked": "2026-12-10"
+ },
+ {
+  "id": "wec-2027-r4",
+  "title": "WEC: 6 Stunden Spa · Wochenende",
+  "start": "2027-05-13",
+  "source": "https://www.fiawec.com/en/news/fia-wec-reveals-nine-round-2027-calendar-as-series-expands/13598",
+  "areas": [
+   27
+  ],
+  "sport": "Motorsport",
+  "competition": "WEC",
+  "end": "2027-05-16",
+  "description": "Offizieller Veranstaltungszeitraum. Start der einzelnen Sessions gesondert zu prüfen.",
+  "checked": "2026-12-10"
+ },
+ {
+  "id": "wec-2027-r5",
+  "title": "WEC: 24 Stunden Le Mans · Wochenende",
+  "start": "2027-06-09",
+  "source": "https://www.fiawec.com/en/news/fia-wec-reveals-nine-round-2027-calendar-as-series-expands/13598",
+  "areas": [
+   27
+  ],
+  "sport": "Motorsport",
+  "competition": "WEC",
+  "end": "2027-06-14",
+  "description": "Offizieller Veranstaltungszeitraum. Start der einzelnen Sessions gesondert zu prüfen.",
+  "checked": "2026-12-10"
+ },
+ {
+  "id": "wec-2027-r6",
+  "title": "WEC: 6 Stunden São Paulo · Wochenende",
+  "start": "2027-07-09",
+  "source": "https://www.fiawec.com/en/news/fia-wec-reveals-nine-round-2027-calendar-as-series-expands/13598",
+  "areas": [
+   27
+  ],
+  "sport": "Motorsport",
+  "competition": "WEC",
+  "end": "2027-07-12",
+  "description": "Offizieller Veranstaltungszeitraum. Start der einzelnen Sessions gesondert zu prüfen.",
+  "checked": "2026-12-10"
+ },
+ {
+  "id": "wec-2027-r7",
+  "title": "WEC: Lone Star Le Mans · Wochenende",
+  "start": "2027-09-10",
+  "source": "https://www.fiawec.com/en/news/fia-wec-reveals-nine-round-2027-calendar-as-series-expands/13598",
+  "areas": [
+   27
+  ],
+  "sport": "Motorsport",
+  "competition": "WEC",
+  "end": "2027-09-13",
+  "description": "Offizieller Veranstaltungszeitraum. Start der einzelnen Sessions gesondert zu prüfen.",
+  "checked": "2026-12-10"
+ },
+ {
+  "id": "wec-2027-r8",
+  "title": "WEC: 6 Stunden Fuji · Wochenende",
+  "start": "2027-09-24",
+  "source": "https://www.fiawec.com/en/news/fia-wec-reveals-nine-round-2027-calendar-as-series-expands/13598",
+  "areas": [
+   27
+  ],
+  "sport": "Motorsport",
+  "competition": "WEC",
+  "end": "2027-09-27",
+  "description": "Offizieller Veranstaltungszeitraum. Start der einzelnen Sessions gesondert zu prüfen.",
+  "checked": "2026-12-10"
+ },
+ {
+  "id": "wec-2027-r9",
+  "title": "WEC: 8 Stunden Bahrain · Wochenende",
+  "start": "2027-11-04",
+  "source": "https://www.fiawec.com/en/news/fia-wec-reveals-nine-round-2027-calendar-as-series-expands/13598",
+  "areas": [
+   27
+  ],
+  "sport": "Motorsport",
+  "competition": "WEC",
+  "end": "2027-11-07",
+  "description": "Offizieller Veranstaltungszeitraum. Start der einzelnen Sessions gesondert zu prüfen.",
+  "checked": "2026-12-10"
+ },
+ {
+  "id": "wec-test-2027-03-21",
+  "title": "WEC: Prologue Katar",
+  "start": "2027-03-21",
+  "source": "https://www.fiawec.com/en/news/fia-wec-reveals-nine-round-2027-calendar-as-series-expands/13598",
+  "areas": [
+   27
+  ],
+  "sport": "Motorsport",
+  "competition": "WEC",
+  "location": "Katar",
+  "checked": "2026-12-10"
+ },
+ {
+  "id": "wec-test-2027-03-22",
+  "title": "WEC: Prologue Katar",
+  "start": "2027-03-22",
+  "source": "https://www.fiawec.com/en/news/fia-wec-reveals-nine-round-2027-calendar-as-series-expands/13598",
+  "areas": [
+   27
+  ],
+  "sport": "Motorsport",
+  "competition": "WEC",
+  "location": "Katar",
+  "checked": "2026-12-10"
+ },
+ {
+  "id": "juve-uel-7",
+  "title": "Ferencváros – Juventus",
+  "start": "2027-01-21T18:45:00+01:00",
+  "source": "https://www.juventus.com/en/news/articles/bianconeri-s-europa-league-calendar-confirmed-29-08-26?appview=true",
+  "areas": [
+   3
+  ],
+  "sport": "Fußball",
+  "competition": "Europa League",
+  "home": "Ferencváros",
+  "away": "Juventus",
+  "favorite": true,
+  "checked": "2026-12-10"
+ },
+ {
+  "id": "juve-uel-8",
+  "title": "Juventus – Real Sociedad",
+  "start": "2027-01-28T21:00:00+01:00",
+  "source": "https://www.juventus.com/en/news/articles/bianconeri-s-europa-league-calendar-confirmed-29-08-26?appview=true",
+  "areas": [
+   3
+  ],
+  "sport": "Fußball",
+  "competition": "Europa League",
+  "home": "Juventus",
+  "away": "Real Sociedad",
+  "favorite": true,
+  "checked": "2026-12-10"
+ }
+]

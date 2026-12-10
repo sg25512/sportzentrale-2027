@@ -1,24 +1,62 @@
-name: Sportkalender aktualisieren
+name: Sportzentrale aktualisieren
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
   schedule:
-    - cron: '17 */6 * * *'
+    - cron: '37 3,15 * * *'
 permissions:
   contents: write
+  pages: write
+  id-token: write
 concurrency:
-  group: sportkalender
+  group: sportzentrale-publication
   cancel-in-progress: false
 jobs:
-  update:
+  publish:
     runs-on: ubuntu-latest
+    timeout-minutes: 30
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
-      - run: python3 scripts/update_calendar.py
-      - run: |
+      - name: Öffentliche Spielpläne abrufen
+        if: github.event_name != 'push'
+        run: |
+          command -v pdftotext || (sudo apt-get update -qq && sudo apt-get install -y poppler-utils)
+          python3 scripts/refresh.py
+          python3 scripts/bulletin.py
+      - name: Kalender erzeugen und prüfen
+        run: |
+          python3 scripts/update_calendar.py
+          python3 scripts/check.py
+      - name: Geprüfte Daten sichern
+        run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add sportkalender.ics
+          git add data sportkalender.ics
           if ! git diff --cached --quiet; then
-            git commit -m "Update sports calendar"
+            git commit -m "Geprüfte Sporttermine aktualisieren"
             git push
           fi
+      - name: Öffentliche Dateien bereitstellen
+        run: |
+          mkdir -p public/data
+          cp index.html app.js style.css sportkalender.ics public/
+          cp data/events.json data/coverage.json data/sources.json data/bulletin.json public/data/
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: public
+      - id: deployment
+        uses: actions/deploy-pages@v4
+      - name: Öffentliche Dateien byteweise vergleichen
+        run: |
+          for f in sportkalender.ics data/events.json index.html; do
+            ok=0
+            for i in {1..12}; do
+              if curl -fsSL "https://sg25512.github.io/sportzentrale-2027/$f?run=$GITHUB_RUN_ID" | cmp - "public/$f"; then ok=1; break; fi
+              sleep 10
+            done
+            test "$ok" = 1 || exit 1
+          done

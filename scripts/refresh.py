@@ -1,0 +1,83 @@
+import concurrent.futures
+import json
+from pathlib import Path
+from datetime import datetime, date, timedelta, timezone
+from functools import partial
+import sources as s
+
+ROOT=Path(__file__).resolve().parents[1]
+DATA=ROOT/'data'
+def read(name,default):
+    path=DATA/name
+    return json.loads(path.read_text()) if path.exists() else default
+
+def write(name,obj):
+    tmp=(DATA/name).with_suffix('.tmp')
+    tmp.write_text(json.dumps(obj,ensure_ascii=False,separators=(',',':'))+'\n')
+    tmp.replace(DATA/name)
+
+def refresh(prefixes=()):
+    now=datetime.now(timezone.utc).isoformat(timespec='seconds')
+    today=datetime.now(s.BERLIN).date()
+    year=today.year
+    existing={e['id']:e for e in read('events.json',[])}
+    aliases=read('aliases.json',{})
+    updates={}
+    status=read('sources.json',{})
+    jobs={'NBA '+str(y):partial(s.nba,y) for y in range(year-1,year+1) if y+1>=year and (y!=year or today.month>=8)}
+    jobs.update({'EM-Qualifikation 2028':s.euro,'IndyCar':s.indy,'UFC':s.ufc,'WRC':s.wrc,'Peking 2027':s.beijing})
+    for club in ('real-madrid','fc-barcelona'):jobs[club]=partial(s.laliga,club)
+    for y in (year,year+1):
+        for name,adapter in [('NASCAR',s.nascar),('MotoGP',s.motogp)]:jobs[f'{name} {y}']=partial(adapter,y)
+    for w in range(1,35):jobs[f'TFF {w}']=partial(s.tff,w)
+    for y in range(year,year+2):
+        for month in range(1,13):
+            first=max(date(y,month,1),today)
+            last=(date(y+int(month==12),month%12+1,1)-timedelta(days=1))
+            if first<=last:jobs[f'World Athletics {y}-{month:02}']=partial(s.athletics,first,last)
+    jobs['World Athletics Langzeit']=partial(s.athletics,date(year+2,1,1),date(year+8,12,31))
+    jobs.update(s.extra_jobs(today))
+    jobs['Juventus']=s.juventus
+    for i in range(-1,15):
+        day=today+timedelta(days=i)
+        jobs['NBA Tagesplan '+str(day)]=partial(s.nba_day,day)
+    if prefixes:jobs={k:v for k,v in jobs.items() if k.startswith(prefixes)}
+    def run(job):
+        rows=list(job())
+        return rows
+    with concurrent.futures.ThreadPoolExecutor(max_workers=8) as pool:
+        futures={key:pool.submit(run,fn) for key,fn in jobs.items()}
+        for key,future in futures.items():
+            try:
+                rows=future.result()
+                status[key]={'checked':now,'success':now,'count':len(rows)}
+                for e in rows:
+                    if e['start'][:10] < (today-timedelta(days=1)).isoformat():continue
+                    ident=aliases.get(e['id'],e['id'])
+                    e.update(id=ident,adapter=key)
+                    if key.startswith('NBA Tagesplan'):
+                        baseline=updates.get(ident,existing.get(ident,{}))
+                        for field in ('tv','location'):
+                            if baseline.get(field) and not e.get(field):e[field]=baseline[field]
+                    updates[ident]=e
+            except Exception as exc:
+                status[key]={**status.get(key,{}),'checked':now,'error':str(exc)}
+                print(key,str(exc),flush=True)
+    for e in read('curated.json',[]):updates.setdefault(e['id'],e)
+    for uid,e in updates.items():
+        prev=existing.get(uid,{})
+        e.setdefault('status','CONFIRMED' if len(e['start'])>10 else 'TENTATIVE')
+        e['verified']=True
+        old={k:v for k,v in prev.items() if k not in ('updated','sequence')}
+        changed=old!=e
+        e['updated']=now if changed else prev['updated']
+        e['sequence']=prev.get('sequence',0)+int(bool(prev) and changed)
+        existing[uid]=e
+    # An absent source row alone cannot establish a cancellation.
+    active=[e for e in existing.values() if e.get('verified') and (e.get('end') or e['start'])[:10]>=(today-timedelta(days=1)).isoformat()]
+    write('events.json',sorted(active,key=lambda e:(e['start'],e['id'])))
+    write('sources.json',status)
+    print(len(active),'Termine')
+if __name__=='__main__':
+    import sys
+    refresh(tuple(sys.argv[1:]))
