@@ -970,5 +970,264 @@
     "sequence": 0,
     "source": "https://www.juventus.com/en/news/articles/bianconeri-s-europa-league-calendar-confirmed-29-08-26?appview=true",
     "description": "Favorit | Europa League\nOrt: noch nicht verifiziert\nBeginn: 21:00 Uhr Deutschland\nTV DE/TR/UK/USA: noch nicht verifiziert"
+  },
+  {
+    "id": "barca-liga-19",
+    "title": "⭐ Osasuna – FC Barcelona",
+    "start": "2027-01-10",
+    "venue": "El Sadar",
+    "source": "https://www.fcbarcelona.com/en/football/first-team/schedule",
+    "updated": "2026-12-10T12:26:00+01:00",
+    "sequence": 0,
+    "description": "La Liga | Favorit\nVorläufiger Spieltag (Rahmentermin), exakter Tag und Anstoß noch offen.\nOrt: El Sadar\nTV DE/TR/UK/USA: nicht verifiziert"
+  },
+  {
+    "id": "barca-liga-20",
+    "title": "⭐ FC Barcelona – Elche",
+    "start": "2027-01-17",
+    "venue": "Spotify Camp Nou",
+    "source": "https://www.fcbarcelona.com/en/football/first-team/schedule",
+    "updated": "2026-12-10T12:26:00+01:00",
+    "sequence": 0,
+    "description": "La Liga | Favorit\nVorläufiger Spieltag (Rahmentermin), exakter Tag und Anstoß noch offen.\nOrt: Spotify Camp Nou\nTV DE/TR/UK/USA: nicht verifiziert"
+  },
+  {
+    "id": "barca-liga-21",
+    "title": "⭐ Alavés – FC Barcelona",
+    "start": "2027-01-24",
+    "venue": "Mendizorroza",
+    "source": "https://www.fcbarcelona.com/en/football/first-team/schedule",
+    "updated": "2026-12-10T12:26:00+01:00",
+    "sequence": 0,
+    "description": "La Liga | Favorit\nVorläufiger Spieltag (Rahmentermin), exakter Tag und Anstoß noch offen.\nOrt: Mendizorroza\nTV DE/TR/UK/USA: nicht verifiziert"
+  },
+  {
+    "id": "barca-liga-22",
+    "title": "⭐ FC Barcelona – Valencia",
+    "start": "2027-01-31",
+    "venue": "Spotify Camp Nou",
+    "source": "https://www.fcbarcelona.com/en/football/first-team/schedule",
+    "updated": "2026-12-10T12:26:00+01:00",
+    "sequence": 0,
+    "description": "La Liga | Favorit\nVorläufiger Spieltag (Rahmentermin), exakter Tag und Anstoß noch offen.\nOrt: Spotify Camp Nou\nTV DE/TR/UK/USA: nicht verifiziert"
+  },
+  {
+    "id": "barca-liga-25",
+    "title": "⭐ FC Barcelona – Levante",
+    "start": "2027-02-21",
+    "venue": "Spotify Camp Nou",
+    "source": "https://www.fcbarcelona.com/en/football/first-team/schedule",
+    "updated": "2026-12-10T12:26:00+01:00",
+    "sequence": 0,
+    "description": "La Liga | Favorit\nVorläufiger Spieltag (Rahmentermin), exakter Tag und Anstoß noch offen.\nOrt: Spotify Camp Nou\nTV DE/TR/UK/USA: nicht verifiziert"
+  },
+  {
+    "id": "barca-liga-27",
+    "title": "⭐ FC Barcelona – Betis",
+    "start": "2027-03-07",
+    "venue": "Spotify Camp Nou",
+    "source": "https://www.fcbarcelona.com/en/football/first-team/schedule",
+    "updated": "2026-12-10T12:26:00+01:00",
+    "sequence": 0,
+    "description": "La Liga | Favorit\nVorläufiger Spieltag (Rahmentermin), exakter Tag und Anstoß noch offen.\nOrt: Spotify Camp Nou\nTV DE/TR/UK/USA: nicht verifiziert"
+  },
+  {
+    "id": "barca-liga-28",
+    "title": "⭐ FC Barcelona – Deportivo",
+    "start": "2027-03-14",
+    "venue": "Spotify Camp Nou",
+    "source": "https://www.fcbarcelona.com/en/football/first-team/schedule",
+    "updated": "2026-12-10T12:26:00+01:00",
+    "sequence": 0,
+    "description": "La Liga | Favorit\nVorläufiger Spieltag (Rahmentermin), exakter Tag und Anstoß noch offen.\nOrt: Spotify Camp Nou\nTV DE/TR/UK/USA: nicht verifiziert"
+  },
+  {
+    "id": "real-liga-18",
+    "title": "⭐ Real Madrid – Getafe",
+    "start": "2027-01-03",
+    "source": "https://www.realmadrid.com/de-DE/news/fussball/erste-mannshaft/latest-news/el-calendario-del-real-madrid-para-la-liga-2026-27-30-06-2026",
+    "updated": "2026-12-10T12:26:00+01:00",
+    "sequence": 0,
+    "description": "La Liga | Favorit\nVorläufiger Spieltag (Rahmentermin), exakter Tag und Anstoß noch offen.\nOrt: nicht verifiziert\nTV DE/TR/UK/USA: nicht verifiziert"
+  },
+  {
+    "id": "real-liga-19",
+    "title": "⭐ Real Madrid – Levante",
+    "start": "2027-01-10",
+    "source": "https://www.realmadrid.com/de-DE/news/fussball/erste-mannshaft/latest-news/el-calendario-del-real-madrid-para-la-liga-2026-27-30-06-2026",
+    "updated": "2026-12-10T12:26:00+01:00",
+    "sequence": 0,
+    "description": "La Liga | Favorit\nVorläufiger Spieltag (Rahmentermin), exakter Tag und Anstoß noch offen.\nOrt: nicht verifiziert\nTV DE/TR/UK/USA: nicht verifiziert"
+  },
+  {
+    "id": "real-liga-20",
+    "title": "⭐ Málaga – Real Madrid",
+    "start": "2027-01-17",
+    "source": "https://www.realmadrid.com/de-DE/news/fussball/erste-mannshaft/latest-news/el-calendario-del-real-madrid-para-la-liga-2026-27-30-06-2026",
+    "updated": "2026-12-10T12:26:00+01:00",
+    "sequence": 0,
+    "description": "La Liga | Favorit\nVorläufiger Spieltag (Rahmentermin), exakter Tag und Anstoß noch offen.\nOrt: nicht verifiziert\nTV DE/TR/UK/USA: nicht verifiziert"
+  },
+  {
+    "id": "real-liga-21",
+    "title": "⭐ Real Madrid – Betis",
+    "start": "2027-01-24",
+    "source": "https://www.realmadrid.com/de-DE/news/fussball/erste-mannshaft/latest-news/el-calendario-del-real-madrid-para-la-liga-2026-27-30-06-2026",
+    "updated": "2026-12-10T12:26:00+01:00",
+    "sequence": 0,
+    "description": "La Liga | Favorit\nVorläufiger Spieltag (Rahmentermin), exakter Tag und Anstoß noch offen.\nOrt: nicht verifiziert\nTV DE/TR/UK/USA: nicht verifiziert"
+  },
+  {
+    "id": "real-liga-22",
+    "title": "⭐ Rayo Vallecano – Real Madrid",
+    "start": "2027-01-31",
+    "source": "https://www.realmadrid.com/de-DE/news/fussball/erste-mannshaft/latest-news/el-calendario-del-real-madrid-para-la-liga-2026-27-30-06-2026",
+    "updated": "2026-12-10T12:26:00+01:00",
+    "sequence": 0,
+    "description": "La Liga | Favorit\nVorläufiger Spieltag (Rahmentermin), exakter Tag und Anstoß noch offen.\nOrt: nicht verifiziert\nTV DE/TR/UK/USA: nicht verifiziert"
+  },
+  {
+    "id": "real-liga-23",
+    "title": "⭐ Real Sociedad – Real Madrid",
+    "start": "2027-02-07",
+    "source": "https://www.realmadrid.com/de-DE/news/fussball/erste-mannshaft/latest-news/el-calendario-del-real-madrid-para-la-liga-2026-27-30-06-2026",
+    "updated": "2026-12-10T12:26:00+01:00",
+    "sequence": 0,
+    "description": "La Liga | Favorit\nVorläufiger Spieltag (Rahmentermin), exakter Tag und Anstoß noch offen.\nOrt: nicht verifiziert\nTV DE/TR/UK/USA: nicht verifiziert"
+  },
+  {
+    "id": "real-liga-24",
+    "title": "⭐ Real Madrid – Athletic Club",
+    "start": "2027-02-14",
+    "source": "https://www.realmadrid.com/de-DE/news/fussball/erste-mannshaft/latest-news/el-calendario-del-real-madrid-para-la-liga-2026-27-30-06-2026",
+    "updated": "2026-12-10T12:26:00+01:00",
+    "sequence": 0,
+    "description": "La Liga | Favorit\nVorläufiger Spieltag (Rahmentermin), exakter Tag und Anstoß noch offen.\nOrt: nicht verifiziert\nTV DE/TR/UK/USA: nicht verifiziert"
+  },
+  {
+    "id": "real-liga-25",
+    "title": "⭐ Sevilla – Real Madrid",
+    "start": "2027-02-21",
+    "source": "https://www.realmadrid.com/de-DE/news/fussball/erste-mannshaft/latest-news/el-calendario-del-real-madrid-para-la-liga-2026-27-30-06-2026",
+    "updated": "2026-12-10T12:26:00+01:00",
+    "sequence": 0,
+    "description": "La Liga | Favorit\nVorläufiger Spieltag (Rahmentermin), exakter Tag und Anstoß noch offen.\nOrt: nicht verifiziert\nTV DE/TR/UK/USA: nicht verifiziert"
+  },
+  {
+    "id": "real-liga-26",
+    "title": "⭐ Real Madrid – Valencia",
+    "start": "2027-02-28",
+    "source": "https://www.realmadrid.com/de-DE/news/fussball/erste-mannshaft/latest-news/el-calendario-del-real-madrid-para-la-liga-2026-27-30-06-2026",
+    "updated": "2026-12-10T12:26:00+01:00",
+    "sequence": 0,
+    "description": "La Liga | Favorit\nVorläufiger Spieltag (Rahmentermin), exakter Tag und Anstoß noch offen.\nOrt: nicht verifiziert\nTV DE/TR/UK/USA: nicht verifiziert"
+  },
+  {
+    "id": "real-liga-27",
+    "title": "⭐ Villarreal – Real Madrid",
+    "start": "2027-03-07",
+    "source": "https://www.realmadrid.com/de-DE/news/fussball/erste-mannshaft/latest-news/el-calendario-del-real-madrid-para-la-liga-2026-27-30-06-2026",
+    "updated": "2026-12-10T12:26:00+01:00",
+    "sequence": 0,
+    "description": "La Liga | Favorit\nVorläufiger Spieltag (Rahmentermin), exakter Tag und Anstoß noch offen.\nOrt: nicht verifiziert\nTV DE/TR/UK/USA: nicht verifiziert"
+  },
+  {
+    "id": "real-liga-28",
+    "title": "⭐ Real Madrid – Espanyol",
+    "start": "2027-03-14",
+    "source": "https://www.realmadrid.com/de-DE/news/fussball/erste-mannshaft/latest-news/el-calendario-del-real-madrid-para-la-liga-2026-27-30-06-2026",
+    "updated": "2026-12-10T12:26:00+01:00",
+    "sequence": 0,
+    "description": "La Liga | Favorit\nVorläufiger Spieltag (Rahmentermin), exakter Tag und Anstoß noch offen.\nOrt: nicht verifiziert\nTV DE/TR/UK/USA: nicht verifiziert"
+  },
+  {
+    "id": "real-liga-29",
+    "title": "⭐ Celta – Real Madrid",
+    "start": "2027-03-21",
+    "source": "https://www.realmadrid.com/de-DE/news/fussball/erste-mannshaft/latest-news/el-calendario-del-real-madrid-para-la-liga-2026-27-30-06-2026",
+    "updated": "2026-12-10T12:26:00+01:00",
+    "sequence": 0,
+    "description": "La Liga | Favorit\nVorläufiger Spieltag (Rahmentermin), exakter Tag und Anstoß noch offen.\nOrt: nicht verifiziert\nTV DE/TR/UK/USA: nicht verifiziert"
+  },
+  {
+    "id": "real-liga-30",
+    "title": "⭐ Real Madrid – Atlético",
+    "start": "2027-04-04",
+    "source": "https://www.realmadrid.com/de-DE/news/fussball/erste-mannshaft/latest-news/el-calendario-del-real-madrid-para-la-liga-2026-27-30-06-2026",
+    "updated": "2026-12-10T12:26:00+01:00",
+    "sequence": 0,
+    "description": "La Liga | Favorit\nVorläufiger Spieltag (Rahmentermin), exakter Tag und Anstoß noch offen.\nOrt: nicht verifiziert\nTV DE/TR/UK/USA: nicht verifiziert"
+  },
+  {
+    "id": "real-liga-31",
+    "title": "⭐ Osasuna – Real Madrid",
+    "start": "2027-04-11",
+    "source": "https://www.realmadrid.com/de-DE/news/fussball/erste-mannshaft/latest-news/el-calendario-del-real-madrid-para-la-liga-2026-27-30-06-2026",
+    "updated": "2026-12-10T12:26:00+01:00",
+    "sequence": 0,
+    "description": "La Liga | Favorit\nVorläufiger Spieltag (Rahmentermin), exakter Tag und Anstoß noch offen.\nOrt: nicht verifiziert\nTV DE/TR/UK/USA: nicht verifiziert"
+  },
+  {
+    "id": "real-liga-32",
+    "title": "⭐ Getafe – Real Madrid",
+    "start": "2027-04-18",
+    "source": "https://www.realmadrid.com/de-DE/news/fussball/erste-mannshaft/latest-news/el-calendario-del-real-madrid-para-la-liga-2026-27-30-06-2026",
+    "updated": "2026-12-10T12:26:00+01:00",
+    "sequence": 0,
+    "description": "La Liga | Favorit\nVorläufiger Spieltag (Rahmentermin), exakter Tag und Anstoß noch offen.\nOrt: nicht verifiziert\nTV DE/TR/UK/USA: nicht verifiziert"
+  },
+  {
+    "id": "real-liga-33",
+    "title": "⭐ Real Madrid – Elche",
+    "start": "2027-04-21",
+    "source": "https://www.realmadrid.com/de-DE/news/fussball/erste-mannshaft/latest-news/el-calendario-del-real-madrid-para-la-liga-2026-27-30-06-2026",
+    "updated": "2026-12-10T12:26:00+01:00",
+    "sequence": 0,
+    "description": "La Liga | Favorit\nVorläufiger Spieltag (Rahmentermin), exakter Tag und Anstoß noch offen.\nOrt: nicht verifiziert\nTV DE/TR/UK/USA: nicht verifiziert"
+  },
+  {
+    "id": "real-liga-34",
+    "title": "⭐ Levante – Real Madrid",
+    "start": "2027-05-02",
+    "source": "https://www.realmadrid.com/de-DE/news/fussball/erste-mannshaft/latest-news/el-calendario-del-real-madrid-para-la-liga-2026-27-30-06-2026",
+    "updated": "2026-12-10T12:26:00+01:00",
+    "sequence": 0,
+    "description": "La Liga | Favorit\nVorläufiger Spieltag (Rahmentermin), exakter Tag und Anstoß noch offen.\nOrt: nicht verifiziert\nTV DE/TR/UK/USA: nicht verifiziert"
+  },
+  {
+    "id": "real-liga-35",
+    "title": "⭐ Real Madrid – FC Barcelona",
+    "start": "2027-05-09",
+    "source": "https://www.realmadrid.com/de-DE/news/fussball/erste-mannshaft/latest-news/el-calendario-del-real-madrid-para-la-liga-2026-27-30-06-2026",
+    "updated": "2026-12-10T12:26:00+01:00",
+    "sequence": 0,
+    "description": "La Liga | Favorit\nVorläufiger Spieltag (Rahmentermin), exakter Tag und Anstoß noch offen.\nOrt: nicht verifiziert\nTV DE/TR/UK/USA: nicht verifiziert"
+  },
+  {
+    "id": "real-liga-36",
+    "title": "⭐ Real Madrid – Racing Santander",
+    "start": "2027-05-16",
+    "source": "https://www.realmadrid.com/de-DE/news/fussball/erste-mannshaft/latest-news/el-calendario-del-real-madrid-para-la-liga-2026-27-30-06-2026",
+    "updated": "2026-12-10T12:26:00+01:00",
+    "sequence": 0,
+    "description": "La Liga | Favorit\nVorläufiger Spieltag (Rahmentermin), exakter Tag und Anstoß noch offen.\nOrt: nicht verifiziert\nTV DE/TR/UK/USA: nicht verifiziert"
+  },
+  {
+    "id": "real-liga-37",
+    "title": "⭐ Alavés – Real Madrid",
+    "start": "2027-05-23",
+    "source": "https://www.realmadrid.com/de-DE/news/fussball/erste-mannshaft/latest-news/el-calendario-del-real-madrid-para-la-liga-2026-27-30-06-2026",
+    "updated": "2026-12-10T12:26:00+01:00",
+    "sequence": 0,
+    "description": "La Liga | Favorit\nVorläufiger Spieltag (Rahmentermin), exakter Tag und Anstoß noch offen.\nOrt: nicht verifiziert\nTV DE/TR/UK/USA: nicht verifiziert"
+  },
+  {
+    "id": "real-liga-38",
+    "title": "⭐ Real Madrid – Deportivo",
+    "start": "2027-05-30",
+    "source": "https://www.realmadrid.com/de-DE/news/fussball/erste-mannshaft/latest-news/el-calendario-del-real-madrid-para-la-liga-2026-27-30-06-2026",
+    "updated": "2026-12-10T12:26:00+01:00",
+    "sequence": 0,
+    "description": "La Liga | Favorit\nVorläufiger Spieltag (Rahmentermin), exakter Tag und Anstoß noch offen.\nOrt: nicht verifiziert\nTV DE/TR/UK/USA: nicht verifiziert"
   }
 ]
