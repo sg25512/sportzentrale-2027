@@ -1047,4 +1047,128 @@ SUMMARY:Continental Tour Potchefstroom
 DESCRIPTION:Veranstaltungstag. Einzelzeiten und TV noch offen.
 URL:https://worldathletics.org/competitions?__nextLocale=en
 END:VEVENT
+BEGIN:VEVENT
+UID:real-liga-16@sportzentrale-2027
+DTSTAMP:20261210T112600Z
+SEQUENCE:0
+DTSTART:20261213T200000Z
+SUMMARY:⭐ Real Madrid – Osasuna
+DESCRIPTION:Favorit | La Liga\nOrt: Bernabéu\nBeginn: 21:00 Uhr Deutschlan
+ d\nTV DE/TR/UK/USA: noch nicht verifiziert\nQuelle: https://www.laliga.com
+ /clubes/real-madrid/proximos-partidos
+END:VEVENT
+BEGIN:VEVENT
+UID:real-copa-r32@sportzentrale-2027
+DTSTAMP:20261210T112600Z
+SEQUENCE:0
+DTSTART:20261217T200000Z
+SUMMARY:⭐ Real Ávila – Real Madrid
+DESCRIPTION:Favorit | Copa del Rey\nOrt: noch nicht verifiziert\nBeginn: 21
+ :00 Uhr Deutschland\nTV DE/TR/UK/USA: noch nicht verifiziert\nQuelle: http
+ s://www.laliga.com/clubes/real-madrid/proximos-partidos
+END:VEVENT
+BEGIN:VEVENT
+UID:real-liga-17@sportzentrale-2027
+DTSTAMP:20261210T112600Z
+SEQUENCE:0
+DTSTART:20261220T200000Z
+SUMMARY:⭐ Deportivo – Real Madrid
+DESCRIPTION:Favorit | La Liga\nOrt: noch nicht verifiziert\nBeginn: 21:00 U
+ hr Deutschland\nTV DE/TR/UK/USA: noch nicht verifiziert\nQuelle: https://w
+ ww.laliga.com/clubes/real-madrid/proximos-partidos
+END:VEVENT
+BEGIN:VEVENT
+UID:barca-liga-16@sportzentrale-2027
+DTSTAMP:20261210T112600Z
+SEQUENCE:0
+DTSTART:20261212T173000Z
+SUMMARY:⭐ Málaga – FC Barcelona
+DESCRIPTION:Favorit | La Liga\nOrt: La Rosaleda\nBeginn: 18:30 Uhr Deutschl
+ and\nTV DE/TR/UK/USA: noch nicht verifiziert\nQuelle: https://www.fcbarcel
+ ona.com/en/football/first-team/schedule
+END:VEVENT
+BEGIN:VEVENT
+UID:barca-copa-r32@sportzentrale-2027
+DTSTAMP:20261210T112600Z
+SEQUENCE:0
+DTSTART:20261215T200000Z
+SUMMARY:⭐ Real Zaragoza – FC Barcelona
+DESCRIPTION:Favorit | Copa del Rey\nOrt: Ibercaja Estadio\nBeginn: 21:00 Uh
+ r Deutschland\nTV DE/TR/UK/USA: noch nicht verifiziert\nQuelle: https://ww
+ w.fcbarcelona.com/en/football/first-team/schedule
+END:VEVENT
+BEGIN:VEVENT
+UID:barca-liga-17@sportzentrale-2027
+DTSTAMP:20261210T112600Z
+SEQUENCE:0
+DTSTART:20261219T200000Z
+SUMMARY:⭐ FC Barcelona – Real Sociedad
+DESCRIPTION:Favorit | La Liga\nOrt: Spotify Camp Nou\nBeginn: 21:00 Uhr Deu
+ tschland\nTV DE/TR/UK/USA: noch nicht verifiziert\nQuelle: https://www.fcb
+ arcelona.com/en/football/first-team/schedule
+END:VEVENT
+BEGIN:VEVENT
+UID:barca-liga-18@sportzentrale-2027
+DTSTAMP:20261210T112600Z
+SEQUENCE:0
+DTSTART:20270102T200000Z
+SUMMARY:⭐ Espanyol – FC Barcelona
+DESCRIPTION:Favorit | La Liga\nOrt: Stage Front Stadium\nBeginn: 21:00 Uhr 
+ Deutschland\nTV DE/TR/UK/USA: noch nicht verifiziert\nQuelle: https://www.
+ fcbarcelona.com/en/football/first-team/schedule
+END:VEVENT
+BEGIN:VEVENT
+UID:barca-ucl-7@sportzentrale-2027
+DTSTAMP:20261210T112600Z
+SEQUENCE:0
+DTSTART:20270120T200000Z
+SUMMARY:⭐ Sporting Lissabon – FC Barcelona
+DESCRIPTION:Favorit | Champions League\nOrt: Estádio José Alvalade\; Orts
+ zeit 20:00\nBeginn: 21:00 Uhr Deutschland\nTV DE/TR/UK/USA: noch nicht ver
+ ifiziert\nQuelle: https://www.fcbarcelona.com/en/football/first-team/sched
+ ule
+END:VEVENT
+BEGIN:VEVENT
+UID:barca-ucl-8@sportzentrale-2027
+DTSTAMP:20261210T112600Z
+SEQUENCE:0
+DTSTART:20270127T200000Z
+SUMMARY:⭐ FC Barcelona – Como 1907
+DESCRIPTION:Favorit | Champions League\nOrt: Spotify Camp Nou\nBeginn: 21:0
+ 0 Uhr Deutschland\nTV DE/TR/UK/USA: noch nicht verifiziert\nQuelle: https:
+ //www.fcbarcelona.com/en/football/first-team/schedule
+END:VEVENT
+BEGIN:VEVENT
+UID:juve-uel-6@sportzentrale-2027
+DTSTAMP:20261210T112600Z
+SEQUENCE:0
+DTSTART:20261210T174500Z
+SUMMARY:⭐ Hapoel Beer-Sheva – Juventus
+DESCRIPTION:Favorit | Europa League\nOrt: Arena Giulești\; Ortszeit 19:45\
+ nBeginn: 18:45 Uhr Deutschland\nTV DE/TR/UK/USA: noch nicht verifiziert\nQ
+ uelle: https://www.juventus.com/en/news/articles/bianconeri-s-europa-leagu
+ e-calendar-confirmed-29-08-26?appview=true
+END:VEVENT
+BEGIN:VEVENT
+UID:juve-uel-7@sportzentrale-2027
+DTSTAMP:20261210T112600Z
+SEQUENCE:0
+DTSTART:20270121T174500Z
+SUMMARY:⭐ Ferencváros – Juventus
+DESCRIPTION:Favorit | Europa League\nOrt: noch nicht verifiziert\nBeginn: 1
+ 8:45 Uhr Deutschland\nTV DE/TR/UK/USA: noch nicht verifiziert\nQuelle: htt
+ ps://www.juventus.com/en/news/articles/bianconeri-s-europa-league-calendar
+ -confirmed-29-08-26?appview=true
+END:VEVENT
+BEGIN:VEVENT
+UID:juve-uel-8@sportzentrale-2027
+DTSTAMP:20261210T112600Z
+SEQUENCE:0
+DTSTART:20270128T200000Z
+SUMMARY:⭐ Juventus – Real Sociedad
+DESCRIPTION:Favorit | Europa League\nOrt: noch nicht verifiziert\nBeginn: 2
+ 1:00 Uhr Deutschland\nTV DE/TR/UK/USA: noch nicht verifiziert\nQuelle: htt
+ ps://www.juventus.com/en/news/articles/bianconeri-s-europa-league-calendar
+ -confirmed-29-08-26?appview=true
+END:VEVENT
 END:VCALENDAR
