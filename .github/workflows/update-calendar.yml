@@ -23,9 +23,9 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Öffentliche Spielpläne abrufen
-        if: github.event_name != 'push'
         run: |
           command -v pdftotext || (sudo apt-get update -qq && sudo apt-get install -y poppler-utils)
+          python3 -m py_compile scripts/*.py
           python3 scripts/refresh.py
           python3 scripts/bulletin.py
       - name: Kalender erzeugen und prüfen
