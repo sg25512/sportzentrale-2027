@@ -880,4 +880,171 @@ DESCRIPTION:Testtag. Uhrzeit und TV noch offen.
 URL:https://www.fiawec.com/en/news/fia-wec-reveals-nine-round-2027-calendar
  -as-series-expands/13598
 END:VEVENT
+BEGIN:VEVENT
+UID:athletics-2027-09-10-0@sportzentrale-2027
+DTSTAMP:20261210T110000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270910
+SUMMARY:Leichtathletik-WM Peking – Tag 1
+DESCRIPTION:Veranstaltungstag. Einzelzeiten und TV noch offen.
+URL:https://worldathletics.org/competitions/world-athletics-championships/b
+ eijing27
+END:VEVENT
+BEGIN:VEVENT
+UID:athletics-2027-09-11-1@sportzentrale-2027
+DTSTAMP:20261210T110000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270911
+SUMMARY:Leichtathletik-WM Peking – Tag 2
+DESCRIPTION:Veranstaltungstag. Einzelzeiten und TV noch offen.
+URL:https://worldathletics.org/competitions/world-athletics-championships/b
+ eijing27
+END:VEVENT
+BEGIN:VEVENT
+UID:athletics-2027-09-12-2@sportzentrale-2027
+DTSTAMP:20261210T110000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270912
+SUMMARY:Leichtathletik-WM Peking – Tag 3
+DESCRIPTION:Veranstaltungstag. Einzelzeiten und TV noch offen.
+URL:https://worldathletics.org/competitions/world-athletics-championships/b
+ eijing27
+END:VEVENT
+BEGIN:VEVENT
+UID:athletics-2027-09-13-3@sportzentrale-2027
+DTSTAMP:20261210T110000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270913
+SUMMARY:Leichtathletik-WM Peking – Tag 4
+DESCRIPTION:Veranstaltungstag. Einzelzeiten und TV noch offen.
+URL:https://worldathletics.org/competitions/world-athletics-championships/b
+ eijing27
+END:VEVENT
+BEGIN:VEVENT
+UID:athletics-2027-09-14-4@sportzentrale-2027
+DTSTAMP:20261210T110000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270914
+SUMMARY:Leichtathletik-WM Peking – Tag 5
+DESCRIPTION:Veranstaltungstag. Einzelzeiten und TV noch offen.
+URL:https://worldathletics.org/competitions/world-athletics-championships/b
+ eijing27
+END:VEVENT
+BEGIN:VEVENT
+UID:athletics-2027-09-15-5@sportzentrale-2027
+DTSTAMP:20261210T110000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270915
+SUMMARY:Leichtathletik-WM Peking – Tag 6
+DESCRIPTION:Veranstaltungstag. Einzelzeiten und TV noch offen.
+URL:https://worldathletics.org/competitions/world-athletics-championships/b
+ eijing27
+END:VEVENT
+BEGIN:VEVENT
+UID:athletics-2027-09-16-6@sportzentrale-2027
+DTSTAMP:20261210T110000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270916
+SUMMARY:Leichtathletik-WM Peking – Tag 7
+DESCRIPTION:Veranstaltungstag. Einzelzeiten und TV noch offen.
+URL:https://worldathletics.org/competitions/world-athletics-championships/b
+ eijing27
+END:VEVENT
+BEGIN:VEVENT
+UID:athletics-2027-09-17-7@sportzentrale-2027
+DTSTAMP:20261210T110000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270917
+SUMMARY:Leichtathletik-WM Peking – Tag 8
+DESCRIPTION:Veranstaltungstag. Einzelzeiten und TV noch offen.
+URL:https://worldathletics.org/competitions/world-athletics-championships/b
+ eijing27
+END:VEVENT
+BEGIN:VEVENT
+UID:athletics-2027-09-18-8@sportzentrale-2027
+DTSTAMP:20261210T110000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270918
+SUMMARY:Leichtathletik-WM Peking – Tag 9
+DESCRIPTION:Veranstaltungstag. Einzelzeiten und TV noch offen.
+URL:https://worldathletics.org/competitions/world-athletics-championships/b
+ eijing27
+END:VEVENT
+BEGIN:VEVENT
+UID:athletics-2027-09-19-9@sportzentrale-2027
+DTSTAMP:20261210T110000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270919
+SUMMARY:Leichtathletik-WM Peking – Tag 10
+DESCRIPTION:Veranstaltungstag. Einzelzeiten und TV noch offen.
+URL:https://worldathletics.org/competitions/world-athletics-championships/b
+ eijing27
+END:VEVENT
+BEGIN:VEVENT
+UID:athletics-2027-03-04-10@sportzentrale-2027
+DTSTAMP:20261210T110000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270304
+SUMMARY:Hallen-EM Valencia – Tag 1
+DESCRIPTION:Veranstaltungstag. Einzelzeiten und TV noch offen.
+URL:https://www.european-athletics.com/competitions/european-athletics-indo
+ or-championships/timetable
+END:VEVENT
+BEGIN:VEVENT
+UID:athletics-2027-03-05-11@sportzentrale-2027
+DTSTAMP:20261210T110000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270305
+SUMMARY:Hallen-EM Valencia – Tag 2
+DESCRIPTION:Veranstaltungstag. Einzelzeiten und TV noch offen.
+URL:https://www.european-athletics.com/competitions/european-athletics-indo
+ or-championships/timetable
+END:VEVENT
+BEGIN:VEVENT
+UID:athletics-2027-03-06-12@sportzentrale-2027
+DTSTAMP:20261210T110000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270306
+SUMMARY:Hallen-EM Valencia – Tag 3
+DESCRIPTION:Veranstaltungstag. Einzelzeiten und TV noch offen.
+URL:https://www.european-athletics.com/competitions/european-athletics-indo
+ or-championships/timetable
+END:VEVENT
+BEGIN:VEVENT
+UID:athletics-2027-03-07-13@sportzentrale-2027
+DTSTAMP:20261210T110000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270307
+SUMMARY:Hallen-EM Valencia – Tag 4
+DESCRIPTION:Veranstaltungstag. Einzelzeiten und TV noch offen.
+URL:https://www.european-athletics.com/competitions/european-athletics-indo
+ or-championships/timetable
+END:VEVENT
+BEGIN:VEVENT
+UID:athletics-2027-03-28-14@sportzentrale-2027
+DTSTAMP:20261210T110000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270328
+SUMMARY:Straßenlauf-WM Yangzhou
+DESCRIPTION:Veranstaltungstag. Einzelzeiten und TV noch offen.
+URL:https://worldathletics.org/competitions
+END:VEVENT
+BEGIN:VEVENT
+UID:athletics-2027-05-07-15@sportzentrale-2027
+DTSTAMP:20261210T110000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270507
+SUMMARY:Diamond League Doha
+DESCRIPTION:Veranstaltungstag. Einzelzeiten und TV noch offen.
+URL:https://worldathletics.org/competitions
+END:VEVENT
+BEGIN:VEVENT
+UID:athletics-2027-01-19-16@sportzentrale-2027
+DTSTAMP:20261210T110000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270119
+SUMMARY:Continental Tour Potchefstroom
+DESCRIPTION:Veranstaltungstag. Einzelzeiten und TV noch offen.
+URL:https://worldathletics.org/competitions?__nextLocale=en
+END:VEVENT
 END:VCALENDAR
