@@ -38,6 +38,13 @@ def render(events):
             if e.get('zone'):desc.append("Ortszeit: "+dt.astimezone(ZoneInfo(e['zone'])).strftime("%H:%M %Z"))
         for code in ('DE','TR','GB','US'):
             desc.append(code+": "+(", ".join(e.get('tv',{}).get(code,[])) or "Übertragung nicht verifiziert"))
+            details=e.get('broadcast',{}).get(code,[])
+            for b in details:
+                if not b.get('source','').startswith('https://'):continue
+                parts=[b.get('channel',''),b.get('platform',''),b.get('access','')]
+                if b.get('start'):
+                    parts.append("Sendebeginn: "+datetime.fromisoformat(b['start']).astimezone(ZoneInfo("Europe/Berlin")).strftime("%d.%m.%Y %H:%M %Z"))
+                desc.append(" · ".join(filter(None,parts))+" | "+b['source'])
         lines+=["BEGIN:VEVENT","UID:"+esc(uid)+"@sportzentrale-2027","DTSTAMP:"+stamp,"LAST-MODIFIED:"+stamp,"SEQUENCE:"+str(e['sequence']),when("DTSTART",e['start'])]
         if e.get('end'):
             if len(e['end'])==10 and len(e['start'])!=10:raise ValueError(uid)
