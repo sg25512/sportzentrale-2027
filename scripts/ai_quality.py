@@ -19,14 +19,14 @@ def norm(s):
     return ' '.join(re.findall(r'\w+',unicodedata.normalize('NFKC',s).casefold()))
 def clean(s):return ' '.join(s.split())
 def dates(day):
-    return [day.isoformat(),day.strftime('%d.%m.%Y'),day.strftime('%d %B %Y'),day.strftime('%B %d, %Y')]
+    return [day.isoformat(),day.strftime('%d.%m.%Y'),day.strftime('%d %B %Y'),day.strftime('%B %d, %Y'),day.strftime('%d %B'),day.strftime('%B %d'),day.strftime('%d %b'),day.strftime('%b %d'),str(day.day)+' '+day.strftime('%B'),str(day.day)+' '+day.strftime('%b')]
 def match(e,body):
     day=datetime.fromisoformat(e['start'][:10]).date()
     names=[e['home'],e['away']] if e.get('home') and e.get('away') else [e['title'].split(' · ')[0]]
     if any(len(norm(n))<4 for n in names):return None
     for d in dates(day):
-        for m in re.finditer(re.escape(d),body,re.I):
-            w=body[max(0,m.start()-350):m.end()+350]
+        for m in re.finditer(r'(?<!\w)'+re.escape(d)+r'(?!\w)',body,re.I):
+            w=body[max(0,m.start()-100):m.end()+1800]
             if all(norm(n) in norm(w) for n in names):return w
     return None
 def ai(w,e,country):
