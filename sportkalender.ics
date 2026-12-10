@@ -1171,4 +1171,368 @@ DESCRIPTION:Favorit | Europa League\nOrt: noch nicht verifiziert\nBeginn: 2
  ps://www.juventus.com/en/news/articles/bianconeri-s-europa-league-calendar
  -confirmed-29-08-26?appview=true
 END:VEVENT
+BEGIN:VEVENT
+UID:barca-liga-19@sportzentrale-2027
+DTSTAMP:20261210T112600Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270110
+STATUS:TENTATIVE
+SUMMARY:⭐ Osasuna – FC Barcelona
+LOCATION:El Sadar
+DESCRIPTION:La Liga | Favorit\nVorläufiger Spieltag (Rahmentermin)\, exakt
+ er Tag und Anstoß noch offen.\nOrt: El Sadar\nTV DE/TR/UK/USA: nicht veri
+ fiziert\nQuelle: https://www.fcbarcelona.com/en/football/first-team/schedu
+ le
+END:VEVENT
+BEGIN:VEVENT
+UID:barca-liga-20@sportzentrale-2027
+DTSTAMP:20261210T112600Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270117
+STATUS:TENTATIVE
+SUMMARY:⭐ FC Barcelona – Elche
+LOCATION:Spotify Camp Nou
+DESCRIPTION:La Liga | Favorit\nVorläufiger Spieltag (Rahmentermin)\, exakt
+ er Tag und Anstoß noch offen.\nOrt: Spotify Camp Nou\nTV DE/TR/UK/USA: ni
+ cht verifiziert\nQuelle: https://www.fcbarcelona.com/en/football/first-tea
+ m/schedule
+END:VEVENT
+BEGIN:VEVENT
+UID:barca-liga-21@sportzentrale-2027
+DTSTAMP:20261210T112600Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270124
+STATUS:TENTATIVE
+SUMMARY:⭐ Alavés – FC Barcelona
+LOCATION:Mendizorroza
+DESCRIPTION:La Liga | Favorit\nVorläufiger Spieltag (Rahmentermin)\, exakt
+ er Tag und Anstoß noch offen.\nOrt: Mendizorroza\nTV DE/TR/UK/USA: nicht 
+ verifiziert\nQuelle: https://www.fcbarcelona.com/en/football/first-team/sc
+ hedule
+END:VEVENT
+BEGIN:VEVENT
+UID:barca-liga-22@sportzentrale-2027
+DTSTAMP:20261210T112600Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270131
+STATUS:TENTATIVE
+SUMMARY:⭐ FC Barcelona – Valencia
+LOCATION:Spotify Camp Nou
+DESCRIPTION:La Liga | Favorit\nVorläufiger Spieltag (Rahmentermin)\, exakt
+ er Tag und Anstoß noch offen.\nOrt: Spotify Camp Nou\nTV DE/TR/UK/USA: ni
+ cht verifiziert\nQuelle: https://www.fcbarcelona.com/en/football/first-tea
+ m/schedule
+END:VEVENT
+BEGIN:VEVENT
+UID:barca-liga-25@sportzentrale-2027
+DTSTAMP:20261210T112600Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270221
+STATUS:TENTATIVE
+SUMMARY:⭐ FC Barcelona – Levante
+LOCATION:Spotify Camp Nou
+DESCRIPTION:La Liga | Favorit\nVorläufiger Spieltag (Rahmentermin)\, exakt
+ er Tag und Anstoß noch offen.\nOrt: Spotify Camp Nou\nTV DE/TR/UK/USA: ni
+ cht verifiziert\nQuelle: https://www.fcbarcelona.com/en/football/first-tea
+ m/schedule
+END:VEVENT
+BEGIN:VEVENT
+UID:barca-liga-27@sportzentrale-2027
+DTSTAMP:20261210T112600Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270307
+STATUS:TENTATIVE
+SUMMARY:⭐ FC Barcelona – Betis
+LOCATION:Spotify Camp Nou
+DESCRIPTION:La Liga | Favorit\nVorläufiger Spieltag (Rahmentermin)\, exakt
+ er Tag und Anstoß noch offen.\nOrt: Spotify Camp Nou\nTV DE/TR/UK/USA: ni
+ cht verifiziert\nQuelle: https://www.fcbarcelona.com/en/football/first-tea
+ m/schedule
+END:VEVENT
+BEGIN:VEVENT
+UID:barca-liga-28@sportzentrale-2027
+DTSTAMP:20261210T112600Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270314
+STATUS:TENTATIVE
+SUMMARY:⭐ FC Barcelona – Deportivo
+LOCATION:Spotify Camp Nou
+DESCRIPTION:La Liga | Favorit\nVorläufiger Spieltag (Rahmentermin)\, exakt
+ er Tag und Anstoß noch offen.\nOrt: Spotify Camp Nou\nTV DE/TR/UK/USA: ni
+ cht verifiziert\nQuelle: https://www.fcbarcelona.com/en/football/first-tea
+ m/schedule
+END:VEVENT
+BEGIN:VEVENT
+UID:real-liga-18@sportzentrale-2027
+DTSTAMP:20261210T112600Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270103
+STATUS:TENTATIVE
+SUMMARY:⭐ Real Madrid – Getafe
+DESCRIPTION:La Liga | Favorit\nVorläufiger Spieltag (Rahmentermin)\, exakt
+ er Tag und Anstoß noch offen.\nOrt: nicht verifiziert\nTV DE/TR/UK/USA: n
+ icht verifiziert\nQuelle: https://www.realmadrid.com/de-DE/news/fussball/e
+ rste-mannshaft/latest-news/el-calendario-del-real-madrid-para-la-liga-2026
+ -27-30-06-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:real-liga-19@sportzentrale-2027
+DTSTAMP:20261210T112600Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270110
+STATUS:TENTATIVE
+SUMMARY:⭐ Real Madrid – Levante
+DESCRIPTION:La Liga | Favorit\nVorläufiger Spieltag (Rahmentermin)\, exakt
+ er Tag und Anstoß noch offen.\nOrt: nicht verifiziert\nTV DE/TR/UK/USA: n
+ icht verifiziert\nQuelle: https://www.realmadrid.com/de-DE/news/fussball/e
+ rste-mannshaft/latest-news/el-calendario-del-real-madrid-para-la-liga-2026
+ -27-30-06-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:real-liga-20@sportzentrale-2027
+DTSTAMP:20261210T112600Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270117
+STATUS:TENTATIVE
+SUMMARY:⭐ Málaga – Real Madrid
+DESCRIPTION:La Liga | Favorit\nVorläufiger Spieltag (Rahmentermin)\, exakt
+ er Tag und Anstoß noch offen.\nOrt: nicht verifiziert\nTV DE/TR/UK/USA: n
+ icht verifiziert\nQuelle: https://www.realmadrid.com/de-DE/news/fussball/e
+ rste-mannshaft/latest-news/el-calendario-del-real-madrid-para-la-liga-2026
+ -27-30-06-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:real-liga-21@sportzentrale-2027
+DTSTAMP:20261210T112600Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270124
+STATUS:TENTATIVE
+SUMMARY:⭐ Real Madrid – Betis
+DESCRIPTION:La Liga | Favorit\nVorläufiger Spieltag (Rahmentermin)\, exakt
+ er Tag und Anstoß noch offen.\nOrt: nicht verifiziert\nTV DE/TR/UK/USA: n
+ icht verifiziert\nQuelle: https://www.realmadrid.com/de-DE/news/fussball/e
+ rste-mannshaft/latest-news/el-calendario-del-real-madrid-para-la-liga-2026
+ -27-30-06-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:real-liga-22@sportzentrale-2027
+DTSTAMP:20261210T112600Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270131
+STATUS:TENTATIVE
+SUMMARY:⭐ Rayo Vallecano – Real Madrid
+DESCRIPTION:La Liga | Favorit\nVorläufiger Spieltag (Rahmentermin)\, exakt
+ er Tag und Anstoß noch offen.\nOrt: nicht verifiziert\nTV DE/TR/UK/USA: n
+ icht verifiziert\nQuelle: https://www.realmadrid.com/de-DE/news/fussball/e
+ rste-mannshaft/latest-news/el-calendario-del-real-madrid-para-la-liga-2026
+ -27-30-06-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:real-liga-23@sportzentrale-2027
+DTSTAMP:20261210T112600Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270207
+STATUS:TENTATIVE
+SUMMARY:⭐ Real Sociedad – Real Madrid
+DESCRIPTION:La Liga | Favorit\nVorläufiger Spieltag (Rahmentermin)\, exakt
+ er Tag und Anstoß noch offen.\nOrt: nicht verifiziert\nTV DE/TR/UK/USA: n
+ icht verifiziert\nQuelle: https://www.realmadrid.com/de-DE/news/fussball/e
+ rste-mannshaft/latest-news/el-calendario-del-real-madrid-para-la-liga-2026
+ -27-30-06-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:real-liga-24@sportzentrale-2027
+DTSTAMP:20261210T112600Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270214
+STATUS:TENTATIVE
+SUMMARY:⭐ Real Madrid – Athletic Club
+DESCRIPTION:La Liga | Favorit\nVorläufiger Spieltag (Rahmentermin)\, exakt
+ er Tag und Anstoß noch offen.\nOrt: nicht verifiziert\nTV DE/TR/UK/USA: n
+ icht verifiziert\nQuelle: https://www.realmadrid.com/de-DE/news/fussball/e
+ rste-mannshaft/latest-news/el-calendario-del-real-madrid-para-la-liga-2026
+ -27-30-06-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:real-liga-25@sportzentrale-2027
+DTSTAMP:20261210T112600Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270221
+STATUS:TENTATIVE
+SUMMARY:⭐ Sevilla – Real Madrid
+DESCRIPTION:La Liga | Favorit\nVorläufiger Spieltag (Rahmentermin)\, exakt
+ er Tag und Anstoß noch offen.\nOrt: nicht verifiziert\nTV DE/TR/UK/USA: n
+ icht verifiziert\nQuelle: https://www.realmadrid.com/de-DE/news/fussball/e
+ rste-mannshaft/latest-news/el-calendario-del-real-madrid-para-la-liga-2026
+ -27-30-06-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:real-liga-26@sportzentrale-2027
+DTSTAMP:20261210T112600Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270228
+STATUS:TENTATIVE
+SUMMARY:⭐ Real Madrid – Valencia
+DESCRIPTION:La Liga | Favorit\nVorläufiger Spieltag (Rahmentermin)\, exakt
+ er Tag und Anstoß noch offen.\nOrt: nicht verifiziert\nTV DE/TR/UK/USA: n
+ icht verifiziert\nQuelle: https://www.realmadrid.com/de-DE/news/fussball/e
+ rste-mannshaft/latest-news/el-calendario-del-real-madrid-para-la-liga-2026
+ -27-30-06-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:real-liga-27@sportzentrale-2027
+DTSTAMP:20261210T112600Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270307
+STATUS:TENTATIVE
+SUMMARY:⭐ Villarreal – Real Madrid
+DESCRIPTION:La Liga | Favorit\nVorläufiger Spieltag (Rahmentermin)\, exakt
+ er Tag und Anstoß noch offen.\nOrt: nicht verifiziert\nTV DE/TR/UK/USA: n
+ icht verifiziert\nQuelle: https://www.realmadrid.com/de-DE/news/fussball/e
+ rste-mannshaft/latest-news/el-calendario-del-real-madrid-para-la-liga-2026
+ -27-30-06-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:real-liga-28@sportzentrale-2027
+DTSTAMP:20261210T112600Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270314
+STATUS:TENTATIVE
+SUMMARY:⭐ Real Madrid – Espanyol
+DESCRIPTION:La Liga | Favorit\nVorläufiger Spieltag (Rahmentermin)\, exakt
+ er Tag und Anstoß noch offen.\nOrt: nicht verifiziert\nTV DE/TR/UK/USA: n
+ icht verifiziert\nQuelle: https://www.realmadrid.com/de-DE/news/fussball/e
+ rste-mannshaft/latest-news/el-calendario-del-real-madrid-para-la-liga-2026
+ -27-30-06-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:real-liga-29@sportzentrale-2027
+DTSTAMP:20261210T112600Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270321
+STATUS:TENTATIVE
+SUMMARY:⭐ Celta – Real Madrid
+DESCRIPTION:La Liga | Favorit\nVorläufiger Spieltag (Rahmentermin)\, exakt
+ er Tag und Anstoß noch offen.\nOrt: nicht verifiziert\nTV DE/TR/UK/USA: n
+ icht verifiziert\nQuelle: https://www.realmadrid.com/de-DE/news/fussball/e
+ rste-mannshaft/latest-news/el-calendario-del-real-madrid-para-la-liga-2026
+ -27-30-06-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:real-liga-30@sportzentrale-2027
+DTSTAMP:20261210T112600Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270404
+STATUS:TENTATIVE
+SUMMARY:⭐ Real Madrid – Atlético
+DESCRIPTION:La Liga | Favorit\nVorläufiger Spieltag (Rahmentermin)\, exakt
+ er Tag und Anstoß noch offen.\nOrt: nicht verifiziert\nTV DE/TR/UK/USA: n
+ icht verifiziert\nQuelle: https://www.realmadrid.com/de-DE/news/fussball/e
+ rste-mannshaft/latest-news/el-calendario-del-real-madrid-para-la-liga-2026
+ -27-30-06-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:real-liga-31@sportzentrale-2027
+DTSTAMP:20261210T112600Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270411
+STATUS:TENTATIVE
+SUMMARY:⭐ Osasuna – Real Madrid
+DESCRIPTION:La Liga | Favorit\nVorläufiger Spieltag (Rahmentermin)\, exakt
+ er Tag und Anstoß noch offen.\nOrt: nicht verifiziert\nTV DE/TR/UK/USA: n
+ icht verifiziert\nQuelle: https://www.realmadrid.com/de-DE/news/fussball/e
+ rste-mannshaft/latest-news/el-calendario-del-real-madrid-para-la-liga-2026
+ -27-30-06-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:real-liga-32@sportzentrale-2027
+DTSTAMP:20261210T112600Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270418
+STATUS:TENTATIVE
+SUMMARY:⭐ Getafe – Real Madrid
+DESCRIPTION:La Liga | Favorit\nVorläufiger Spieltag (Rahmentermin)\, exakt
+ er Tag und Anstoß noch offen.\nOrt: nicht verifiziert\nTV DE/TR/UK/USA: n
+ icht verifiziert\nQuelle: https://www.realmadrid.com/de-DE/news/fussball/e
+ rste-mannshaft/latest-news/el-calendario-del-real-madrid-para-la-liga-2026
+ -27-30-06-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:real-liga-33@sportzentrale-2027
+DTSTAMP:20261210T112600Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270421
+STATUS:TENTATIVE
+SUMMARY:⭐ Real Madrid – Elche
+DESCRIPTION:La Liga | Favorit\nVorläufiger Spieltag (Rahmentermin)\, exakt
+ er Tag und Anstoß noch offen.\nOrt: nicht verifiziert\nTV DE/TR/UK/USA: n
+ icht verifiziert\nQuelle: https://www.realmadrid.com/de-DE/news/fussball/e
+ rste-mannshaft/latest-news/el-calendario-del-real-madrid-para-la-liga-2026
+ -27-30-06-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:real-liga-34@sportzentrale-2027
+DTSTAMP:20261210T112600Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270502
+STATUS:TENTATIVE
+SUMMARY:⭐ Levante – Real Madrid
+DESCRIPTION:La Liga | Favorit\nVorläufiger Spieltag (Rahmentermin)\, exakt
+ er Tag und Anstoß noch offen.\nOrt: nicht verifiziert\nTV DE/TR/UK/USA: n
+ icht verifiziert\nQuelle: https://www.realmadrid.com/de-DE/news/fussball/e
+ rste-mannshaft/latest-news/el-calendario-del-real-madrid-para-la-liga-2026
+ -27-30-06-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:real-liga-35@sportzentrale-2027
+DTSTAMP:20261210T112600Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270509
+STATUS:TENTATIVE
+SUMMARY:⭐ Real Madrid – FC Barcelona
+DESCRIPTION:La Liga | Favorit\nVorläufiger Spieltag (Rahmentermin)\, exakt
+ er Tag und Anstoß noch offen.\nOrt: nicht verifiziert\nTV DE/TR/UK/USA: n
+ icht verifiziert\nQuelle: https://www.realmadrid.com/de-DE/news/fussball/e
+ rste-mannshaft/latest-news/el-calendario-del-real-madrid-para-la-liga-2026
+ -27-30-06-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:real-liga-36@sportzentrale-2027
+DTSTAMP:20261210T112600Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270516
+STATUS:TENTATIVE
+SUMMARY:⭐ Real Madrid – Racing Santander
+DESCRIPTION:La Liga | Favorit\nVorläufiger Spieltag (Rahmentermin)\, exakt
+ er Tag und Anstoß noch offen.\nOrt: nicht verifiziert\nTV DE/TR/UK/USA: n
+ icht verifiziert\nQuelle: https://www.realmadrid.com/de-DE/news/fussball/e
+ rste-mannshaft/latest-news/el-calendario-del-real-madrid-para-la-liga-2026
+ -27-30-06-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:real-liga-37@sportzentrale-2027
+DTSTAMP:20261210T112600Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270523
+STATUS:TENTATIVE
+SUMMARY:⭐ Alavés – Real Madrid
+DESCRIPTION:La Liga | Favorit\nVorläufiger Spieltag (Rahmentermin)\, exakt
+ er Tag und Anstoß noch offen.\nOrt: nicht verifiziert\nTV DE/TR/UK/USA: n
+ icht verifiziert\nQuelle: https://www.realmadrid.com/de-DE/news/fussball/e
+ rste-mannshaft/latest-news/el-calendario-del-real-madrid-para-la-liga-2026
+ -27-30-06-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:real-liga-38@sportzentrale-2027
+DTSTAMP:20261210T112600Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270530
+STATUS:TENTATIVE
+SUMMARY:⭐ Real Madrid – Deportivo
+DESCRIPTION:La Liga | Favorit\nVorläufiger Spieltag (Rahmentermin)\, exakt
+ er Tag und Anstoß noch offen.\nOrt: nicht verifiziert\nTV DE/TR/UK/USA: n
+ icht verifiziert\nQuelle: https://www.realmadrid.com/de-DE/news/fussball/e
+ rste-mannshaft/latest-news/el-calendario-del-real-madrid-para-la-liga-2026
+ -27-30-06-2026
+END:VEVENT
 END:VCALENDAR
