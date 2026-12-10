@@ -24,7 +24,7 @@ def refresh(prefixes=()):
     aliases=read('aliases.json',{})
     updates={}
     status=read('sources.json',{})
-    jobs={'NBA '+str(y):partial(s.nba,y) for y in range(year-1,year+2) if y+1>=year and (y<=year or today.month>=8)}
+    jobs={}
     jobs.update({'EM-Qualifikation 2028':s.euro,'IndyCar':s.indy,'UFC':s.ufc,'WRC':s.wrc,'Peking 2027':s.beijing})
     for club in ('real-madrid','fc-barcelona'):jobs[club]=partial(s.laliga,club)
     for y in (year,year+1):
@@ -38,10 +38,7 @@ def refresh(prefixes=()):
     jobs['World Athletics Langzeit']=partial(s.athletics,date(year+2,1,1),date(year+8,12,31))
     jobs.update(s.extra_jobs(today))
     jobs['Juventus']=s.juventus
-    for i in range(-1,15):
-        day=today+timedelta(days=i)
-        jobs['NBA Tagesplan '+str(day)]=partial(s.nba_day,day)
-        jobs['NBA ESPN '+str(day)]=partial(s.nba_espn,day)
+    jobs={k:v for k,v in jobs.items() if not k.startswith('NBA')}
     if prefixes:jobs={k:v for k,v in jobs.items() if k.startswith(prefixes)}
     def run(job):
         rows=list(job())
@@ -98,6 +95,14 @@ def refresh(prefixes=()):
         existing[uid]=e
     # An absent source row alone cannot establish a cancellation.
     active=[e for e in existing.values() if e.get('verified') and (e.get('end') or e['start'])[:10]>=(today-timedelta(days=1)).isoformat()]
+    # User scope: NBA highlights only; retain all other sports.
+    nba_areas=set(range(13,22))
+    def wanted(e):
+        areas=set(e.get('areas',[]))
+        if not areas or not areas.issubset(nba_areas):return True
+        label=(e.get('title','')+' '+e.get('description','')).lower()
+        return bool(areas & {18,19}) or (15 in areas and ('final' in label or 'championship game' in label) and 'semifinal' not in label and 'quarterfinal' not in label)
+    active=[e for e in active if wanted(e)]
     write('events.json',sorted(active,key=lambda e:(e['start'],e['id'])))
     write('sources.json',status)
     print(len(active),'Termine')
