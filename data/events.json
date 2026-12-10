@@ -862,5 +862,113 @@
     "updated": "2026-12-10T12:00:00+01:00",
     "sequence": 0,
     "description": "Bestätigter Veranstaltungstag. Einzelwettbewerbe, Uhrzeiten und TV noch nicht geprüft."
+  },
+  {
+    "id": "real-liga-16",
+    "title": "⭐ Real Madrid – Osasuna",
+    "start": "2026-12-13T21:00:00+01:00",
+    "updated": "2026-12-10T12:26:00+01:00",
+    "sequence": 0,
+    "source": "https://www.laliga.com/clubes/real-madrid/proximos-partidos",
+    "description": "Favorit | La Liga\nOrt: Bernabéu\nBeginn: 21:00 Uhr Deutschland\nTV DE/TR/UK/USA: noch nicht verifiziert"
+  },
+  {
+    "id": "real-copa-r32",
+    "title": "⭐ Real Ávila – Real Madrid",
+    "start": "2026-12-17T21:00:00+01:00",
+    "updated": "2026-12-10T12:26:00+01:00",
+    "sequence": 0,
+    "source": "https://www.laliga.com/clubes/real-madrid/proximos-partidos",
+    "description": "Favorit | Copa del Rey\nOrt: noch nicht verifiziert\nBeginn: 21:00 Uhr Deutschland\nTV DE/TR/UK/USA: noch nicht verifiziert"
+  },
+  {
+    "id": "real-liga-17",
+    "title": "⭐ Deportivo – Real Madrid",
+    "start": "2026-12-20T21:00:00+01:00",
+    "updated": "2026-12-10T12:26:00+01:00",
+    "sequence": 0,
+    "source": "https://www.laliga.com/clubes/real-madrid/proximos-partidos",
+    "description": "Favorit | La Liga\nOrt: noch nicht verifiziert\nBeginn: 21:00 Uhr Deutschland\nTV DE/TR/UK/USA: noch nicht verifiziert"
+  },
+  {
+    "id": "barca-liga-16",
+    "title": "⭐ Málaga – FC Barcelona",
+    "start": "2026-12-12T18:30:00+01:00",
+    "updated": "2026-12-10T12:26:00+01:00",
+    "sequence": 0,
+    "source": "https://www.fcbarcelona.com/en/football/first-team/schedule",
+    "description": "Favorit | La Liga\nOrt: La Rosaleda\nBeginn: 18:30 Uhr Deutschland\nTV DE/TR/UK/USA: noch nicht verifiziert"
+  },
+  {
+    "id": "barca-copa-r32",
+    "title": "⭐ Real Zaragoza – FC Barcelona",
+    "start": "2026-12-15T21:00:00+01:00",
+    "updated": "2026-12-10T12:26:00+01:00",
+    "sequence": 0,
+    "source": "https://www.fcbarcelona.com/en/football/first-team/schedule",
+    "description": "Favorit | Copa del Rey\nOrt: Ibercaja Estadio\nBeginn: 21:00 Uhr Deutschland\nTV DE/TR/UK/USA: noch nicht verifiziert"
+  },
+  {
+    "id": "barca-liga-17",
+    "title": "⭐ FC Barcelona – Real Sociedad",
+    "start": "2026-12-19T21:00:00+01:00",
+    "updated": "2026-12-10T12:26:00+01:00",
+    "sequence": 0,
+    "source": "https://www.fcbarcelona.com/en/football/first-team/schedule",
+    "description": "Favorit | La Liga\nOrt: Spotify Camp Nou\nBeginn: 21:00 Uhr Deutschland\nTV DE/TR/UK/USA: noch nicht verifiziert"
+  },
+  {
+    "id": "barca-liga-18",
+    "title": "⭐ Espanyol – FC Barcelona",
+    "start": "2027-01-02T21:00:00+01:00",
+    "updated": "2026-12-10T12:26:00+01:00",
+    "sequence": 0,
+    "source": "https://www.fcbarcelona.com/en/football/first-team/schedule",
+    "description": "Favorit | La Liga\nOrt: Stage Front Stadium\nBeginn: 21:00 Uhr Deutschland\nTV DE/TR/UK/USA: noch nicht verifiziert"
+  },
+  {
+    "id": "barca-ucl-7",
+    "title": "⭐ Sporting Lissabon – FC Barcelona",
+    "start": "2027-01-20T21:00:00+01:00",
+    "updated": "2026-12-10T12:26:00+01:00",
+    "sequence": 0,
+    "source": "https://www.fcbarcelona.com/en/football/first-team/schedule",
+    "description": "Favorit | Champions League\nOrt: Estádio José Alvalade; Ortszeit 20:00\nBeginn: 21:00 Uhr Deutschland\nTV DE/TR/UK/USA: noch nicht verifiziert"
+  },
+  {
+    "id": "barca-ucl-8",
+    "title": "⭐ FC Barcelona – Como 1907",
+    "start": "2027-01-27T21:00:00+01:00",
+    "updated": "2026-12-10T12:26:00+01:00",
+    "sequence": 0,
+    "source": "https://www.fcbarcelona.com/en/football/first-team/schedule",
+    "description": "Favorit | Champions League\nOrt: Spotify Camp Nou\nBeginn: 21:00 Uhr Deutschland\nTV DE/TR/UK/USA: noch nicht verifiziert"
+  },
+  {
+    "id": "juve-uel-6",
+    "title": "⭐ Hapoel Beer-Sheva – Juventus",
+    "start": "2026-12-10T18:45:00+01:00",
+    "updated": "2026-12-10T12:26:00+01:00",
+    "sequence": 0,
+    "source": "https://www.juventus.com/en/news/articles/bianconeri-s-europa-league-calendar-confirmed-29-08-26?appview=true",
+    "description": "Favorit | Europa League\nOrt: Arena Giulești; Ortszeit 19:45\nBeginn: 18:45 Uhr Deutschland\nTV DE/TR/UK/USA: noch nicht verifiziert"
+  },
+  {
+    "id": "juve-uel-7",
+    "title": "⭐ Ferencváros – Juventus",
+    "start": "2027-01-21T18:45:00+01:00",
+    "updated": "2026-12-10T12:26:00+01:00",
+    "sequence": 0,
+    "source": "https://www.juventus.com/en/news/articles/bianconeri-s-europa-league-calendar-confirmed-29-08-26?appview=true",
+    "description": "Favorit | Europa League\nOrt: noch nicht verifiziert\nBeginn: 18:45 Uhr Deutschland\nTV DE/TR/UK/USA: noch nicht verifiziert"
+  },
+  {
+    "id": "juve-uel-8",
+    "title": "⭐ Juventus – Real Sociedad",
+    "start": "2027-01-28T21:00:00+01:00",
+    "updated": "2026-12-10T12:26:00+01:00",
+    "sequence": 0,
+    "source": "https://www.juventus.com/en/news/articles/bianconeri-s-europa-league-calendar-confirmed-29-08-26?appview=true",
+    "description": "Favorit | Europa League\nOrt: noch nicht verifiziert\nBeginn: 21:00 Uhr Deutschland\nTV DE/TR/UK/USA: noch nicht verifiziert"
   }
 ]
