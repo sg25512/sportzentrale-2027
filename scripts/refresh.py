@@ -57,6 +57,8 @@ def refresh(prefixes=()):
                     if not e.get('source','').startswith('https://') or not e.get('title') or not e.get('areas'):
                         raise ValueError('Unvollständiger Quelldatensatz')
                     datetime.fromisoformat(e['start'])
+                    e.pop('tv',None)
+                    e.pop('broadcast',None)
                     ident=aliases.get(e['id'],e['id'])
                     e.update(id=ident,adapter=key)
                     if ident.startswith('espn-nba-'):
@@ -78,8 +80,6 @@ def refresh(prefixes=()):
                         if baseline.get('start')==e.get('start'):
                             for field in ('location','end','zone','country'):
                                 if baseline.get(field) and not e.get(field):e[field]=baseline[field]
-                            if baseline.get('tv') or e.get('tv'):
-                                e['tv']={**baseline.get('tv',{}),**e.get('tv',{})}
                     updates[ident]=e
             except Exception as exc:
                 status[key]={**status.get(key,{}),'checked':now,'error':str(exc)}
@@ -131,58 +131,17 @@ def refresh(prefixes=()):
             main['updated']=now
             main['sequence']=main.get('sequence',0)+1
     active=[e for e in active if e['id'] not in removed]
-    # Official competition-level rights, not individual channel schedules.
-    rights_url='https://www.formula1.com/en/information/f1-broadcast-information.45y3LNsT1D6VoK0ZmX8ciJ'
-    rights={}
-    try:
-        page=s.fetch(rights_url).decode()
-        import re
-        for row in re.findall(r'<tr\b[^>]*>(.*?)</tr>',page,re.S|re.I):
-            cells=re.findall(r'<t[dh]\b[^>]*>(.*?)</t[dh]>',row,re.S|re.I)
-            if len(cells)<2:continue
-            country=s.simple(cells[0]).strip()
-            code={'Germany':'DE','Turkey':'TR','United Kingdom & Republic of Ireland':'GB','USA':'US'}.get(country)
-            if code:
-                names=s.simple(cells[1])
-                if names:rights[code]=names
-        if len(rights)!=4:raise ValueError('F1 Senderliste nicht vollständig lesbar')
-        status['F1 TV-Rechte']={'checked':now,'success':now,'count':len(rights)}
-    except Exception as exc:
-        status['F1 TV-Rechte']={**status.get('F1 TV-Rechte',{}),'checked':now,'error':str(exc)}
-        rights={'DE':'Sky Deutschland / RTL','TR':'beIN SPORTS','GB':'Sky Sports / Channel 4','US':'Apple TV'}
-    uefa_url='https://de.uefa.com/uefachampionsleague/news/0255-0e9532f825bf-79b488cb43e2-1000--wo-wird-die-uefa-champions-league-ubertragen/'
-    uefa_rights={'DE':'DAZN, Amazon Prime; ZDF nur Highlights','TR':'TRT','GB':'TNT Sports, Amazon Prime; BBC nur Highlights','US':'Paramount+, TUDN, DAZN'}
-    try:
-        import re
-        page=s.fetch(uefa_url).decode()
-        plain=s.simple(page)
-        if '2026/27' not in plain:raise ValueError('Saison nicht bestätigt')
-        parsed={}
-        for label,code in [('Deutschland','DE'),('Türkei','TR'),('Großbritannien','GB'),('USA','US')]:
-            m=re.search(r'(?:^|\s)'+label+r'\s*:\s*([^<]+?)(?:</|<br)',page,re.I)
-            if m:parsed[code]=s.simple(m[1])
-        if len(parsed)!=4:raise ValueError('UEFA Senderliste nicht vollständig lesbar')
-        uefa_rights=parsed
-        status['UEFA TV-Rechte']={'checked':now,'success':now,'count':4}
-    except Exception as exc:
-        status['UEFA TV-Rechte']={**status.get('UEFA TV-Rechte',{}),'checked':now,'error':str(exc)}
+    # Keep only event information; obsolete broadcast research is not published.
     for e in active:
-        a=set(e['areas']); y=e['start'][:4]
-        info={}
-        if 22 in a and y in ('2026','2027'):
-            info={k:[{'channel':v,'source':rights_url,'access':'Wettbewerbsrechte; konkrete Session im Senderprogramm prüfen'}] for k,v in rights.items()}
-        if 23 in a and y=='2027':
-            info={'DE':[{'channel':'Sky Sport','source':'https://www.motogp.com/de/news/2026/04/02/rtl-deutschland-and-motogp-expand-partnership-all-races-fully-exclusive-in-germany-through-2030/1080751','access':'Pay-TV; ausgewählte Rennen zusätzlich Free-TV'}],'US':[{'channel':'ESPN','source':'https://www.motogp.com/de/news/2026/06/23/motogp-and-espn-announce-multi-year-broadcast-agreement-across-the-united-states-and-latin-america/1185285','access':'Wettbewerbsrechte; konkreter Kanal offen'}]}
-        if 6 in a and '2026-07-01'<=e['start'][:10]<='2027-06-30':
-            info={k:[{'channel':v,'source':uefa_url,'access':'Saisonrechte 2026/27; Einzelspiel und Live-Kanal separat prüfen'}] for k,v in uefa_rights.items()}
-        if 12 in a and y=='2027' and ('qual' in e['competition'].lower() or 'qual' in e['title'].lower()):
-            info={k:[{'platform':'BasketballTV auf DAZN','source':'https://www.fiba.basketball/en/events/fiba-basketball-world-cup-2027-european-qualifiers/where-to-watch','access':'Streaming mit möglichen regionalen Sperren; Einzelspiel prüfen'}] for k in ('DE','TR','GB','US')}
-        if info:
-            merged={**e.get('broadcast',{}),**info}
-            if merged!=e.get('broadcast'):
-                e['broadcast']=merged
-                e['updated']=now
-                e['sequence']=e.get('sequence',0)+1
+        removed_fields=False
+        for field in ('tv','broadcast','research_summary','summary_source'):
+            if field in e:
+                del e[field]
+                removed_fields=True
+        if removed_fields:
+            e['updated']=now
+            e['sequence']=e.get('sequence',0)+1
+    status={k:v for k,v in status.items() if 'TV-Rechte' not in k}
     write('events.json',sorted(active,key=lambda e:(e['start'],e['id'])))
     write('sources.json',status)
     print(len(active),'Termine')
