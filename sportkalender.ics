@@ -5,4 +5,71 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Sportzentrale 2027
 X-WR-TIMEZONE:Europe/Berlin
+BEGIN:VEVENT
+UID:ucl-2027-league-7@sportzentrale-2027
+DTSTAMP:20261210T103300Z
+LAST-MODIFIED:20261210T103300Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270119
+SUMMARY:Champions League: Ligaphase 7
+DESCRIPTION:Rahmentermin. Uhrzeit und TV DE/TR/UK/USA nicht verifiziert.
+URL:https://www.uefa.com/uefachampionsleague/news/02a6-20d57cfcd03e-407c22a
+ 7f465-1000--2026-27-champions-league-teams-dates-draws-format-final-/
+END:VEVENT
+BEGIN:VEVENT
+UID:ucl-2027-league-7b@sportzentrale-2027
+DTSTAMP:20261210T103300Z
+LAST-MODIFIED:20261210T103300Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270120
+SUMMARY:Champions League: Ligaphase 7
+DESCRIPTION:Rahmentermin. Uhrzeit und TV DE/TR/UK/USA nicht verifiziert.
+URL:https://www.uefa.com/uefachampionsleague/news/02a6-20d57cfcd03e-407c22a
+ 7f465-1000--2026-27-champions-league-teams-dates-draws-format-final-/
+END:VEVENT
+BEGIN:VEVENT
+UID:ucl-2027-league-8@sportzentrale-2027
+DTSTAMP:20261210T103300Z
+LAST-MODIFIED:20261210T103300Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270127
+SUMMARY:Champions League: Ligaphase 8
+DESCRIPTION:Rahmentermin. Uhrzeit und TV DE/TR/UK/USA nicht verifiziert.
+URL:https://www.uefa.com/uefachampionsleague/news/02a6-20d57cfcd03e-407c22a
+ 7f465-1000--2026-27-champions-league-teams-dates-draws-format-final-/
+END:VEVENT
+BEGIN:VEVENT
+UID:ucl-2027-draw-playoff@sportzentrale-2027
+DTSTAMP:20261210T103300Z
+LAST-MODIFIED:20261210T103300Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270129
+SUMMARY:Champions League: Auslosung Play-offs
+DESCRIPTION:Rahmentermin. Uhrzeit und TV DE/TR/UK/USA nicht verifiziert.
+URL:https://www.uefa.com/uefachampionsleague/news/02a6-20d57cfcd03e-407c22a
+ 7f465-1000--2026-27-champions-league-teams-dates-draws-format-final-/
+END:VEVENT
+BEGIN:VEVENT
+UID:ucl-2027-draw-ko@sportzentrale-2027
+DTSTAMP:20261210T103300Z
+LAST-MODIFIED:20261210T103300Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270226
+SUMMARY:Champions League: Auslosung K.-o.-Phase
+DESCRIPTION:Rahmentermin. Uhrzeit und TV DE/TR/UK/USA nicht verifiziert.
+URL:https://www.uefa.com/uefachampionsleague/news/02a6-20d57cfcd03e-407c22a
+ 7f465-1000--2026-27-champions-league-teams-dates-draws-format-final-/
+END:VEVENT
+BEGIN:VEVENT
+UID:ucl-2027-final@sportzentrale-2027
+DTSTAMP:20261210T103300Z
+LAST-MODIFIED:20261210T103300Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270605
+SUMMARY:Champions League: Finale
+DESCRIPTION:Estadio Metropolitano\, Madrid. Uhrzeit und TV DE/TR/UK/USA nic
+ ht verifiziert.
+URL:https://www.uefa.com/uefachampionsleague/news/02a6-20d57cfcd03e-407c22a
+ 7f465-1000--2026-27-champions-league-teams-dates-draws-format-final-/
+END:VEVENT
 END:VCALENDAR
