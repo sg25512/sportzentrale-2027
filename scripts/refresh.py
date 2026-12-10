@@ -24,7 +24,7 @@ def refresh(prefixes=()):
     aliases=read('aliases.json',{})
     updates={}
     status=read('sources.json',{})
-    jobs={'NBA '+str(y):partial(s.nba,y) for y in range(year-1,year+1) if y+1>=year and (y!=year or today.month>=8)}
+    jobs={'NBA '+str(y):partial(s.nba,y) for y in range(year-1,year+2) if y+1>=year and (y<=year or today.month>=8)}
     jobs.update({'EM-Qualifikation 2028':s.euro,'IndyCar':s.indy,'UFC':s.ufc,'WRC':s.wrc,'Peking 2027':s.beijing})
     for club in ('real-madrid','fc-barcelona'):jobs[club]=partial(s.laliga,club)
     for y in (year,year+1):
@@ -55,15 +55,21 @@ def refresh(prefixes=()):
                     if e['start'][:10] < (today-timedelta(days=1)).isoformat():continue
                     ident=aliases.get(e['id'],e['id'])
                     e.update(id=ident,adapter=key)
-                    if key.startswith('NBA Tagesplan'):
-                        baseline=updates.get(ident,existing.get(ident,{}))
-                        for field in ('tv','location'):
-                            if baseline.get(field) and not e.get(field):e[field]=baseline[field]
+                    baseline=updates.get(ident,existing.get(ident,{}))
+                    if baseline:
+                        e['areas']=sorted(set(baseline.get('areas',[])) | set(e.get('areas',[])))
+                        if baseline.get('favorite'):e['favorite']=True
+                        if baseline.get('start')==e.get('start'):
+                            for field in ('location','end','zone','country'):
+                                if baseline.get(field) and not e.get(field):e[field]=baseline[field]
+                            if baseline.get('tv') or e.get('tv'):
+                                e['tv']={**baseline.get('tv',{}),**e.get('tv',{})}
                     updates[ident]=e
             except Exception as exc:
                 status[key]={**status.get(key,{}),'checked':now,'error':str(exc)}
                 print(key,str(exc),flush=True)
-    for e in read('curated.json',[]):updates.setdefault(e['id'],e)
+    for e in read('curated.json',[]):
+        if e['id'] not in existing:updates.setdefault(e['id'],e)
     for uid,e in updates.items():
         prev=existing.get(uid,{})
         e.setdefault('status','CONFIRMED' if len(e['start'])>10 else 'TENTATIVE')
