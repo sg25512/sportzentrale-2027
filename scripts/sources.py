@@ -235,6 +235,11 @@ def nba_day(day):
             if not area:continue
             uid='nba-'+str(year)+'-'+str(int(g['gameId'][-5:])) if area==14 else 'nba-game-'+g['gameId']
             h,a=(g[k]['teamName'] for k in ('homeTeam','awayTeam'))
-            if day==date(2026,12,11) and 'cup' in str(g.get('gameLabel','')+' '+g.get('info','')).lower():uid='nba-cup-26-final';area=15
+            if not h or not a:continue
+            label=str(g.get('gameLabel') or '')+' '+str(g.get('seriesText') or '')
+            areas=[area]
+            if area==17 and re.search(r'\bNBA Finals\b',label,re.I):areas.append(18)
+            if area==14 and re.search(r'\bNBA Cup\b',label,re.I):areas.append(15)
+            if day==date(2026,12,11) and 'cup' in str(g.get('gameLabel','')+' '+g.get('info','')).lower():uid='nba-cup-26-final';area=15;areas=[15]
             source='https://www.nba.com/game/'+g['gameId']
-            yield event(uid,h+' – '+a,g['gameTimeUtc'],source,[area],'Basketball','NBA '+g['seasonType'],home=h,away=a,season=g['seasonYear'],description=g.get('gameLabel') or '')
+            yield event(uid,h+' – '+a,g['gameTimeUtc'],source,areas,'Basketball','NBA '+g['seasonType'],home=h,away=a,season=g['seasonYear'],description=g.get('gameLabel') or '')
