@@ -1,23 +1,23 @@
 {
-  "checked": "2026-12-10T15:23:52.974249+00:00",
+  "checked": "2026-12-10T15:44:46.540804+00:00",
   "sources": [
     {
       "country": "DE",
       "source": "https://fussballgucken.info/",
       "http": 200,
-      "characters": 2390
+      "characters": 2207
     },
     {
       "country": "DE",
       "source": "https://www.sportschau.de/live-und-ergebnisse/",
       "http": 200,
-      "characters": 3711
+      "characters": 3713
     },
     {
       "country": "TR",
       "source": "https://www.sporekrani.com/",
       "http": 200,
-      "characters": 9207
+      "characters": 9013
     },
     {
       "country": "TR",
@@ -35,25 +35,25 @@
       "country": "US",
       "source": "https://www.foxsports.com/tv-schedule",
       "http": 200,
-      "characters": 13372
+      "characters": 13421
     },
     {
       "country": "US",
       "source": "https://www.cbssports.com/tv/",
       "http": 200,
-      "characters": 2095
+      "characters": 2075
     },
     {
       "country": "",
       "source": "https://www.fotmob.com/",
       "http": 200,
-      "characters": 3651
+      "characters": 1762
     },
     {
       "country": "",
       "source": "https://www.uefa.com/uefachampionsleague/fixtures-results/",
       "http": 200,
-      "characters": 1714
+      "characters": 2288
     },
     {
       "country": "",
@@ -77,31 +77,31 @@
       "country": "",
       "source": "https://worldathletics.org/competition/calendar-results",
       "http": 200,
-      "characters": 13566
+      "characters": 12842
     },
     {
       "country": "",
       "source": "https://www.motogp.com/en/calendar",
       "http": 200,
-      "characters": 5212
+      "characters": 5211
     },
     {
       "country": "",
       "source": "https://www.wrc.com/en/calendar",
       "http": 200,
-      "characters": 470
+      "characters": 471
     },
     {
       "country": "",
       "source": "https://www.indycar.com/Schedule",
       "http": 200,
-      "characters": 3794
+      "characters": 3268
     }
   ],
   "ai_calls": 1,
   "changed": 0,
-  "matches": 4,
+  "matches": 5,
   "errors": [
-    "timed out"
+    "Unterminated string starting at: line 5 column 23 (char 369)"
   ]
 }

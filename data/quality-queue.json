@@ -650,7 +650,7 @@
       "TV:GB",
       "TV:US"
     ],
-    "source": "https://worldathletics.org/competition/calendar-results?startDate=2027-02-12&endDate=2027-02-13"
+    "source": "https://worldathletics.org/competition/calendar-results?startDate=2027-02-13&endDate=2027-02-13"
   },
   {
     "id": "laliga-102488",
@@ -717,6 +717,19 @@
       "TV:US"
     ],
     "source": "https://pr.nba.com/2026-27-nba-regular-season-schedule/"
+  },
+  {
+    "id": "wa-7250772",
+    "title": "Japanese Cross Country Championships",
+    "start": "2027-02-20",
+    "missing": [
+      "time",
+      "TV:DE",
+      "TV:TR",
+      "TV:GB",
+      "TV:US"
+    ],
+    "source": "https://worldathletics.org/competition/calendar-results?startDate=2027-02-19&endDate=2027-02-20"
   },
   {
     "id": "ufc-337-main",
