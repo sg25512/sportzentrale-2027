@@ -360,6 +360,22 @@ URL:https://worldathletics.org/competition/calendar-results?startDate=2026-
 LOCATION:Norton Sports Center\, Louisville\, KY (USA)
 END:VEVENT
 BEGIN:VEVENT
+UID:nba-2026-341@sportzentrale-2027
+DTSTAMP:20261210T121622Z
+LAST-MODIFIED:20261210T121622Z
+SEQUENCE:2
+DTSTART:20261212T220000Z
+SUMMARY:Memphis – Milwaukee
+STATUS:CONFIRMED
+CATEGORIES:Basketball,NBA Regular Season
+DESCRIPTION:NBA Regular Season\nNBA-Saisonspielplan nach Spielnummer. Spät
+ ere Änderungen sind möglich.\nBerlin: 12.12.2026 23:00 CET\nDE: Übertra
+ gung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragu
+ ng nicht verifiziert\nUS: Übertragung nicht verifiziert
+URL:https://ak-static.cms.nba.com/wp-content/uploads/sites/46/2026/08/2026-
+ 27-NBA-Regular-Season-Schedule-By-Date.pdf
+END:VEVENT
+BEGIN:VEVENT
 UID:barca-liga-16@sportzentrale-2027
 DTSTAMP:20261210T115247Z
 LAST-MODIFIED:20261210T115247Z
@@ -405,6 +421,102 @@ DESCRIPTION:Süper Lig\n15\nBerlin: 12.12.2026 17:00 CET\nDE: Übertragung
 URL:https://www.tff.org/Default.aspx?pageId=29&macId=317911
 END:VEVENT
 BEGIN:VEVENT
+UID:nba-2026-342@sportzentrale-2027
+DTSTAMP:20261210T121622Z
+LAST-MODIFIED:20261210T121622Z
+SEQUENCE:2
+DTSTART:20261213T000000Z
+SUMMARY:Washington – Charlotte
+STATUS:CONFIRMED
+CATEGORIES:Basketball,NBA Regular Season
+DESCRIPTION:NBA Regular Season\nNBA-Saisonspielplan nach Spielnummer. Spät
+ ere Änderungen sind möglich.\nBerlin: 13.12.2026 01:00 CET\nDE: Übertra
+ gung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragu
+ ng nicht verifiziert\nUS: Übertragung nicht verifiziert
+URL:https://ak-static.cms.nba.com/wp-content/uploads/sites/46/2026/08/2026-
+ 27-NBA-Regular-Season-Schedule-By-Date.pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-2026-343@sportzentrale-2027
+DTSTAMP:20261210T121622Z
+LAST-MODIFIED:20261210T121622Z
+SEQUENCE:2
+DTSTART:20261213T003000Z
+SUMMARY:Philadelphia – Orlando
+STATUS:CONFIRMED
+CATEGORIES:Basketball,NBA Regular Season
+DESCRIPTION:NBA Regular Season\nNBA-Saisonspielplan nach Spielnummer. Spät
+ ere Änderungen sind möglich.\nBerlin: 13.12.2026 01:30 CET\nDE: Übertra
+ gung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragu
+ ng nicht verifiziert\nUS: Übertragung nicht verifiziert
+URL:https://ak-static.cms.nba.com/wp-content/uploads/sites/46/2026/08/2026-
+ 27-NBA-Regular-Season-Schedule-By-Date.pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-2026-344@sportzentrale-2027
+DTSTAMP:20261210T121622Z
+LAST-MODIFIED:20261210T121622Z
+SEQUENCE:2
+DTSTART:20261213T010000Z
+SUMMARY:Cleveland – Golden State
+STATUS:CONFIRMED
+CATEGORIES:Basketball,NBA Regular Season
+DESCRIPTION:NBA Regular Season\nNBA-Saisonspielplan nach Spielnummer. Spät
+ ere Änderungen sind möglich.\nBerlin: 13.12.2026 02:00 CET\nDE: Übertra
+ gung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragu
+ ng nicht verifiziert\nUS: Übertragung nicht verifiziert
+URL:https://ak-static.cms.nba.com/wp-content/uploads/sites/46/2026/08/2026-
+ 27-NBA-Regular-Season-Schedule-By-Date.pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-2026-345@sportzentrale-2027
+DTSTAMP:20261210T121622Z
+LAST-MODIFIED:20261210T121622Z
+SEQUENCE:2
+DTSTART:20261213T013000Z
+SUMMARY:Miami – New York
+STATUS:CONFIRMED
+CATEGORIES:Basketball,NBA Regular Season
+DESCRIPTION:NBA Regular Season\nNBA-Saisonspielplan nach Spielnummer. Spät
+ ere Änderungen sind möglich.\nBerlin: 13.12.2026 02:30 CET\nDE: Übertra
+ gung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragu
+ ng nicht verifiziert\nUS: ABC
+URL:https://ak-static.cms.nba.com/wp-content/uploads/sites/46/2026/08/2026-
+ 27-NBA-Regular-Season-Schedule-By-Date.pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-2026-346@sportzentrale-2027
+DTSTAMP:20261210T121622Z
+LAST-MODIFIED:20261210T121622Z
+SEQUENCE:2
+DTSTART:20261213T020000Z
+SUMMARY:Phoenix – Minnesota
+STATUS:CONFIRMED
+CATEGORIES:Basketball,NBA Regular Season
+DESCRIPTION:NBA Regular Season\nNBA-Saisonspielplan nach Spielnummer. Spät
+ ere Änderungen sind möglich.\nBerlin: 13.12.2026 03:00 CET\nDE: Übertra
+ gung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragu
+ ng nicht verifiziert\nUS: Übertragung nicht verifiziert
+URL:https://ak-static.cms.nba.com/wp-content/uploads/sites/46/2026/08/2026-
+ 27-NBA-Regular-Season-Schedule-By-Date.pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-2026-347@sportzentrale-2027
+DTSTAMP:20261210T121622Z
+LAST-MODIFIED:20261210T121622Z
+SEQUENCE:2
+DTSTART:20261213T023000Z
+SUMMARY:Utah – Denver
+STATUS:CONFIRMED
+CATEGORIES:Basketball,NBA Regular Season
+DESCRIPTION:NBA Regular Season\nNBA-Saisonspielplan nach Spielnummer. Spät
+ ere Änderungen sind möglich.\nBerlin: 13.12.2026 03:30 CET\nDE: Übertra
+ gung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragu
+ ng nicht verifiziert\nUS: Übertragung nicht verifiziert
+URL:https://ak-static.cms.nba.com/wp-content/uploads/sites/46/2026/08/2026-
+ 27-NBA-Regular-Season-Schedule-By-Date.pdf
+END:VEVENT
+BEGIN:VEVENT
 UID:ufc-335-early@sportzentrale-2027
 DTSTAMP:20261210T115247Z
 LAST-MODIFIED:20261210T115247Z
@@ -420,18 +532,20 @@ URL:https://www.ufc.com/event/ufc-335
 LOCATION:T-Mobile Arena Las Vegas \, NV United States
 END:VEVENT
 BEGIN:VEVENT
-UID:nba-2026-341@sportzentrale-2027
-DTSTAMP:20261210T115749Z
-LAST-MODIFIED:20261210T115749Z
-SEQUENCE:1
-DTSTART:20261212T220000Z
-SUMMARY:Grizzlies – Bucks
+UID:nba-2026-348@sportzentrale-2027
+DTSTAMP:20261210T121622Z
+LAST-MODIFIED:20261210T121622Z
+SEQUENCE:2
+DTSTART:20261213T030000Z
+SUMMARY:Portland – Atlanta
 STATUS:CONFIRMED
 CATEGORIES:Basketball,NBA Regular Season
-DESCRIPTION:NBA Regular Season\nBerlin: 12.12.2026 23:00 CET\nDE: Übertrag
- ung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragun
- g nicht verifiziert\nUS: Übertragung nicht verifiziert
-URL:https://www.nba.com/game/0022600341
+DESCRIPTION:NBA Regular Season\nNBA-Saisonspielplan nach Spielnummer. Spät
+ ere Änderungen sind möglich.\nBerlin: 13.12.2026 04:00 CET\nDE: Übertra
+ gung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragu
+ ng nicht verifiziert\nUS: Übertragung nicht verifiziert
+URL:https://ak-static.cms.nba.com/wp-content/uploads/sites/46/2026/08/2026-
+ 27-NBA-Regular-Season-Schedule-By-Date.pdf
 END:VEVENT
 BEGIN:VEVENT
 UID:ufc-335-alex-pereira-sergei-pavlovich@sportzentrale-2027
@@ -610,6 +724,22 @@ URL:https://www.ufc.com/event/ufc-335
 LOCATION:T-Mobile Arena Las Vegas \, NV United States
 END:VEVENT
 BEGIN:VEVENT
+UID:ufc-335-junior-tafa-quentin-pasley@sportzentrale-2027
+DTSTAMP:20261210T121622Z
+LAST-MODIFIED:20261210T121622Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261213
+SUMMARY:Quentin Pasley – Junior Tafa
+STATUS:TENTATIVE
+CATEGORIES:MMA,UFC
+DESCRIPTION:UFC\nKampftag nach deutscher Zeit. Individuelle Startzeit offen
+ .\nGanztägige Anzeige · Uhrzeit offen\nDE: Übertragung nicht verifizier
+ t\nTR: Übertragung nicht verifiziert\nGB: Übertragung nicht verifiziert\
+ nUS: Übertragung nicht verifiziert
+URL:https://www.ufc.com/event/ufc-335
+LOCATION:T-Mobile Arena Las Vegas \, NV United States
+END:VEVENT
+BEGIN:VEVENT
 UID:ufc-335-nilson-rojas-roque-conceicao@sportzentrale-2027
 DTSTAMP:20261210T115247Z
 LAST-MODIFIED:20261210T115247Z
@@ -765,62 +895,6 @@ URL:https://www.ufc.com/event/ufc-335
 LOCATION:T-Mobile Arena Las Vegas \, NV United States
 END:VEVENT
 BEGIN:VEVENT
-UID:nba-2026-342@sportzentrale-2027
-DTSTAMP:20261210T115749Z
-LAST-MODIFIED:20261210T115749Z
-SEQUENCE:1
-DTSTART:20261213T000000Z
-SUMMARY:Wizards – Hornets
-STATUS:CONFIRMED
-CATEGORIES:Basketball,NBA Regular Season
-DESCRIPTION:NBA Regular Season\nBerlin: 13.12.2026 01:00 CET\nDE: Übertrag
- ung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragun
- g nicht verifiziert\nUS: Übertragung nicht verifiziert
-URL:https://www.nba.com/game/0022600342
-END:VEVENT
-BEGIN:VEVENT
-UID:nba-2026-343@sportzentrale-2027
-DTSTAMP:20261210T115749Z
-LAST-MODIFIED:20261210T115749Z
-SEQUENCE:1
-DTSTART:20261213T003000Z
-SUMMARY:76ers – Magic
-STATUS:CONFIRMED
-CATEGORIES:Basketball,NBA Regular Season
-DESCRIPTION:NBA Regular Season\nBerlin: 13.12.2026 01:30 CET\nDE: Übertrag
- ung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragun
- g nicht verifiziert\nUS: Übertragung nicht verifiziert
-URL:https://www.nba.com/game/0022600343
-END:VEVENT
-BEGIN:VEVENT
-UID:nba-2026-344@sportzentrale-2027
-DTSTAMP:20261210T115749Z
-LAST-MODIFIED:20261210T115749Z
-SEQUENCE:1
-DTSTART:20261213T010000Z
-SUMMARY:Cavaliers – Warriors
-STATUS:CONFIRMED
-CATEGORIES:Basketball,NBA Regular Season
-DESCRIPTION:NBA Regular Season\nBerlin: 13.12.2026 02:00 CET\nDE: Übertrag
- ung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragun
- g nicht verifiziert\nUS: Übertragung nicht verifiziert
-URL:https://www.nba.com/game/0022600344
-END:VEVENT
-BEGIN:VEVENT
-UID:nba-2026-345@sportzentrale-2027
-DTSTAMP:20261210T115749Z
-LAST-MODIFIED:20261210T115749Z
-SEQUENCE:1
-DTSTART:20261213T013000Z
-SUMMARY:Heat – Knicks
-STATUS:CONFIRMED
-CATEGORIES:Basketball,NBA Regular Season
-DESCRIPTION:NBA Regular Season\nBerlin: 13.12.2026 02:30 CET\nDE: Übertrag
- ung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragun
- g nicht verifiziert\nUS: ABC
-URL:https://www.nba.com/game/0022600345
-END:VEVENT
-BEGIN:VEVENT
 UID:ufc-335-main@sportzentrale-2027
 DTSTAMP:20261210T115247Z
 LAST-MODIFIED:20261210T115247Z
@@ -836,46 +910,84 @@ URL:https://www.ufc.com/event/ufc-335
 LOCATION:T-Mobile Arena Las Vegas \, NV United States
 END:VEVENT
 BEGIN:VEVENT
-UID:nba-2026-346@sportzentrale-2027
-DTSTAMP:20261210T115749Z
-LAST-MODIFIED:20261210T115749Z
-SEQUENCE:1
-DTSTART:20261213T020000Z
-SUMMARY:Suns – Timberwolves
+UID:nba-2026-349@sportzentrale-2027
+DTSTAMP:20261210T121622Z
+LAST-MODIFIED:20261210T121622Z
+SEQUENCE:2
+DTSTART:20261213T200000Z
+SUMMARY:Brooklyn – Boston
 STATUS:CONFIRMED
 CATEGORIES:Basketball,NBA Regular Season
-DESCRIPTION:NBA Regular Season\nBerlin: 13.12.2026 03:00 CET\nDE: Übertrag
- ung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragun
- g nicht verifiziert\nUS: Übertragung nicht verifiziert
-URL:https://www.nba.com/game/0022600346
+DESCRIPTION:NBA Regular Season\nNBA-Saisonspielplan nach Spielnummer. Spät
+ ere Änderungen sind möglich.\nBerlin: 13.12.2026 21:00 CET\nDE: Übertra
+ gung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragu
+ ng nicht verifiziert\nUS: Übertragung nicht verifiziert
+URL:https://ak-static.cms.nba.com/wp-content/uploads/sites/46/2026/08/2026-
+ 27-NBA-Regular-Season-Schedule-By-Date.pdf
 END:VEVENT
 BEGIN:VEVENT
-UID:nba-2026-347@sportzentrale-2027
-DTSTAMP:20261210T115749Z
-LAST-MODIFIED:20261210T115749Z
-SEQUENCE:1
-DTSTART:20261213T023000Z
-SUMMARY:Jazz – Nuggets
+UID:nba-2026-350@sportzentrale-2027
+DTSTAMP:20261210T121622Z
+LAST-MODIFIED:20261210T121622Z
+SEQUENCE:2
+DTSTART:20261213T203000Z
+SUMMARY:Oklahoma City – Toronto
 STATUS:CONFIRMED
 CATEGORIES:Basketball,NBA Regular Season
-DESCRIPTION:NBA Regular Season\nBerlin: 13.12.2026 03:30 CET\nDE: Übertrag
- ung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragun
- g nicht verifiziert\nUS: Übertragung nicht verifiziert
-URL:https://www.nba.com/game/0022600347
+DESCRIPTION:NBA Regular Season\nNBA-Saisonspielplan nach Spielnummer. Spät
+ ere Änderungen sind möglich.\nBerlin: 13.12.2026 21:30 CET\nDE: Übertra
+ gung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragu
+ ng nicht verifiziert\nUS: Übertragung nicht verifiziert
+URL:https://ak-static.cms.nba.com/wp-content/uploads/sites/46/2026/08/2026-
+ 27-NBA-Regular-Season-Schedule-By-Date.pdf
 END:VEVENT
 BEGIN:VEVENT
-UID:nba-2026-348@sportzentrale-2027
-DTSTAMP:20261210T115749Z
-LAST-MODIFIED:20261210T115749Z
-SEQUENCE:1
-DTSTART:20261213T030000Z
-SUMMARY:Trail Blazers – Hawks
+UID:nba-2026-351@sportzentrale-2027
+DTSTAMP:20261210T121622Z
+LAST-MODIFIED:20261210T121622Z
+SEQUENCE:2
+DTSTART:20261213T220000Z
+SUMMARY:Indiana – Detroit
 STATUS:CONFIRMED
 CATEGORIES:Basketball,NBA Regular Season
-DESCRIPTION:NBA Regular Season\nBerlin: 13.12.2026 04:00 CET\nDE: Übertrag
- ung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragun
- g nicht verifiziert\nUS: Übertragung nicht verifiziert
-URL:https://www.nba.com/game/0022600348
+DESCRIPTION:NBA Regular Season\nNBA-Saisonspielplan nach Spielnummer. Spät
+ ere Änderungen sind möglich.\nBerlin: 13.12.2026 23:00 CET\nDE: Übertra
+ gung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragu
+ ng nicht verifiziert\nUS: Übertragung nicht verifiziert
+URL:https://ak-static.cms.nba.com/wp-content/uploads/sites/46/2026/08/2026-
+ 27-NBA-Regular-Season-Schedule-By-Date.pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-2026-352@sportzentrale-2027
+DTSTAMP:20261210T121622Z
+LAST-MODIFIED:20261210T121622Z
+SEQUENCE:2
+DTSTART:20261213T230000Z
+SUMMARY:Chicago – Houston
+STATUS:CONFIRMED
+CATEGORIES:Basketball,NBA Regular Season
+DESCRIPTION:NBA Regular Season\nNBA-Saisonspielplan nach Spielnummer. Spät
+ ere Änderungen sind möglich.\nBerlin: 14.12.2026 00:00 CET\nDE: Übertra
+ gung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragu
+ ng nicht verifiziert\nUS: Übertragung nicht verifiziert
+URL:https://ak-static.cms.nba.com/wp-content/uploads/sites/46/2026/08/2026-
+ 27-NBA-Regular-Season-Schedule-By-Date.pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-2026-353@sportzentrale-2027
+DTSTAMP:20261210T121622Z
+LAST-MODIFIED:20261210T121622Z
+SEQUENCE:2
+DTSTART:20261214T000000Z
+SUMMARY:San Antonio – LA Clippers
+STATUS:CONFIRMED
+CATEGORIES:Basketball,NBA Regular Season
+DESCRIPTION:NBA Regular Season\nNBA-Saisonspielplan nach Spielnummer. Spät
+ ere Änderungen sind möglich.\nBerlin: 14.12.2026 01:00 CET\nDE: Übertra
+ gung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragu
+ ng nicht verifiziert\nUS: Übertragung nicht verifiziert
+URL:https://ak-static.cms.nba.com/wp-content/uploads/sites/46/2026/08/2026-
+ 27-NBA-Regular-Season-Schedule-By-Date.pdf
 END:VEVENT
 BEGIN:VEVENT
 UID:real-liga-16@sportzentrale-2027
@@ -894,257 +1006,211 @@ URL:https://www.laliga.com/en-GB/clubs/real-madrid/next-matches
 LOCATION:Bernabéu\, Madrid
 END:VEVENT
 BEGIN:VEVENT
-UID:nba-2026-349@sportzentrale-2027
-DTSTAMP:20261210T115749Z
-LAST-MODIFIED:20261210T115749Z
-SEQUENCE:1
-DTSTART:20261213T200000Z
-SUMMARY:Nets – Celtics
-STATUS:CONFIRMED
-CATEGORIES:Basketball,NBA Regular Season
-DESCRIPTION:NBA Regular Season\nBerlin: 13.12.2026 21:00 CET\nDE: Übertrag
- ung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragun
- g nicht verifiziert\nUS: Übertragung nicht verifiziert
-URL:https://www.nba.com/game/0022600349
-END:VEVENT
-BEGIN:VEVENT
-UID:nba-2026-350@sportzentrale-2027
-DTSTAMP:20261210T115749Z
-LAST-MODIFIED:20261210T115749Z
-SEQUENCE:1
-DTSTART:20261213T203000Z
-SUMMARY:Thunder – Raptors
-STATUS:CONFIRMED
-CATEGORIES:Basketball,NBA Regular Season
-DESCRIPTION:NBA Regular Season\nBerlin: 13.12.2026 21:30 CET\nDE: Übertrag
- ung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragun
- g nicht verifiziert\nUS: Übertragung nicht verifiziert
-URL:https://www.nba.com/game/0022600350
-END:VEVENT
-BEGIN:VEVENT
-UID:nba-2026-351@sportzentrale-2027
-DTSTAMP:20261210T115749Z
-LAST-MODIFIED:20261210T115749Z
-SEQUENCE:1
-DTSTART:20261213T220000Z
-SUMMARY:Pacers – Pistons
-STATUS:CONFIRMED
-CATEGORIES:Basketball,NBA Regular Season
-DESCRIPTION:NBA Regular Season\nBerlin: 13.12.2026 23:00 CET\nDE: Übertrag
- ung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragun
- g nicht verifiziert\nUS: Übertragung nicht verifiziert
-URL:https://www.nba.com/game/0022600351
-END:VEVENT
-BEGIN:VEVENT
-UID:nba-2026-352@sportzentrale-2027
-DTSTAMP:20261210T115749Z
-LAST-MODIFIED:20261210T115749Z
-SEQUENCE:1
-DTSTART:20261213T230000Z
-SUMMARY:Bulls – Rockets
-STATUS:CONFIRMED
-CATEGORIES:Basketball,NBA Regular Season
-DESCRIPTION:NBA Regular Season\nBerlin: 14.12.2026 00:00 CET\nDE: Übertrag
- ung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragun
- g nicht verifiziert\nUS: Übertragung nicht verifiziert
-URL:https://www.nba.com/game/0022600352
-END:VEVENT
-BEGIN:VEVENT
-UID:nba-2026-353@sportzentrale-2027
-DTSTAMP:20261210T115749Z
-LAST-MODIFIED:20261210T115749Z
-SEQUENCE:1
-DTSTART:20261214T000000Z
-SUMMARY:Spurs – Clippers
-STATUS:CONFIRMED
-CATEGORIES:Basketball,NBA Regular Season
-DESCRIPTION:NBA Regular Season\nBerlin: 14.12.2026 01:00 CET\nDE: Übertrag
- ung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragun
- g nicht verifiziert\nUS: Übertragung nicht verifiziert
-URL:https://www.nba.com/game/0022600353
-END:VEVENT
-BEGIN:VEVENT
 UID:nba-2026-354@sportzentrale-2027
-DTSTAMP:20261210T115749Z
-LAST-MODIFIED:20261210T115749Z
-SEQUENCE:1
+DTSTAMP:20261210T121622Z
+LAST-MODIFIED:20261210T121622Z
+SEQUENCE:2
 DTSTART:20261214T020000Z
-SUMMARY:Kings – Pelicans
+SUMMARY:Sacramento – New Orleans
 STATUS:CONFIRMED
 CATEGORIES:Basketball,NBA Regular Season
-DESCRIPTION:NBA Regular Season\nBerlin: 14.12.2026 03:00 CET\nDE: Übertrag
- ung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragun
- g nicht verifiziert\nUS: Übertragung nicht verifiziert
-URL:https://www.nba.com/game/0022600354
+DESCRIPTION:NBA Regular Season\nNBA-Saisonspielplan nach Spielnummer. Spät
+ ere Änderungen sind möglich.\nBerlin: 14.12.2026 03:00 CET\nDE: Übertra
+ gung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragu
+ ng nicht verifiziert\nUS: Übertragung nicht verifiziert
+URL:https://ak-static.cms.nba.com/wp-content/uploads/sites/46/2026/08/2026-
+ 27-NBA-Regular-Season-Schedule-By-Date.pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-2026-355@sportzentrale-2027
+DTSTAMP:20261210T121622Z
+LAST-MODIFIED:20261210T121622Z
+SEQUENCE:2
+DTSTART:20261215T000000Z
+SUMMARY:Charlotte – Toronto
+STATUS:CONFIRMED
+CATEGORIES:Basketball,NBA Regular Season
+DESCRIPTION:NBA Regular Season\nNBA-Saisonspielplan nach Spielnummer. Spät
+ ere Änderungen sind möglich.\nBerlin: 15.12.2026 01:00 CET\nDE: Übertra
+ gung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragu
+ ng nicht verifiziert\nUS: Übertragung nicht verifiziert
+URL:https://ak-static.cms.nba.com/wp-content/uploads/sites/46/2026/08/2026-
+ 27-NBA-Regular-Season-Schedule-By-Date.pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-2026-356@sportzentrale-2027
+DTSTAMP:20261210T121622Z
+LAST-MODIFIED:20261210T121622Z
+SEQUENCE:2
+DTSTART:20261215T000000Z
+SUMMARY:Detroit – Brooklyn
+STATUS:CONFIRMED
+CATEGORIES:Basketball,NBA Regular Season
+DESCRIPTION:NBA Regular Season\nNBA-Saisonspielplan nach Spielnummer. Spät
+ ere Änderungen sind möglich.\nBerlin: 15.12.2026 01:00 CET\nDE: Übertra
+ gung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragu
+ ng nicht verifiziert\nUS: Übertragung nicht verifiziert
+URL:https://ak-static.cms.nba.com/wp-content/uploads/sites/46/2026/08/2026-
+ 27-NBA-Regular-Season-Schedule-By-Date.pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-2026-357@sportzentrale-2027
+DTSTAMP:20261210T121622Z
+LAST-MODIFIED:20261210T121622Z
+SEQUENCE:2
+DTSTART:20261215T000000Z
+SUMMARY:Orlando – Philadelphia
+STATUS:CONFIRMED
+CATEGORIES:Basketball,NBA Regular Season
+DESCRIPTION:NBA Regular Season\nNBA-Saisonspielplan nach Spielnummer. Spät
+ ere Änderungen sind möglich.\nBerlin: 15.12.2026 01:00 CET\nDE: Übertra
+ gung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragu
+ ng nicht verifiziert\nUS: Peacock\, NBCSN
+URL:https://ak-static.cms.nba.com/wp-content/uploads/sites/46/2026/08/2026-
+ 27-NBA-Regular-Season-Schedule-By-Date.pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-2026-358@sportzentrale-2027
+DTSTAMP:20261210T121622Z
+LAST-MODIFIED:20261210T121622Z
+SEQUENCE:2
+DTSTART:20261215T003000Z
+SUMMARY:Boston – Washington
+STATUS:CONFIRMED
+CATEGORIES:Basketball,NBA Regular Season
+DESCRIPTION:NBA Regular Season\nNBA-Saisonspielplan nach Spielnummer. Spät
+ ere Änderungen sind möglich.\nBerlin: 15.12.2026 01:30 CET\nDE: Übertra
+ gung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragu
+ ng nicht verifiziert\nUS: Übertragung nicht verifiziert
+URL:https://ak-static.cms.nba.com/wp-content/uploads/sites/46/2026/08/2026-
+ 27-NBA-Regular-Season-Schedule-By-Date.pdf
 END:VEVENT
 BEGIN:VEVENT
 UID:juve-2627-seriea-15@sportzentrale-2027
-DTSTAMP:20261210T115749Z
-LAST-MODIFIED:20261210T115749Z
-SEQUENCE:1
+DTSTAMP:20261210T121622Z
+LAST-MODIFIED:20261210T121622Z
+SEQUENCE:2
 DTSTART:20261214T194500Z
 SUMMARY:★ Juventus – Monza
 STATUS:CONFIRMED
 CATEGORIES:Fußball,Serie A
-DESCRIPTION:Serie A\n15\nBerlin: 14.12.2026 20:45 CET\nDE: Übertragung nic
- ht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragung nicht
-  verifiziert\nUS: Übertragung nicht verifiziert
-URL:https://www.juventus.com/it/news/articoli/serie-a-2026-27-anticipi-e-po
- sticipi-dalla-giornata-tredici-alla-diciannove
-END:VEVENT
-BEGIN:VEVENT
-UID:nba-2026-355@sportzentrale-2027
-DTSTAMP:20261210T115749Z
-LAST-MODIFIED:20261210T115749Z
-SEQUENCE:1
-DTSTART:20261215T000000Z
-SUMMARY:Hornets – Raptors
-STATUS:CONFIRMED
-CATEGORIES:Basketball,NBA Regular Season
-DESCRIPTION:NBA Regular Season\nBerlin: 15.12.2026 01:00 CET\nDE: Übertrag
- ung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragun
- g nicht verifiziert\nUS: Übertragung nicht verifiziert
-URL:https://www.nba.com/game/0022600355
-END:VEVENT
-BEGIN:VEVENT
-UID:nba-2026-356@sportzentrale-2027
-DTSTAMP:20261210T115749Z
-LAST-MODIFIED:20261210T115749Z
-SEQUENCE:1
-DTSTART:20261215T000000Z
-SUMMARY:Pistons – Nets
-STATUS:CONFIRMED
-CATEGORIES:Basketball,NBA Regular Season
-DESCRIPTION:NBA Regular Season\nBerlin: 15.12.2026 01:00 CET\nDE: Übertrag
- ung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragun
- g nicht verifiziert\nUS: Übertragung nicht verifiziert
-URL:https://www.nba.com/game/0022600356
-END:VEVENT
-BEGIN:VEVENT
-UID:nba-2026-357@sportzentrale-2027
-DTSTAMP:20261210T115749Z
-LAST-MODIFIED:20261210T115749Z
-SEQUENCE:1
-DTSTART:20261215T000000Z
-SUMMARY:Magic – 76ers
-STATUS:CONFIRMED
-CATEGORIES:Basketball,NBA Regular Season
-DESCRIPTION:NBA Regular Season\nBerlin: 15.12.2026 01:00 CET\nDE: Übertrag
- ung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragun
- g nicht verifiziert\nUS: Peacock\, NBCSN
-URL:https://www.nba.com/game/0022600357
-END:VEVENT
-BEGIN:VEVENT
-UID:nba-2026-358@sportzentrale-2027
-DTSTAMP:20261210T115749Z
-LAST-MODIFIED:20261210T115749Z
-SEQUENCE:1
-DTSTART:20261215T003000Z
-SUMMARY:Celtics – Wizards
-STATUS:CONFIRMED
-CATEGORIES:Basketball,NBA Regular Season
-DESCRIPTION:NBA Regular Season\nBerlin: 15.12.2026 01:30 CET\nDE: Übertrag
- ung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragun
- g nicht verifiziert\nUS: Übertragung nicht verifiziert
-URL:https://www.nba.com/game/0022600358
+DESCRIPTION:Serie A\nBerlin: 14.12.2026 20:45 CET\nDE: Übertragung nicht v
+ erifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragung nicht ver
+ ifiziert\nUS: Übertragung nicht verifiziert
+URL:https://www.juventus.com/en/teams/first-team-men/fixtures-results/
+LOCATION:Allianz Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-2026-359@sportzentrale-2027
-DTSTAMP:20261210T115749Z
-LAST-MODIFIED:20261210T115749Z
-SEQUENCE:1
+DTSTAMP:20261210T121622Z
+LAST-MODIFIED:20261210T121622Z
+SEQUENCE:2
 DTSTART:20261215T010000Z
-SUMMARY:Bulls – Heat
+SUMMARY:Chicago – Miami
 STATUS:CONFIRMED
 CATEGORIES:Basketball,NBA Regular Season
-DESCRIPTION:NBA Regular Season\nBerlin: 15.12.2026 02:00 CET\nDE: Übertrag
- ung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragun
- g nicht verifiziert\nUS: Übertragung nicht verifiziert
-URL:https://www.nba.com/game/0022600359
+DESCRIPTION:NBA Regular Season\nNBA-Saisonspielplan nach Spielnummer. Spät
+ ere Änderungen sind möglich.\nBerlin: 15.12.2026 02:00 CET\nDE: Übertra
+ gung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragu
+ ng nicht verifiziert\nUS: Übertragung nicht verifiziert
+URL:https://ak-static.cms.nba.com/wp-content/uploads/sites/46/2026/08/2026-
+ 27-NBA-Regular-Season-Schedule-By-Date.pdf
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-2026-360@sportzentrale-2027
-DTSTAMP:20261210T115749Z
-LAST-MODIFIED:20261210T115749Z
-SEQUENCE:1
+DTSTAMP:20261210T121622Z
+LAST-MODIFIED:20261210T121622Z
+SEQUENCE:2
 DTSTART:20261215T010000Z
-SUMMARY:Mavericks – Bucks
+SUMMARY:Dallas – Milwaukee
 STATUS:CONFIRMED
 CATEGORIES:Basketball,NBA Regular Season
-DESCRIPTION:NBA Regular Season\nBerlin: 15.12.2026 02:00 CET\nDE: Übertrag
- ung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragun
- g nicht verifiziert\nUS: Übertragung nicht verifiziert
-URL:https://www.nba.com/game/0022600360
+DESCRIPTION:NBA Regular Season\nNBA-Saisonspielplan nach Spielnummer. Spät
+ ere Änderungen sind möglich.\nBerlin: 15.12.2026 02:00 CET\nDE: Übertra
+ gung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragu
+ ng nicht verifiziert\nUS: Übertragung nicht verifiziert
+URL:https://ak-static.cms.nba.com/wp-content/uploads/sites/46/2026/08/2026-
+ 27-NBA-Regular-Season-Schedule-By-Date.pdf
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-2026-361@sportzentrale-2027
-DTSTAMP:20261210T115749Z
-LAST-MODIFIED:20261210T115749Z
-SEQUENCE:1
+DTSTAMP:20261210T121622Z
+LAST-MODIFIED:20261210T121622Z
+SEQUENCE:2
 DTSTART:20261215T010000Z
-SUMMARY:Grizzlies – Warriors
+SUMMARY:Memphis – Golden State
 STATUS:CONFIRMED
 CATEGORIES:Basketball,NBA Regular Season
-DESCRIPTION:NBA Regular Season\nBerlin: 15.12.2026 02:00 CET\nDE: Übertrag
- ung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragun
- g nicht verifiziert\nUS: Übertragung nicht verifiziert
-URL:https://www.nba.com/game/0022600361
+DESCRIPTION:NBA Regular Season\nNBA-Saisonspielplan nach Spielnummer. Spät
+ ere Änderungen sind möglich.\nBerlin: 15.12.2026 02:00 CET\nDE: Übertra
+ gung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragu
+ ng nicht verifiziert\nUS: Übertragung nicht verifiziert
+URL:https://ak-static.cms.nba.com/wp-content/uploads/sites/46/2026/08/2026-
+ 27-NBA-Regular-Season-Schedule-By-Date.pdf
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-2026-362@sportzentrale-2027
-DTSTAMP:20261210T115749Z
-LAST-MODIFIED:20261210T115749Z
-SEQUENCE:1
+DTSTAMP:20261210T121622Z
+LAST-MODIFIED:20261210T121622Z
+SEQUENCE:2
 DTSTART:20261215T013000Z
-SUMMARY:Rockets – Knicks
+SUMMARY:Houston – New York
 STATUS:CONFIRMED
 CATEGORIES:Basketball,NBA Regular Season
-DESCRIPTION:NBA Regular Season\nBerlin: 15.12.2026 02:30 CET\nDE: Übertrag
- ung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragun
- g nicht verifiziert\nUS: Übertragung nicht verifiziert
-URL:https://www.nba.com/game/0022600362
+DESCRIPTION:NBA Regular Season\nNBA-Saisonspielplan nach Spielnummer. Spät
+ ere Änderungen sind möglich.\nBerlin: 15.12.2026 02:30 CET\nDE: Übertra
+ gung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragu
+ ng nicht verifiziert\nUS: Übertragung nicht verifiziert
+URL:https://ak-static.cms.nba.com/wp-content/uploads/sites/46/2026/08/2026-
+ 27-NBA-Regular-Season-Schedule-By-Date.pdf
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-2026-363@sportzentrale-2027
-DTSTAMP:20261210T115749Z
-LAST-MODIFIED:20261210T115749Z
-SEQUENCE:1
+DTSTAMP:20261210T121622Z
+LAST-MODIFIED:20261210T121622Z
+SEQUENCE:2
 DTSTART:20261215T020000Z
-SUMMARY:Suns – Hawks
+SUMMARY:Phoenix – Atlanta
 STATUS:CONFIRMED
 CATEGORIES:Basketball,NBA Regular Season
-DESCRIPTION:NBA Regular Season\nBerlin: 15.12.2026 03:00 CET\nDE: Übertrag
- ung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragun
- g nicht verifiziert\nUS: Übertragung nicht verifiziert
-URL:https://www.nba.com/game/0022600363
+DESCRIPTION:NBA Regular Season\nNBA-Saisonspielplan nach Spielnummer. Spät
+ ere Änderungen sind möglich.\nBerlin: 15.12.2026 03:00 CET\nDE: Übertra
+ gung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragu
+ ng nicht verifiziert\nUS: Übertragung nicht verifiziert
+URL:https://ak-static.cms.nba.com/wp-content/uploads/sites/46/2026/08/2026-
+ 27-NBA-Regular-Season-Schedule-By-Date.pdf
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-2026-364@sportzentrale-2027
-DTSTAMP:20261210T115749Z
-LAST-MODIFIED:20261210T115749Z
-SEQUENCE:1
+DTSTAMP:20261210T121622Z
+LAST-MODIFIED:20261210T121622Z
+SEQUENCE:2
 DTSTART:20261215T020000Z
-SUMMARY:Jazz – Timberwolves
+SUMMARY:Utah – Minnesota
 STATUS:CONFIRMED
 CATEGORIES:Basketball,NBA Regular Season
-DESCRIPTION:NBA Regular Season\nBerlin: 15.12.2026 03:00 CET\nDE: Übertrag
- ung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragun
- g nicht verifiziert\nUS: Übertragung nicht verifiziert
-URL:https://www.nba.com/game/0022600364
+DESCRIPTION:NBA Regular Season\nNBA-Saisonspielplan nach Spielnummer. Spät
+ ere Änderungen sind möglich.\nBerlin: 15.12.2026 03:00 CET\nDE: Übertra
+ gung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragu
+ ng nicht verifiziert\nUS: Übertragung nicht verifiziert
+URL:https://ak-static.cms.nba.com/wp-content/uploads/sites/46/2026/08/2026-
+ 27-NBA-Regular-Season-Schedule-By-Date.pdf
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-2026-365@sportzentrale-2027
-DTSTAMP:20261210T115749Z
-LAST-MODIFIED:20261210T115749Z
-SEQUENCE:1
+DTSTAMP:20261210T121622Z
+LAST-MODIFIED:20261210T121622Z
+SEQUENCE:2
 DTSTART:20261215T030000Z
-SUMMARY:Lakers – Pelicans
+SUMMARY:LA Lakers – New Orleans
 STATUS:CONFIRMED
 CATEGORIES:Basketball,NBA Regular Season
-DESCRIPTION:NBA Regular Season\nBerlin: 15.12.2026 04:00 CET\nDE: Übertrag
- ung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragun
- g nicht verifiziert\nUS: Übertragung nicht verifiziert
-URL:https://www.nba.com/game/0022600365
+DESCRIPTION:NBA Regular Season\nNBA-Saisonspielplan nach Spielnummer. Spät
+ ere Änderungen sind möglich.\nBerlin: 15.12.2026 04:00 CET\nDE: Übertra
+ gung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragu
+ ng nicht verifiziert\nUS: Übertragung nicht verifiziert
+URL:https://ak-static.cms.nba.com/wp-content/uploads/sites/46/2026/08/2026-
+ 27-NBA-Regular-Season-Schedule-By-Date.pdf
 END:VEVENT
 BEGIN:VEVENT
 UID:barca-copa-r32@sportzentrale-2027
@@ -1163,213 +1229,275 @@ LOCATION:Ibercaja Estadio\, Zaragoza
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-2026-366@sportzentrale-2027
-DTSTAMP:20261210T115749Z
-LAST-MODIFIED:20261210T115749Z
-SEQUENCE:1
+DTSTAMP:20261210T121622Z
+LAST-MODIFIED:20261210T121622Z
+SEQUENCE:2
 DTSTART:20261216T010000Z
-SUMMARY:Cavaliers – Spurs
+SUMMARY:Cleveland – San Antonio
 STATUS:CONFIRMED
 CATEGORIES:Basketball,NBA Regular Season
-DESCRIPTION:NBA Regular Season\nBerlin: 16.12.2026 02:00 CET\nDE: Übertrag
- ung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragun
- g nicht verifiziert\nUS: NBC\, Peacock
-URL:https://www.nba.com/game/0022600366
+DESCRIPTION:NBA Regular Season\nNBA-Saisonspielplan nach Spielnummer. Spät
+ ere Änderungen sind möglich.\nBerlin: 16.12.2026 02:00 CET\nDE: Übertra
+ gung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragu
+ ng nicht verifiziert\nUS: NBC\, Peacock
+URL:https://ak-static.cms.nba.com/wp-content/uploads/sites/46/2026/08/2026-
+ 27-NBA-Regular-Season-Schedule-By-Date.pdf
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-2026-367@sportzentrale-2027
-DTSTAMP:20261210T115749Z
-LAST-MODIFIED:20261210T115749Z
-SEQUENCE:1
+DTSTAMP:20261210T121622Z
+LAST-MODIFIED:20261210T121622Z
+SEQUENCE:2
 DTSTART:20261216T040000Z
-SUMMARY:Trail Blazers – Nuggets
+SUMMARY:Portland – Denver
 STATUS:CONFIRMED
 CATEGORIES:Basketball,NBA Regular Season
-DESCRIPTION:NBA Regular Season\nBerlin: 16.12.2026 05:00 CET\nDE: Übertrag
- ung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragun
- g nicht verifiziert\nUS: NBC\, Peacock
-URL:https://www.nba.com/game/0022600367
+DESCRIPTION:NBA Regular Season\nNBA-Saisonspielplan nach Spielnummer. Spät
+ ere Änderungen sind möglich.\nBerlin: 16.12.2026 05:00 CET\nDE: Übertra
+ gung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragu
+ ng nicht verifiziert\nUS: NBC\, Peacock
+URL:https://ak-static.cms.nba.com/wp-content/uploads/sites/46/2026/08/2026-
+ 27-NBA-Regular-Season-Schedule-By-Date.pdf
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-2026-368@sportzentrale-2027
-DTSTAMP:20261210T115749Z
-LAST-MODIFIED:20261210T115749Z
-SEQUENCE:1
+DTSTAMP:20261210T121622Z
+LAST-MODIFIED:20261210T121622Z
+SEQUENCE:2
 DTSTART:20261217T000000Z
-SUMMARY:Celtics – Wizards
+SUMMARY:Boston – Washington
 STATUS:CONFIRMED
 CATEGORIES:Basketball,NBA Regular Season
-DESCRIPTION:NBA Regular Season\nBerlin: 17.12.2026 01:00 CET\nDE: Übertrag
- ung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragun
- g nicht verifiziert\nUS: ESPN
-URL:https://www.nba.com/game/0022600368
+DESCRIPTION:NBA Regular Season\nNBA-Saisonspielplan nach Spielnummer. Spät
+ ere Änderungen sind möglich.\nBerlin: 17.12.2026 01:00 CET\nDE: Übertra
+ gung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragu
+ ng nicht verifiziert\nUS: ESPN
+URL:https://ak-static.cms.nba.com/wp-content/uploads/sites/46/2026/08/2026-
+ 27-NBA-Regular-Season-Schedule-By-Date.pdf
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-2026-369@sportzentrale-2027
-DTSTAMP:20261210T115749Z
-LAST-MODIFIED:20261210T115749Z
-SEQUENCE:1
+DTSTAMP:20261210T121622Z
+LAST-MODIFIED:20261210T121622Z
+SEQUENCE:2
 DTSTART:20261217T000000Z
-SUMMARY:Hornets – Clippers
+SUMMARY:Charlotte – LA Clippers
 STATUS:CONFIRMED
 CATEGORIES:Basketball,NBA Regular Season
-DESCRIPTION:NBA Regular Season\nBerlin: 17.12.2026 01:00 CET\nDE: Übertrag
- ung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragun
- g nicht verifiziert\nUS: Übertragung nicht verifiziert
-URL:https://www.nba.com/game/0022600369
+DESCRIPTION:NBA Regular Season\nNBA-Saisonspielplan nach Spielnummer. Spät
+ ere Änderungen sind möglich.\nBerlin: 17.12.2026 01:00 CET\nDE: Übertra
+ gung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragu
+ ng nicht verifiziert\nUS: Übertragung nicht verifiziert
+URL:https://ak-static.cms.nba.com/wp-content/uploads/sites/46/2026/08/2026-
+ 27-NBA-Regular-Season-Schedule-By-Date.pdf
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-2026-370@sportzentrale-2027
-DTSTAMP:20261210T115749Z
-LAST-MODIFIED:20261210T115749Z
-SEQUENCE:1
+DTSTAMP:20261210T121622Z
+LAST-MODIFIED:20261210T121622Z
+SEQUENCE:2
 DTSTART:20261217T000000Z
-SUMMARY:Pistons – Suns
+SUMMARY:Detroit – Phoenix
 STATUS:CONFIRMED
 CATEGORIES:Basketball,NBA Regular Season
-DESCRIPTION:NBA Regular Season\nBerlin: 17.12.2026 01:00 CET\nDE: Übertrag
- ung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragun
- g nicht verifiziert\nUS: Übertragung nicht verifiziert
-URL:https://www.nba.com/game/0022600370
+DESCRIPTION:NBA Regular Season\nNBA-Saisonspielplan nach Spielnummer. Spät
+ ere Änderungen sind möglich.\nBerlin: 17.12.2026 01:00 CET\nDE: Übertra
+ gung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragu
+ ng nicht verifiziert\nUS: Übertragung nicht verifiziert
+URL:https://ak-static.cms.nba.com/wp-content/uploads/sites/46/2026/08/2026-
+ 27-NBA-Regular-Season-Schedule-By-Date.pdf
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-2026-371@sportzentrale-2027
-DTSTAMP:20261210T115749Z
-LAST-MODIFIED:20261210T115749Z
-SEQUENCE:1
+DTSTAMP:20261210T121622Z
+LAST-MODIFIED:20261210T121622Z
+SEQUENCE:2
 DTSTART:20261217T000000Z
-SUMMARY:Pacers – Warriors
+SUMMARY:Indiana – Golden State
 STATUS:CONFIRMED
 CATEGORIES:Basketball,NBA Regular Season
-DESCRIPTION:NBA Regular Season\nBerlin: 17.12.2026 01:00 CET\nDE: Übertrag
- ung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragun
- g nicht verifiziert\nUS: Übertragung nicht verifiziert
-URL:https://www.nba.com/game/0022600371
+DESCRIPTION:NBA Regular Season\nNBA-Saisonspielplan nach Spielnummer. Spät
+ ere Änderungen sind möglich.\nBerlin: 17.12.2026 01:00 CET\nDE: Übertra
+ gung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragu
+ ng nicht verifiziert\nUS: Übertragung nicht verifiziert
+URL:https://ak-static.cms.nba.com/wp-content/uploads/sites/46/2026/08/2026-
+ 27-NBA-Regular-Season-Schedule-By-Date.pdf
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-2026-372@sportzentrale-2027
-DTSTAMP:20261210T115749Z
-LAST-MODIFIED:20261210T115749Z
-SEQUENCE:1
+DTSTAMP:20261210T121622Z
+LAST-MODIFIED:20261210T121622Z
+SEQUENCE:2
 DTSTART:20261217T000000Z
-SUMMARY:Magic – Cavaliers
+SUMMARY:Orlando – Cleveland
 STATUS:CONFIRMED
 CATEGORIES:Basketball,NBA Regular Season
-DESCRIPTION:NBA Regular Season\nBerlin: 17.12.2026 01:00 CET\nDE: Übertrag
- ung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragun
- g nicht verifiziert\nUS: Übertragung nicht verifiziert
-URL:https://www.nba.com/game/0022600372
+DESCRIPTION:NBA Regular Season\nNBA-Saisonspielplan nach Spielnummer. Spät
+ ere Änderungen sind möglich.\nBerlin: 17.12.2026 01:00 CET\nDE: Übertra
+ gung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragu
+ ng nicht verifiziert\nUS: Übertragung nicht verifiziert
+URL:https://ak-static.cms.nba.com/wp-content/uploads/sites/46/2026/08/2026-
+ 27-NBA-Regular-Season-Schedule-By-Date.pdf
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-2026-373@sportzentrale-2027
-DTSTAMP:20261210T115749Z
-LAST-MODIFIED:20261210T115749Z
-SEQUENCE:1
+DTSTAMP:20261210T121622Z
+LAST-MODIFIED:20261210T121622Z
+SEQUENCE:2
 DTSTART:20261217T003000Z
-SUMMARY:Nets – Mavericks
+SUMMARY:Brooklyn – Dallas
 STATUS:CONFIRMED
 CATEGORIES:Basketball,NBA Regular Season
-DESCRIPTION:NBA Regular Season\nBerlin: 17.12.2026 01:30 CET\nDE: Übertrag
- ung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragun
- g nicht verifiziert\nUS: Übertragung nicht verifiziert
-URL:https://www.nba.com/game/0022600373
+DESCRIPTION:NBA Regular Season\nNBA-Saisonspielplan nach Spielnummer. Spät
+ ere Änderungen sind möglich.\nBerlin: 17.12.2026 01:30 CET\nDE: Übertra
+ gung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragu
+ ng nicht verifiziert\nUS: Übertragung nicht verifiziert
+URL:https://ak-static.cms.nba.com/wp-content/uploads/sites/46/2026/08/2026-
+ 27-NBA-Regular-Season-Schedule-By-Date.pdf
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-2026-374@sportzentrale-2027
-DTSTAMP:20261210T115749Z
-LAST-MODIFIED:20261210T115749Z
-SEQUENCE:1
+DTSTAMP:20261210T121622Z
+LAST-MODIFIED:20261210T121622Z
+SEQUENCE:2
 DTSTART:20261217T003000Z
-SUMMARY:Raptors – Spurs
+SUMMARY:Toronto – San Antonio
 STATUS:CONFIRMED
 CATEGORIES:Basketball,NBA Regular Season
-DESCRIPTION:NBA Regular Season\nBerlin: 17.12.2026 01:30 CET\nDE: Übertrag
- ung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragun
- g nicht verifiziert\nUS: Übertragung nicht verifiziert
-URL:https://www.nba.com/game/0022600374
+DESCRIPTION:NBA Regular Season\nNBA-Saisonspielplan nach Spielnummer. Spät
+ ere Änderungen sind möglich.\nBerlin: 17.12.2026 01:30 CET\nDE: Übertra
+ gung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragu
+ ng nicht verifiziert\nUS: Übertragung nicht verifiziert
+URL:https://ak-static.cms.nba.com/wp-content/uploads/sites/46/2026/08/2026-
+ 27-NBA-Regular-Season-Schedule-By-Date.pdf
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-2026-375@sportzentrale-2027
-DTSTAMP:20261210T115749Z
-LAST-MODIFIED:20261210T115749Z
-SEQUENCE:1
+DTSTAMP:20261210T121622Z
+LAST-MODIFIED:20261210T121622Z
+SEQUENCE:2
 DTSTART:20261217T010000Z
-SUMMARY:Bulls – Jazz
+SUMMARY:Chicago – Utah
 STATUS:CONFIRMED
 CATEGORIES:Basketball,NBA Regular Season
-DESCRIPTION:NBA Regular Season\nBerlin: 17.12.2026 02:00 CET\nDE: Übertrag
- ung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragun
- g nicht verifiziert\nUS: Übertragung nicht verifiziert
-URL:https://www.nba.com/game/0022600375
+DESCRIPTION:NBA Regular Season\nNBA-Saisonspielplan nach Spielnummer. Spät
+ ere Änderungen sind möglich.\nBerlin: 17.12.2026 02:00 CET\nDE: Übertra
+ gung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragu
+ ng nicht verifiziert\nUS: Übertragung nicht verifiziert
+URL:https://ak-static.cms.nba.com/wp-content/uploads/sites/46/2026/08/2026-
+ 27-NBA-Regular-Season-Schedule-By-Date.pdf
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-2026-376@sportzentrale-2027
-DTSTAMP:20261210T115749Z
-LAST-MODIFIED:20261210T115749Z
-SEQUENCE:1
+DTSTAMP:20261210T121622Z
+LAST-MODIFIED:20261210T121622Z
+SEQUENCE:2
 DTSTART:20261217T010000Z
-SUMMARY:Grizzlies – Heat
+SUMMARY:Memphis – Miami
 STATUS:CONFIRMED
 CATEGORIES:Basketball,NBA Regular Season
-DESCRIPTION:NBA Regular Season\nBerlin: 17.12.2026 02:00 CET\nDE: Übertrag
- ung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragun
- g nicht verifiziert\nUS: Übertragung nicht verifiziert
-URL:https://www.nba.com/game/0022600376
+DESCRIPTION:NBA Regular Season\nNBA-Saisonspielplan nach Spielnummer. Spät
+ ere Änderungen sind möglich.\nBerlin: 17.12.2026 02:00 CET\nDE: Übertra
+ gung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragu
+ ng nicht verifiziert\nUS: Übertragung nicht verifiziert
+URL:https://ak-static.cms.nba.com/wp-content/uploads/sites/46/2026/08/2026-
+ 27-NBA-Regular-Season-Schedule-By-Date.pdf
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-2026-377@sportzentrale-2027
-DTSTAMP:20261210T115749Z
-LAST-MODIFIED:20261210T115749Z
-SEQUENCE:1
+DTSTAMP:20261210T121622Z
+LAST-MODIFIED:20261210T121622Z
+SEQUENCE:2
 DTSTART:20261217T010000Z
-SUMMARY:Pelicans – Knicks
+SUMMARY:New Orleans – New York
 STATUS:CONFIRMED
 CATEGORIES:Basketball,NBA Regular Season
-DESCRIPTION:NBA Regular Season\nBerlin: 17.12.2026 02:00 CET\nDE: Übertrag
- ung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragun
- g nicht verifiziert\nUS: Übertragung nicht verifiziert
-URL:https://www.nba.com/game/0022600377
+DESCRIPTION:NBA Regular Season\nNBA-Saisonspielplan nach Spielnummer. Spät
+ ere Änderungen sind möglich.\nBerlin: 17.12.2026 02:00 CET\nDE: Übertra
+ gung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragu
+ ng nicht verifiziert\nUS: Übertragung nicht verifiziert
+URL:https://ak-static.cms.nba.com/wp-content/uploads/sites/46/2026/08/2026-
+ 27-NBA-Regular-Season-Schedule-By-Date.pdf
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-2026-378@sportzentrale-2027
-DTSTAMP:20261210T115749Z
-LAST-MODIFIED:20261210T115749Z
-SEQUENCE:1
+DTSTAMP:20261210T121622Z
+LAST-MODIFIED:20261210T121622Z
+SEQUENCE:2
 DTSTART:20261217T010000Z
-SUMMARY:Thunder – Kings
+SUMMARY:Oklahoma City – Sacramento
 STATUS:CONFIRMED
 CATEGORIES:Basketball,NBA Regular Season
-DESCRIPTION:NBA Regular Season\nBerlin: 17.12.2026 02:00 CET\nDE: Übertrag
- ung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragun
- g nicht verifiziert\nUS: Übertragung nicht verifiziert
-URL:https://www.nba.com/game/0022600378
+DESCRIPTION:NBA Regular Season\nNBA-Saisonspielplan nach Spielnummer. Spät
+ ere Änderungen sind möglich.\nBerlin: 17.12.2026 02:00 CET\nDE: Übertra
+ gung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragu
+ ng nicht verifiziert\nUS: Übertragung nicht verifiziert
+URL:https://ak-static.cms.nba.com/wp-content/uploads/sites/46/2026/08/2026-
+ 27-NBA-Regular-Season-Schedule-By-Date.pdf
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-2026-379@sportzentrale-2027
-DTSTAMP:20261210T115749Z
-LAST-MODIFIED:20261210T115749Z
-SEQUENCE:1
+DTSTAMP:20261210T121622Z
+LAST-MODIFIED:20261210T121622Z
+SEQUENCE:2
 DTSTART:20261217T013000Z
-SUMMARY:Rockets – Bucks
+SUMMARY:Houston – Milwaukee
 STATUS:CONFIRMED
 CATEGORIES:Basketball,NBA Regular Season
-DESCRIPTION:NBA Regular Season\nBerlin: 17.12.2026 02:30 CET\nDE: Übertrag
- ung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragun
- g nicht verifiziert\nUS: Übertragung nicht verifiziert
-URL:https://www.nba.com/game/0022600379
+DESCRIPTION:NBA Regular Season\nNBA-Saisonspielplan nach Spielnummer. Spät
+ ere Änderungen sind möglich.\nBerlin: 17.12.2026 02:30 CET\nDE: Übertra
+ gung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragu
+ ng nicht verifiziert\nUS: Übertragung nicht verifiziert
+URL:https://ak-static.cms.nba.com/wp-content/uploads/sites/46/2026/08/2026-
+ 27-NBA-Regular-Season-Schedule-By-Date.pdf
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-2026-380@sportzentrale-2027
-DTSTAMP:20261210T115749Z
-LAST-MODIFIED:20261210T115749Z
-SEQUENCE:1
+DTSTAMP:20261210T121622Z
+LAST-MODIFIED:20261210T121622Z
+SEQUENCE:2
 DTSTART:20261217T023000Z
-SUMMARY:Timberwolves – Lakers
+SUMMARY:Minnesota – LA Lakers
 STATUS:CONFIRMED
 CATEGORIES:Basketball,NBA Regular Season
-DESCRIPTION:NBA Regular Season\nBerlin: 17.12.2026 03:30 CET\nDE: Übertrag
- ung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragun
- g nicht verifiziert\nUS: ESPN
-URL:https://www.nba.com/game/0022600380
+DESCRIPTION:NBA Regular Season\nNBA-Saisonspielplan nach Spielnummer. Spät
+ ere Änderungen sind möglich.\nBerlin: 17.12.2026 03:30 CET\nDE: Übertra
+ gung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragu
+ ng nicht verifiziert\nUS: ESPN
+URL:https://ak-static.cms.nba.com/wp-content/uploads/sites/46/2026/08/2026-
+ 27-NBA-Regular-Season-Schedule-By-Date.pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-2026-381@sportzentrale-2027
+DTSTAMP:20261210T121622Z
+LAST-MODIFIED:20261210T121622Z
+SEQUENCE:2
+DTSTART:20261218T000000Z
+SUMMARY:Indiana – Portland
+STATUS:CONFIRMED
+CATEGORIES:Basketball,NBA Regular Season
+DESCRIPTION:NBA Regular Season\nNBA-Saisonspielplan nach Spielnummer. Spät
+ ere Änderungen sind möglich.\nBerlin: 18.12.2026 01:00 CET\nDE: Übertra
+ gung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragu
+ ng nicht verifiziert\nUS: Übertragung nicht verifiziert
+URL:https://ak-static.cms.nba.com/wp-content/uploads/sites/46/2026/08/2026-
+ 27-NBA-Regular-Season-Schedule-By-Date.pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-2026-382@sportzentrale-2027
+DTSTAMP:20261210T121622Z
+LAST-MODIFIED:20261210T121622Z
+SEQUENCE:2
+DTSTART:20261218T000000Z
+SUMMARY:Philadelphia – Dallas
+STATUS:CONFIRMED
+CATEGORIES:Basketball,NBA Regular Season
+DESCRIPTION:NBA Regular Season\nNBA-Saisonspielplan nach Spielnummer. Spät
+ ere Änderungen sind möglich.\nBerlin: 18.12.2026 01:00 CET\nDE: Übertra
+ gung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragu
+ ng nicht verifiziert\nUS: Übertragung nicht verifiziert
+URL:https://ak-static.cms.nba.com/wp-content/uploads/sites/46/2026/08/2026-
+ 27-NBA-Regular-Season-Schedule-By-Date.pdf
 END:VEVENT
 BEGIN:VEVENT
 UID:real-copa-r32@sportzentrale-2027
@@ -1387,46 +1515,212 @@ URL:https://www.laliga.com/en-GB/clubs/real-madrid/next-matches
 LOCATION:Municipal Adolfo Suárez\, Madrid
 END:VEVENT
 BEGIN:VEVENT
-UID:nba-2026-381@sportzentrale-2027
-DTSTAMP:20261210T115749Z
-LAST-MODIFIED:20261210T115749Z
-SEQUENCE:1
-DTSTART:20261218T000000Z
-SUMMARY:Pacers – Trail Blazers
-STATUS:CONFIRMED
-CATEGORIES:Basketball,NBA Regular Season
-DESCRIPTION:NBA Regular Season\nBerlin: 18.12.2026 01:00 CET\nDE: Übertrag
- ung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragun
- g nicht verifiziert\nUS: Übertragung nicht verifiziert
-URL:https://www.nba.com/game/0022600381
-END:VEVENT
-BEGIN:VEVENT
-UID:nba-2026-382@sportzentrale-2027
-DTSTAMP:20261210T115749Z
-LAST-MODIFIED:20261210T115749Z
-SEQUENCE:1
-DTSTART:20261218T000000Z
-SUMMARY:76ers – Mavericks
-STATUS:CONFIRMED
-CATEGORIES:Basketball,NBA Regular Season
-DESCRIPTION:NBA Regular Season\nBerlin: 18.12.2026 01:00 CET\nDE: Übertrag
- ung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragun
- g nicht verifiziert\nUS: Übertragung nicht verifiziert
-URL:https://www.nba.com/game/0022600382
-END:VEVENT
-BEGIN:VEVENT
 UID:nba-2026-383@sportzentrale-2027
-DTSTAMP:20261210T115749Z
-LAST-MODIFIED:20261210T115749Z
-SEQUENCE:1
+DTSTAMP:20261210T121622Z
+LAST-MODIFIED:20261210T121622Z
+SEQUENCE:2
 DTSTART:20261218T020000Z
-SUMMARY:Nuggets – Hawks
+SUMMARY:Denver – Atlanta
 STATUS:CONFIRMED
 CATEGORIES:Basketball,NBA Regular Season
-DESCRIPTION:NBA Regular Season\nBerlin: 18.12.2026 03:00 CET\nDE: Übertrag
- ung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragun
- g nicht verifiziert\nUS: Übertragung nicht verifiziert
-URL:https://www.nba.com/game/0022600383
+DESCRIPTION:NBA Regular Season\nNBA-Saisonspielplan nach Spielnummer. Spät
+ ere Änderungen sind möglich.\nBerlin: 18.12.2026 03:00 CET\nDE: Übertra
+ gung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragu
+ ng nicht verifiziert\nUS: Übertragung nicht verifiziert
+URL:https://ak-static.cms.nba.com/wp-content/uploads/sites/46/2026/08/2026-
+ 27-NBA-Regular-Season-Schedule-By-Date.pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-2026-384@sportzentrale-2027
+DTSTAMP:20261210T121622Z
+LAST-MODIFIED:20261210T121622Z
+SEQUENCE:2
+DTSTART:20261219T000000Z
+SUMMARY:Charlotte – Oklahoma City
+STATUS:CONFIRMED
+CATEGORIES:Basketball,NBA Regular Season
+DESCRIPTION:NBA Regular Season\nNBA-Saisonspielplan nach Spielnummer. Spät
+ ere Änderungen sind möglich.\nBerlin: 19.12.2026 01:00 CET\nDE: Übertra
+ gung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragu
+ ng nicht verifiziert\nUS: Übertragung nicht verifiziert
+URL:https://ak-static.cms.nba.com/wp-content/uploads/sites/46/2026/08/2026-
+ 27-NBA-Regular-Season-Schedule-By-Date.pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-2026-385@sportzentrale-2027
+DTSTAMP:20261210T121622Z
+LAST-MODIFIED:20261210T121622Z
+SEQUENCE:2
+DTSTART:20261219T000000Z
+SUMMARY:Miami – LA Clippers
+STATUS:CONFIRMED
+CATEGORIES:Basketball,NBA Regular Season
+DESCRIPTION:NBA Regular Season\nNBA-Saisonspielplan nach Spielnummer. Spät
+ ere Änderungen sind möglich.\nBerlin: 19.12.2026 01:00 CET\nDE: Übertra
+ gung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragu
+ ng nicht verifiziert\nUS: Prime Video
+URL:https://ak-static.cms.nba.com/wp-content/uploads/sites/46/2026/08/2026-
+ 27-NBA-Regular-Season-Schedule-By-Date.pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-2026-386@sportzentrale-2027
+DTSTAMP:20261210T121622Z
+LAST-MODIFIED:20261210T121622Z
+SEQUENCE:2
+DTSTART:20261219T000000Z
+SUMMARY:Washington – New York
+STATUS:CONFIRMED
+CATEGORIES:Basketball,NBA Regular Season
+DESCRIPTION:NBA Regular Season\nNBA-Saisonspielplan nach Spielnummer. Spät
+ ere Änderungen sind möglich.\nBerlin: 19.12.2026 01:00 CET\nDE: Übertra
+ gung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragu
+ ng nicht verifiziert\nUS: Übertragung nicht verifiziert
+URL:https://ak-static.cms.nba.com/wp-content/uploads/sites/46/2026/08/2026-
+ 27-NBA-Regular-Season-Schedule-By-Date.pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-2026-387@sportzentrale-2027
+DTSTAMP:20261210T121622Z
+LAST-MODIFIED:20261210T121622Z
+SEQUENCE:2
+DTSTART:20261219T003000Z
+SUMMARY:Boston – Utah
+STATUS:CONFIRMED
+CATEGORIES:Basketball,NBA Regular Season
+DESCRIPTION:NBA Regular Season\nNBA-Saisonspielplan nach Spielnummer. Spät
+ ere Änderungen sind möglich.\nBerlin: 19.12.2026 01:30 CET\nDE: Übertra
+ gung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragu
+ ng nicht verifiziert\nUS: Übertragung nicht verifiziert
+URL:https://ak-static.cms.nba.com/wp-content/uploads/sites/46/2026/08/2026-
+ 27-NBA-Regular-Season-Schedule-By-Date.pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-2026-388@sportzentrale-2027
+DTSTAMP:20261210T121622Z
+LAST-MODIFIED:20261210T121622Z
+SEQUENCE:2
+DTSTART:20261219T003000Z
+SUMMARY:Brooklyn – Orlando
+STATUS:CONFIRMED
+CATEGORIES:Basketball,NBA Regular Season
+DESCRIPTION:NBA Regular Season\nNBA-Saisonspielplan nach Spielnummer. Spät
+ ere Änderungen sind möglich.\nBerlin: 19.12.2026 01:30 CET\nDE: Übertra
+ gung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragu
+ ng nicht verifiziert\nUS: Übertragung nicht verifiziert
+URL:https://ak-static.cms.nba.com/wp-content/uploads/sites/46/2026/08/2026-
+ 27-NBA-Regular-Season-Schedule-By-Date.pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-2026-389@sportzentrale-2027
+DTSTAMP:20261210T121622Z
+LAST-MODIFIED:20261210T121622Z
+SEQUENCE:2
+DTSTART:20261219T003000Z
+SUMMARY:Detroit – Cleveland
+STATUS:CONFIRMED
+CATEGORIES:Basketball,NBA Regular Season
+DESCRIPTION:NBA Regular Season\nNBA-Saisonspielplan nach Spielnummer. Spät
+ ere Änderungen sind möglich.\nBerlin: 19.12.2026 01:30 CET\nDE: Übertra
+ gung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragu
+ ng nicht verifiziert\nUS: Übertragung nicht verifiziert
+URL:https://ak-static.cms.nba.com/wp-content/uploads/sites/46/2026/08/2026-
+ 27-NBA-Regular-Season-Schedule-By-Date.pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-2026-390@sportzentrale-2027
+DTSTAMP:20261210T121622Z
+LAST-MODIFIED:20261210T121622Z
+SEQUENCE:2
+DTSTART:20261219T003000Z
+SUMMARY:Toronto – Golden State
+STATUS:CONFIRMED
+CATEGORIES:Basketball,NBA Regular Season
+DESCRIPTION:NBA Regular Season\nNBA-Saisonspielplan nach Spielnummer. Spät
+ ere Änderungen sind möglich.\nBerlin: 19.12.2026 01:30 CET\nDE: Übertra
+ gung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragu
+ ng nicht verifiziert\nUS: Übertragung nicht verifiziert
+URL:https://ak-static.cms.nba.com/wp-content/uploads/sites/46/2026/08/2026-
+ 27-NBA-Regular-Season-Schedule-By-Date.pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-2026-391@sportzentrale-2027
+DTSTAMP:20261210T121622Z
+LAST-MODIFIED:20261210T121622Z
+SEQUENCE:2
+DTSTART:20261219T010000Z
+SUMMARY:Memphis – Houston
+STATUS:CONFIRMED
+CATEGORIES:Basketball,NBA Regular Season
+DESCRIPTION:NBA Regular Season\nNBA-Saisonspielplan nach Spielnummer. Spät
+ ere Änderungen sind möglich.\nBerlin: 19.12.2026 02:00 CET\nDE: Übertra
+ gung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragu
+ ng nicht verifiziert\nUS: Übertragung nicht verifiziert
+URL:https://ak-static.cms.nba.com/wp-content/uploads/sites/46/2026/08/2026-
+ 27-NBA-Regular-Season-Schedule-By-Date.pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-2026-392@sportzentrale-2027
+DTSTAMP:20261210T121622Z
+LAST-MODIFIED:20261210T121622Z
+SEQUENCE:2
+DTSTART:20261219T010000Z
+SUMMARY:Milwaukee – Phoenix
+STATUS:CONFIRMED
+CATEGORIES:Basketball,NBA Regular Season
+DESCRIPTION:NBA Regular Season\nNBA-Saisonspielplan nach Spielnummer. Spät
+ ere Änderungen sind möglich.\nBerlin: 19.12.2026 02:00 CET\nDE: Übertra
+ gung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragu
+ ng nicht verifiziert\nUS: Übertragung nicht verifiziert
+URL:https://ak-static.cms.nba.com/wp-content/uploads/sites/46/2026/08/2026-
+ 27-NBA-Regular-Season-Schedule-By-Date.pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-2026-393@sportzentrale-2027
+DTSTAMP:20261210T121622Z
+LAST-MODIFIED:20261210T121622Z
+SEQUENCE:2
+DTSTART:20261219T010000Z
+SUMMARY:Minnesota – LA Lakers
+STATUS:CONFIRMED
+CATEGORIES:Basketball,NBA Regular Season
+DESCRIPTION:NBA Regular Season\nNBA-Saisonspielplan nach Spielnummer. Spät
+ ere Änderungen sind möglich.\nBerlin: 19.12.2026 02:00 CET\nDE: Übertra
+ gung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragu
+ ng nicht verifiziert\nUS: Übertragung nicht verifiziert
+URL:https://ak-static.cms.nba.com/wp-content/uploads/sites/46/2026/08/2026-
+ 27-NBA-Regular-Season-Schedule-By-Date.pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-2026-394@sportzentrale-2027
+DTSTAMP:20261210T121622Z
+LAST-MODIFIED:20261210T121622Z
+SEQUENCE:2
+DTSTART:20261219T010000Z
+SUMMARY:New Orleans – Sacramento
+STATUS:CONFIRMED
+CATEGORIES:Basketball,NBA Regular Season
+DESCRIPTION:NBA Regular Season\nNBA-Saisonspielplan nach Spielnummer. Spät
+ ere Änderungen sind möglich.\nBerlin: 19.12.2026 02:00 CET\nDE: Übertra
+ gung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragu
+ ng nicht verifiziert\nUS: Übertragung nicht verifiziert
+URL:https://ak-static.cms.nba.com/wp-content/uploads/sites/46/2026/08/2026-
+ 27-NBA-Regular-Season-Schedule-By-Date.pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-2026-395@sportzentrale-2027
+DTSTAMP:20261210T121622Z
+LAST-MODIFIED:20261210T121622Z
+SEQUENCE:2
+DTSTART:20261219T010000Z
+SUMMARY:San Antonio – Chicago
+STATUS:CONFIRMED
+CATEGORIES:Basketball,NBA Regular Season
+DESCRIPTION:NBA Regular Season\nNBA-Saisonspielplan nach Spielnummer. Spät
+ ere Änderungen sind möglich.\nBerlin: 19.12.2026 02:00 CET\nDE: Übertra
+ gung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragu
+ ng nicht verifiziert\nUS: Übertragung nicht verifiziert
+URL:https://ak-static.cms.nba.com/wp-content/uploads/sites/46/2026/08/2026-
+ 27-NBA-Regular-Season-Schedule-By-Date.pdf
 END:VEVENT
 BEGIN:VEVENT
 UID:wa-7246635@sportzentrale-2027
@@ -1447,172 +1741,20 @@ URL:https://worldathletics.org/competition/calendar-results?startDate=2026-
 LOCATION:Punta Salinas\, Toa Baja (PUR)
 END:VEVENT
 BEGIN:VEVENT
-UID:nba-2026-384@sportzentrale-2027
-DTSTAMP:20261210T115749Z
-LAST-MODIFIED:20261210T115749Z
-SEQUENCE:1
-DTSTART:20261219T000000Z
-SUMMARY:Hornets – Thunder
+UID:nba-2026-396@sportzentrale-2027
+DTSTAMP:20261210T121622Z
+LAST-MODIFIED:20261210T121622Z
+SEQUENCE:2
+DTSTART:20261219T230000Z
+SUMMARY:Charlotte – Portland
 STATUS:CONFIRMED
 CATEGORIES:Basketball,NBA Regular Season
-DESCRIPTION:NBA Regular Season\nBerlin: 19.12.2026 01:00 CET\nDE: Übertrag
- ung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragun
- g nicht verifiziert\nUS: Übertragung nicht verifiziert
-URL:https://www.nba.com/game/0022600384
-END:VEVENT
-BEGIN:VEVENT
-UID:nba-2026-385@sportzentrale-2027
-DTSTAMP:20261210T115749Z
-LAST-MODIFIED:20261210T115749Z
-SEQUENCE:1
-DTSTART:20261219T000000Z
-SUMMARY:Heat – Clippers
-STATUS:CONFIRMED
-CATEGORIES:Basketball,NBA Regular Season
-DESCRIPTION:NBA Regular Season\nBerlin: 19.12.2026 01:00 CET\nDE: Übertrag
- ung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragun
- g nicht verifiziert\nUS: Prime Video
-URL:https://www.nba.com/game/0022600385
-END:VEVENT
-BEGIN:VEVENT
-UID:nba-2026-386@sportzentrale-2027
-DTSTAMP:20261210T115749Z
-LAST-MODIFIED:20261210T115749Z
-SEQUENCE:1
-DTSTART:20261219T000000Z
-SUMMARY:Wizards – Knicks
-STATUS:CONFIRMED
-CATEGORIES:Basketball,NBA Regular Season
-DESCRIPTION:NBA Regular Season\nBerlin: 19.12.2026 01:00 CET\nDE: Übertrag
- ung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragun
- g nicht verifiziert\nUS: Übertragung nicht verifiziert
-URL:https://www.nba.com/game/0022600386
-END:VEVENT
-BEGIN:VEVENT
-UID:nba-2026-387@sportzentrale-2027
-DTSTAMP:20261210T115749Z
-LAST-MODIFIED:20261210T115749Z
-SEQUENCE:1
-DTSTART:20261219T003000Z
-SUMMARY:Celtics – Jazz
-STATUS:CONFIRMED
-CATEGORIES:Basketball,NBA Regular Season
-DESCRIPTION:NBA Regular Season\nBerlin: 19.12.2026 01:30 CET\nDE: Übertrag
- ung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragun
- g nicht verifiziert\nUS: Übertragung nicht verifiziert
-URL:https://www.nba.com/game/0022600387
-END:VEVENT
-BEGIN:VEVENT
-UID:nba-2026-388@sportzentrale-2027
-DTSTAMP:20261210T115749Z
-LAST-MODIFIED:20261210T115749Z
-SEQUENCE:1
-DTSTART:20261219T003000Z
-SUMMARY:Nets – Magic
-STATUS:CONFIRMED
-CATEGORIES:Basketball,NBA Regular Season
-DESCRIPTION:NBA Regular Season\nBerlin: 19.12.2026 01:30 CET\nDE: Übertrag
- ung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragun
- g nicht verifiziert\nUS: Übertragung nicht verifiziert
-URL:https://www.nba.com/game/0022600388
-END:VEVENT
-BEGIN:VEVENT
-UID:nba-2026-389@sportzentrale-2027
-DTSTAMP:20261210T115749Z
-LAST-MODIFIED:20261210T115749Z
-SEQUENCE:1
-DTSTART:20261219T003000Z
-SUMMARY:Pistons – Cavaliers
-STATUS:CONFIRMED
-CATEGORIES:Basketball,NBA Regular Season
-DESCRIPTION:NBA Regular Season\nBerlin: 19.12.2026 01:30 CET\nDE: Übertrag
- ung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragun
- g nicht verifiziert\nUS: Übertragung nicht verifiziert
-URL:https://www.nba.com/game/0022600389
-END:VEVENT
-BEGIN:VEVENT
-UID:nba-2026-390@sportzentrale-2027
-DTSTAMP:20261210T115749Z
-LAST-MODIFIED:20261210T115749Z
-SEQUENCE:1
-DTSTART:20261219T003000Z
-SUMMARY:Raptors – Warriors
-STATUS:CONFIRMED
-CATEGORIES:Basketball,NBA Regular Season
-DESCRIPTION:NBA Regular Season\nBerlin: 19.12.2026 01:30 CET\nDE: Übertrag
- ung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragun
- g nicht verifiziert\nUS: Übertragung nicht verifiziert
-URL:https://www.nba.com/game/0022600390
-END:VEVENT
-BEGIN:VEVENT
-UID:nba-2026-391@sportzentrale-2027
-DTSTAMP:20261210T115749Z
-LAST-MODIFIED:20261210T115749Z
-SEQUENCE:1
-DTSTART:20261219T010000Z
-SUMMARY:Grizzlies – Rockets
-STATUS:CONFIRMED
-CATEGORIES:Basketball,NBA Regular Season
-DESCRIPTION:NBA Regular Season\nBerlin: 19.12.2026 02:00 CET\nDE: Übertrag
- ung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragun
- g nicht verifiziert\nUS: Übertragung nicht verifiziert
-URL:https://www.nba.com/game/0022600391
-END:VEVENT
-BEGIN:VEVENT
-UID:nba-2026-392@sportzentrale-2027
-DTSTAMP:20261210T115749Z
-LAST-MODIFIED:20261210T115749Z
-SEQUENCE:1
-DTSTART:20261219T010000Z
-SUMMARY:Bucks – Suns
-STATUS:CONFIRMED
-CATEGORIES:Basketball,NBA Regular Season
-DESCRIPTION:NBA Regular Season\nBerlin: 19.12.2026 02:00 CET\nDE: Übertrag
- ung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragun
- g nicht verifiziert\nUS: Übertragung nicht verifiziert
-URL:https://www.nba.com/game/0022600392
-END:VEVENT
-BEGIN:VEVENT
-UID:nba-2026-393@sportzentrale-2027
-DTSTAMP:20261210T115749Z
-LAST-MODIFIED:20261210T115749Z
-SEQUENCE:1
-DTSTART:20261219T010000Z
-SUMMARY:Timberwolves – Lakers
-STATUS:CONFIRMED
-CATEGORIES:Basketball,NBA Regular Season
-DESCRIPTION:NBA Regular Season\nBerlin: 19.12.2026 02:00 CET\nDE: Übertrag
- ung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragun
- g nicht verifiziert\nUS: Übertragung nicht verifiziert
-URL:https://www.nba.com/game/0022600393
-END:VEVENT
-BEGIN:VEVENT
-UID:nba-2026-394@sportzentrale-2027
-DTSTAMP:20261210T115749Z
-LAST-MODIFIED:20261210T115749Z
-SEQUENCE:1
-DTSTART:20261219T010000Z
-SUMMARY:Pelicans – Kings
-STATUS:CONFIRMED
-CATEGORIES:Basketball,NBA Regular Season
-DESCRIPTION:NBA Regular Season\nBerlin: 19.12.2026 02:00 CET\nDE: Übertrag
- ung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragun
- g nicht verifiziert\nUS: Übertragung nicht verifiziert
-URL:https://www.nba.com/game/0022600394
-END:VEVENT
-BEGIN:VEVENT
-UID:nba-2026-395@sportzentrale-2027
-DTSTAMP:20261210T115749Z
-LAST-MODIFIED:20261210T115749Z
-SEQUENCE:1
-DTSTART:20261219T010000Z
-SUMMARY:Spurs – Bulls
-STATUS:CONFIRMED
-CATEGORIES:Basketball,NBA Regular Season
-DESCRIPTION:NBA Regular Season\nBerlin: 19.12.2026 02:00 CET\nDE: Übertrag
- ung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragun
- g nicht verifiziert\nUS: Übertragung nicht verifiziert
-URL:https://www.nba.com/game/0022600395
+DESCRIPTION:NBA Regular Season\nNBA-Saisonspielplan nach Spielnummer. Spät
+ ere Änderungen sind möglich.\nBerlin: 20.12.2026 00:00 CET\nDE: Übertra
+ gung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragu
+ ng nicht verifiziert\nUS: Übertragung nicht verifiziert
+URL:https://ak-static.cms.nba.com/wp-content/uploads/sites/46/2026/08/2026-
+ 27-NBA-Regular-Season-Schedule-By-Date.pdf
 END:VEVENT
 BEGIN:VEVENT
 UID:tff-317925@sportzentrale-2027
@@ -1627,6 +1769,37 @@ DESCRIPTION:Süper Lig\n16\nBerlin: 19.12.2026 17:00 CET\nDE: Übertragung
  nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragung ni
  cht verifiziert\nUS: Übertragung nicht verifiziert
 URL:https://www.tff.org/Default.aspx?pageId=29&macId=317925
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-2026-397@sportzentrale-2027
+DTSTAMP:20261210T121622Z
+LAST-MODIFIED:20261210T121622Z
+SEQUENCE:2
+DTSTART:20261220T000000Z
+SUMMARY:Atlanta – Orlando
+STATUS:CONFIRMED
+CATEGORIES:Basketball,NBA Regular Season
+DESCRIPTION:NBA Regular Season\nNBA-Saisonspielplan nach Spielnummer. Spät
+ ere Änderungen sind möglich.\nBerlin: 20.12.2026 01:00 CET\nDE: Übertra
+ gung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragu
+ ng nicht verifiziert\nUS: Übertragung nicht verifiziert
+URL:https://ak-static.cms.nba.com/wp-content/uploads/sites/46/2026/08/2026-
+ 27-NBA-Regular-Season-Schedule-By-Date.pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:juve-2627-seriea-16@sportzentrale-2027
+DTSTAMP:20261210T121622Z
+LAST-MODIFIED:20261210T121622Z
+SEQUENCE:2
+DTSTART:20261219T194500Z
+SUMMARY:★ Roma – Juventus
+STATUS:CONFIRMED
+CATEGORIES:Fußball,Serie A
+DESCRIPTION:Serie A\nBerlin: 19.12.2026 20:45 CET\nDE: Übertragung nicht v
+ erifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragung nicht ver
+ ifiziert\nUS: Übertragung nicht verifiziert
+URL:https://www.juventus.com/en/teams/first-team-men/fixtures-results/
+LOCATION:Stadio Olimpico
 END:VEVENT
 BEGIN:VEVENT
 UID:barca-liga-17@sportzentrale-2027
@@ -1645,33 +1818,36 @@ URL:https://www.laliga.com/en-GB/clubs/fc-barcelona/next-matches
 LOCATION:Spotify Camp Nou\, Barcelona
 END:VEVENT
 BEGIN:VEVENT
-UID:juve-2627-seriea-16@sportzentrale-2027
-DTSTAMP:20261210T115749Z
-LAST-MODIFIED:20261210T115749Z
-SEQUENCE:1
-DTSTART:20261219T194500Z
-SUMMARY:★ Roma – Juventus
-STATUS:CONFIRMED
-CATEGORIES:Fußball,Serie A
-DESCRIPTION:Serie A\n16\nBerlin: 19.12.2026 20:45 CET\nDE: Übertragung nic
- ht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragung nicht
-  verifiziert\nUS: Übertragung nicht verifiziert
-URL:https://www.juventus.com/it/news/articoli/serie-a-2026-27-anticipi-e-po
- sticipi-dalla-giornata-tredici-alla-diciannove
-END:VEVENT
-BEGIN:VEVENT
-UID:nba-2026-396@sportzentrale-2027
-DTSTAMP:20261210T115749Z
-LAST-MODIFIED:20261210T115749Z
-SEQUENCE:1
-DTSTART:20261219T230000Z
-SUMMARY:Hornets – Trail Blazers
+UID:nba-2026-398@sportzentrale-2027
+DTSTAMP:20261210T121622Z
+LAST-MODIFIED:20261210T121622Z
+SEQUENCE:2
+DTSTART:20261220T010000Z
+SUMMARY:Dallas – Chicago
 STATUS:CONFIRMED
 CATEGORIES:Basketball,NBA Regular Season
-DESCRIPTION:NBA Regular Season\nBerlin: 20.12.2026 00:00 CET\nDE: Übertrag
- ung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragun
- g nicht verifiziert\nUS: Übertragung nicht verifiziert
-URL:https://www.nba.com/game/0022600396
+DESCRIPTION:NBA Regular Season\nNBA-Saisonspielplan nach Spielnummer. Spät
+ ere Änderungen sind möglich.\nBerlin: 20.12.2026 02:00 CET\nDE: Übertra
+ gung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragu
+ ng nicht verifiziert\nUS: Übertragung nicht verifiziert
+URL:https://ak-static.cms.nba.com/wp-content/uploads/sites/46/2026/08/2026-
+ 27-NBA-Regular-Season-Schedule-By-Date.pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-2026-399@sportzentrale-2027
+DTSTAMP:20261210T121622Z
+LAST-MODIFIED:20261210T121622Z
+SEQUENCE:2
+DTSTART:20261220T020000Z
+SUMMARY:Denver – LA Lakers
+STATUS:CONFIRMED
+CATEGORIES:Basketball,NBA Regular Season
+DESCRIPTION:NBA Regular Season\nNBA-Saisonspielplan nach Spielnummer. Spät
+ ere Änderungen sind möglich.\nBerlin: 20.12.2026 03:00 CET\nDE: Übertra
+ gung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragu
+ ng nicht verifiziert\nUS: Übertragung nicht verifiziert
+URL:https://ak-static.cms.nba.com/wp-content/uploads/sites/46/2026/08/2026-
+ 27-NBA-Regular-Season-Schedule-By-Date.pdf
 END:VEVENT
 BEGIN:VEVENT
 UID:wa-7235584@sportzentrale-2027
@@ -1818,46 +1994,116 @@ URL:https://worldathletics.org/competition/calendar-results?startDate=2026-
 LOCATION:Shenzhen (CHN)
 END:VEVENT
 BEGIN:VEVENT
-UID:nba-2026-397@sportzentrale-2027
-DTSTAMP:20261210T115749Z
-LAST-MODIFIED:20261210T115749Z
-SEQUENCE:1
-DTSTART:20261220T000000Z
-SUMMARY:Hawks – Magic
+UID:nba-2026-400@sportzentrale-2027
+DTSTAMP:20261210T121622Z
+LAST-MODIFIED:20261210T121622Z
+SEQUENCE:2
+DTSTART:20261220T200000Z
+SUMMARY:Brooklyn – Washington
 STATUS:CONFIRMED
 CATEGORIES:Basketball,NBA Regular Season
-DESCRIPTION:NBA Regular Season\nBerlin: 20.12.2026 01:00 CET\nDE: Übertrag
- ung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragun
- g nicht verifiziert\nUS: Übertragung nicht verifiziert
-URL:https://www.nba.com/game/0022600397
+DESCRIPTION:NBA Regular Season\nNBA-Saisonspielplan nach Spielnummer. Spät
+ ere Änderungen sind möglich.\nBerlin: 20.12.2026 21:00 CET\nDE: Übertra
+ gung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragu
+ ng nicht verifiziert\nUS: Übertragung nicht verifiziert
+URL:https://ak-static.cms.nba.com/wp-content/uploads/sites/46/2026/08/2026-
+ 27-NBA-Regular-Season-Schedule-By-Date.pdf
 END:VEVENT
 BEGIN:VEVENT
-UID:nba-2026-398@sportzentrale-2027
-DTSTAMP:20261210T115749Z
-LAST-MODIFIED:20261210T115749Z
-SEQUENCE:1
-DTSTART:20261220T010000Z
-SUMMARY:Mavericks – Bulls
+UID:nba-2026-401@sportzentrale-2027
+DTSTAMP:20261210T121622Z
+LAST-MODIFIED:20261210T121622Z
+SEQUENCE:2
+DTSTART:20261220T203000Z
+SUMMARY:Toronto – Houston
 STATUS:CONFIRMED
 CATEGORIES:Basketball,NBA Regular Season
-DESCRIPTION:NBA Regular Season\nBerlin: 20.12.2026 02:00 CET\nDE: Übertrag
- ung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragun
- g nicht verifiziert\nUS: Übertragung nicht verifiziert
-URL:https://www.nba.com/game/0022600398
+DESCRIPTION:NBA Regular Season\nNBA-Saisonspielplan nach Spielnummer. Spät
+ ere Änderungen sind möglich.\nBerlin: 20.12.2026 21:30 CET\nDE: Übertra
+ gung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragu
+ ng nicht verifiziert\nUS: Übertragung nicht verifiziert
+URL:https://ak-static.cms.nba.com/wp-content/uploads/sites/46/2026/08/2026-
+ 27-NBA-Regular-Season-Schedule-By-Date.pdf
 END:VEVENT
 BEGIN:VEVENT
-UID:nba-2026-399@sportzentrale-2027
-DTSTAMP:20261210T115749Z
-LAST-MODIFIED:20261210T115749Z
-SEQUENCE:1
-DTSTART:20261220T020000Z
-SUMMARY:Nuggets – Lakers
+UID:nba-2026-402@sportzentrale-2027
+DTSTAMP:20261210T121622Z
+LAST-MODIFIED:20261210T121622Z
+SEQUENCE:2
+DTSTART:20261220T210000Z
+SUMMARY:Memphis – Phoenix
 STATUS:CONFIRMED
 CATEGORIES:Basketball,NBA Regular Season
-DESCRIPTION:NBA Regular Season\nBerlin: 20.12.2026 03:00 CET\nDE: Übertrag
- ung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragun
- g nicht verifiziert\nUS: Übertragung nicht verifiziert
-URL:https://www.nba.com/game/0022600399
+DESCRIPTION:NBA Regular Season\nNBA-Saisonspielplan nach Spielnummer. Spät
+ ere Änderungen sind möglich.\nBerlin: 20.12.2026 22:00 CET\nDE: Übertra
+ gung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragu
+ ng nicht verifiziert\nUS: Übertragung nicht verifiziert
+URL:https://ak-static.cms.nba.com/wp-content/uploads/sites/46/2026/08/2026-
+ 27-NBA-Regular-Season-Schedule-By-Date.pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-2026-403@sportzentrale-2027
+DTSTAMP:20261210T121622Z
+LAST-MODIFIED:20261210T121622Z
+SEQUENCE:2
+DTSTART:20261220T230000Z
+SUMMARY:Cleveland – Utah
+STATUS:CONFIRMED
+CATEGORIES:Basketball,NBA Regular Season
+DESCRIPTION:NBA Regular Season\nNBA-Saisonspielplan nach Spielnummer. Spät
+ ere Änderungen sind möglich.\nBerlin: 21.12.2026 00:00 CET\nDE: Übertra
+ gung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragu
+ ng nicht verifiziert\nUS: Übertragung nicht verifiziert
+URL:https://ak-static.cms.nba.com/wp-content/uploads/sites/46/2026/08/2026-
+ 27-NBA-Regular-Season-Schedule-By-Date.pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-2026-404@sportzentrale-2027
+DTSTAMP:20261210T121622Z
+LAST-MODIFIED:20261210T121622Z
+SEQUENCE:2
+DTSTART:20261220T230000Z
+SUMMARY:Miami – Sacramento
+STATUS:CONFIRMED
+CATEGORIES:Basketball,NBA Regular Season
+DESCRIPTION:NBA Regular Season\nNBA-Saisonspielplan nach Spielnummer. Spät
+ ere Änderungen sind möglich.\nBerlin: 21.12.2026 00:00 CET\nDE: Übertra
+ gung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragu
+ ng nicht verifiziert\nUS: Übertragung nicht verifiziert
+URL:https://ak-static.cms.nba.com/wp-content/uploads/sites/46/2026/08/2026-
+ 27-NBA-Regular-Season-Schedule-By-Date.pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-2026-405@sportzentrale-2027
+DTSTAMP:20261210T121622Z
+LAST-MODIFIED:20261210T121622Z
+SEQUENCE:2
+DTSTART:20261221T000000Z
+SUMMARY:Atlanta – Oklahoma City
+STATUS:CONFIRMED
+CATEGORIES:Basketball,NBA Regular Season
+DESCRIPTION:NBA Regular Season\nNBA-Saisonspielplan nach Spielnummer. Spät
+ ere Änderungen sind möglich.\nBerlin: 21.12.2026 01:00 CET\nDE: Übertra
+ gung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragu
+ ng nicht verifiziert\nUS: Übertragung nicht verifiziert
+URL:https://ak-static.cms.nba.com/wp-content/uploads/sites/46/2026/08/2026-
+ 27-NBA-Regular-Season-Schedule-By-Date.pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-2026-406@sportzentrale-2027
+DTSTAMP:20261210T121622Z
+LAST-MODIFIED:20261210T121622Z
+SEQUENCE:2
+DTSTART:20261221T000000Z
+SUMMARY:New Orleans – San Antonio
+STATUS:CONFIRMED
+CATEGORIES:Basketball,NBA Regular Season
+DESCRIPTION:NBA Regular Season\nNBA-Saisonspielplan nach Spielnummer. Spät
+ ere Änderungen sind möglich.\nBerlin: 21.12.2026 01:00 CET\nDE: Übertra
+ gung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragu
+ ng nicht verifiziert\nUS: Übertragung nicht verifiziert
+URL:https://ak-static.cms.nba.com/wp-content/uploads/sites/46/2026/08/2026-
+ 27-NBA-Regular-Season-Schedule-By-Date.pdf
 END:VEVENT
 BEGIN:VEVENT
 UID:real-liga-17@sportzentrale-2027
@@ -1876,326 +2122,436 @@ URL:https://www.laliga.com/en-GB/clubs/real-madrid/next-matches
 LOCATION:Estadio ABANCA-RIAZOR\, A Coruña
 END:VEVENT
 BEGIN:VEVENT
-UID:nba-2026-400@sportzentrale-2027
-DTSTAMP:20261210T115749Z
-LAST-MODIFIED:20261210T115749Z
-SEQUENCE:1
-DTSTART:20261220T200000Z
-SUMMARY:Nets – Wizards
-STATUS:CONFIRMED
-CATEGORIES:Basketball,NBA Regular Season
-DESCRIPTION:NBA Regular Season\nBerlin: 20.12.2026 21:00 CET\nDE: Übertrag
- ung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragun
- g nicht verifiziert\nUS: Übertragung nicht verifiziert
-URL:https://www.nba.com/game/0022600400
-END:VEVENT
-BEGIN:VEVENT
-UID:nba-2026-401@sportzentrale-2027
-DTSTAMP:20261210T115749Z
-LAST-MODIFIED:20261210T115749Z
-SEQUENCE:1
-DTSTART:20261220T203000Z
-SUMMARY:Raptors – Rockets
-STATUS:CONFIRMED
-CATEGORIES:Basketball,NBA Regular Season
-DESCRIPTION:NBA Regular Season\nBerlin: 20.12.2026 21:30 CET\nDE: Übertrag
- ung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragun
- g nicht verifiziert\nUS: Übertragung nicht verifiziert
-URL:https://www.nba.com/game/0022600401
-END:VEVENT
-BEGIN:VEVENT
-UID:nba-2026-402@sportzentrale-2027
-DTSTAMP:20261210T115749Z
-LAST-MODIFIED:20261210T115749Z
-SEQUENCE:1
-DTSTART:20261220T210000Z
-SUMMARY:Grizzlies – Suns
-STATUS:CONFIRMED
-CATEGORIES:Basketball,NBA Regular Season
-DESCRIPTION:NBA Regular Season\nBerlin: 20.12.2026 22:00 CET\nDE: Übertrag
- ung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragun
- g nicht verifiziert\nUS: Übertragung nicht verifiziert
-URL:https://www.nba.com/game/0022600402
-END:VEVENT
-BEGIN:VEVENT
-UID:nba-2026-403@sportzentrale-2027
-DTSTAMP:20261210T115749Z
-LAST-MODIFIED:20261210T115749Z
-SEQUENCE:1
-DTSTART:20261220T230000Z
-SUMMARY:Cavaliers – Jazz
-STATUS:CONFIRMED
-CATEGORIES:Basketball,NBA Regular Season
-DESCRIPTION:NBA Regular Season\nBerlin: 21.12.2026 00:00 CET\nDE: Übertrag
- ung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragun
- g nicht verifiziert\nUS: Übertragung nicht verifiziert
-URL:https://www.nba.com/game/0022600403
-END:VEVENT
-BEGIN:VEVENT
-UID:nba-2026-404@sportzentrale-2027
-DTSTAMP:20261210T115749Z
-LAST-MODIFIED:20261210T115749Z
-SEQUENCE:1
-DTSTART:20261220T230000Z
-SUMMARY:Heat – Kings
-STATUS:CONFIRMED
-CATEGORIES:Basketball,NBA Regular Season
-DESCRIPTION:NBA Regular Season\nBerlin: 21.12.2026 00:00 CET\nDE: Übertrag
- ung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragun
- g nicht verifiziert\nUS: Übertragung nicht verifiziert
-URL:https://www.nba.com/game/0022600404
-END:VEVENT
-BEGIN:VEVENT
-UID:nba-2026-405@sportzentrale-2027
-DTSTAMP:20261210T115749Z
-LAST-MODIFIED:20261210T115749Z
-SEQUENCE:1
-DTSTART:20261221T000000Z
-SUMMARY:Hawks – Thunder
-STATUS:CONFIRMED
-CATEGORIES:Basketball,NBA Regular Season
-DESCRIPTION:NBA Regular Season\nBerlin: 21.12.2026 01:00 CET\nDE: Übertrag
- ung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragun
- g nicht verifiziert\nUS: Übertragung nicht verifiziert
-URL:https://www.nba.com/game/0022600405
-END:VEVENT
-BEGIN:VEVENT
-UID:nba-2026-406@sportzentrale-2027
-DTSTAMP:20261210T115749Z
-LAST-MODIFIED:20261210T115749Z
-SEQUENCE:1
-DTSTART:20261221T000000Z
-SUMMARY:Pelicans – Spurs
-STATUS:CONFIRMED
-CATEGORIES:Basketball,NBA Regular Season
-DESCRIPTION:NBA Regular Season\nBerlin: 21.12.2026 01:00 CET\nDE: Übertrag
- ung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragun
- g nicht verifiziert\nUS: Übertragung nicht verifiziert
-URL:https://www.nba.com/game/0022600406
-END:VEVENT
-BEGIN:VEVENT
 UID:nba-2026-407@sportzentrale-2027
-DTSTAMP:20261210T115749Z
-LAST-MODIFIED:20261210T115749Z
-SEQUENCE:1
+DTSTAMP:20261210T121622Z
+LAST-MODIFIED:20261210T121622Z
+SEQUENCE:2
 DTSTART:20261221T010000Z
-SUMMARY:Celtics – Pistons
+SUMMARY:Boston – Detroit
 STATUS:CONFIRMED
 CATEGORIES:Basketball,NBA Regular Season
-DESCRIPTION:NBA Regular Season\nBerlin: 21.12.2026 02:00 CET\nDE: Übertrag
- ung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragun
- g nicht verifiziert\nUS: Übertragung nicht verifiziert
-URL:https://www.nba.com/game/0022600407
+DESCRIPTION:NBA Regular Season\nNBA-Saisonspielplan nach Spielnummer. Spät
+ ere Änderungen sind möglich.\nBerlin: 21.12.2026 02:00 CET\nDE: Übertra
+ gung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragu
+ ng nicht verifiziert\nUS: Übertragung nicht verifiziert
+URL:https://ak-static.cms.nba.com/wp-content/uploads/sites/46/2026/08/2026-
+ 27-NBA-Regular-Season-Schedule-By-Date.pdf
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-2026-408@sportzentrale-2027
-DTSTAMP:20261210T115749Z
-LAST-MODIFIED:20261210T115749Z
-SEQUENCE:1
+DTSTAMP:20261210T121622Z
+LAST-MODIFIED:20261210T121622Z
+SEQUENCE:2
 DTSTART:20261221T010000Z
-SUMMARY:Bucks – Warriors
+SUMMARY:Milwaukee – Golden State
 STATUS:CONFIRMED
 CATEGORIES:Basketball,NBA Regular Season
-DESCRIPTION:NBA Regular Season\nBerlin: 21.12.2026 02:00 CET\nDE: Übertrag
- ung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragun
- g nicht verifiziert\nUS: Übertragung nicht verifiziert
-URL:https://www.nba.com/game/0022600408
+DESCRIPTION:NBA Regular Season\nNBA-Saisonspielplan nach Spielnummer. Spät
+ ere Änderungen sind möglich.\nBerlin: 21.12.2026 02:00 CET\nDE: Übertra
+ gung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragu
+ ng nicht verifiziert\nUS: Übertragung nicht verifiziert
+URL:https://ak-static.cms.nba.com/wp-content/uploads/sites/46/2026/08/2026-
+ 27-NBA-Regular-Season-Schedule-By-Date.pdf
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-2026-409@sportzentrale-2027
-DTSTAMP:20261210T115749Z
-LAST-MODIFIED:20261210T115749Z
-SEQUENCE:1
+DTSTAMP:20261210T121622Z
+LAST-MODIFIED:20261210T121622Z
+SEQUENCE:2
 DTSTART:20261221T030000Z
-SUMMARY:Clippers – Pacers
+SUMMARY:LA Clippers – Indiana
 STATUS:CONFIRMED
 CATEGORIES:Basketball,NBA Regular Season
-DESCRIPTION:NBA Regular Season\nBerlin: 21.12.2026 04:00 CET\nDE: Übertrag
- ung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragun
- g nicht verifiziert\nUS: Übertragung nicht verifiziert
-URL:https://www.nba.com/game/0022600409
+DESCRIPTION:NBA Regular Season\nNBA-Saisonspielplan nach Spielnummer. Spät
+ ere Änderungen sind möglich.\nBerlin: 21.12.2026 04:00 CET\nDE: Übertra
+ gung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragu
+ ng nicht verifiziert\nUS: Übertragung nicht verifiziert
+URL:https://ak-static.cms.nba.com/wp-content/uploads/sites/46/2026/08/2026-
+ 27-NBA-Regular-Season-Schedule-By-Date.pdf
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-2026-410@sportzentrale-2027
-DTSTAMP:20261210T115749Z
-LAST-MODIFIED:20261210T115749Z
-SEQUENCE:1
+DTSTAMP:20261210T121622Z
+LAST-MODIFIED:20261210T121622Z
+SEQUENCE:2
 DTSTART:20261222T000000Z
-SUMMARY:Hornets – 76ers
+SUMMARY:Charlotte – Philadelphia
 STATUS:CONFIRMED
 CATEGORIES:Basketball,NBA Regular Season
-DESCRIPTION:NBA Regular Season\nBerlin: 22.12.2026 01:00 CET\nDE: Übertrag
- ung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragun
- g nicht verifiziert\nUS: Übertragung nicht verifiziert
-URL:https://www.nba.com/game/0022600410
+DESCRIPTION:NBA Regular Season\nNBA-Saisonspielplan nach Spielnummer. Spät
+ ere Änderungen sind möglich.\nBerlin: 22.12.2026 01:00 CET\nDE: Übertra
+ gung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragu
+ ng nicht verifiziert\nUS: Übertragung nicht verifiziert
+URL:https://ak-static.cms.nba.com/wp-content/uploads/sites/46/2026/08/2026-
+ 27-NBA-Regular-Season-Schedule-By-Date.pdf
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-2026-411@sportzentrale-2027
-DTSTAMP:20261210T115749Z
-LAST-MODIFIED:20261210T115749Z
-SEQUENCE:1
+DTSTAMP:20261210T121622Z
+LAST-MODIFIED:20261210T121622Z
+SEQUENCE:2
 DTSTART:20261222T000000Z
-SUMMARY:Cavaliers – Knicks
+SUMMARY:Cleveland – New York
 STATUS:CONFIRMED
 CATEGORIES:Basketball,NBA Regular Season
-DESCRIPTION:NBA Regular Season\nBerlin: 22.12.2026 01:00 CET\nDE: Übertrag
- ung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragun
- g nicht verifiziert\nUS: Peacock\, NBCSN
-URL:https://www.nba.com/game/0022600411
+DESCRIPTION:NBA Regular Season\nNBA-Saisonspielplan nach Spielnummer. Spät
+ ere Änderungen sind möglich.\nBerlin: 22.12.2026 01:00 CET\nDE: Übertra
+ gung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragu
+ ng nicht verifiziert\nUS: Peacock\, NBCSN
+URL:https://ak-static.cms.nba.com/wp-content/uploads/sites/46/2026/08/2026-
+ 27-NBA-Regular-Season-Schedule-By-Date.pdf
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-2026-412@sportzentrale-2027
-DTSTAMP:20261210T115749Z
-LAST-MODIFIED:20261210T115749Z
-SEQUENCE:1
+DTSTAMP:20261210T121622Z
+LAST-MODIFIED:20261210T121622Z
+SEQUENCE:2
 DTSTART:20261222T000000Z
-SUMMARY:Magic – Kings
+SUMMARY:Orlando – Sacramento
 STATUS:CONFIRMED
 CATEGORIES:Basketball,NBA Regular Season
-DESCRIPTION:NBA Regular Season\nBerlin: 22.12.2026 01:00 CET\nDE: Übertrag
- ung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragun
- g nicht verifiziert\nUS: Übertragung nicht verifiziert
-URL:https://www.nba.com/game/0022600412
+DESCRIPTION:NBA Regular Season\nNBA-Saisonspielplan nach Spielnummer. Spät
+ ere Änderungen sind möglich.\nBerlin: 22.12.2026 01:00 CET\nDE: Übertra
+ gung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragu
+ ng nicht verifiziert\nUS: Übertragung nicht verifiziert
+URL:https://ak-static.cms.nba.com/wp-content/uploads/sites/46/2026/08/2026-
+ 27-NBA-Regular-Season-Schedule-By-Date.pdf
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-2026-413@sportzentrale-2027
-DTSTAMP:20261210T115749Z
-LAST-MODIFIED:20261210T115749Z
-SEQUENCE:1
+DTSTAMP:20261210T121622Z
+LAST-MODIFIED:20261210T121622Z
+SEQUENCE:2
 DTSTART:20261222T003000Z
-SUMMARY:Nets – Trail Blazers
+SUMMARY:Brooklyn – Portland
 STATUS:CONFIRMED
 CATEGORIES:Basketball,NBA Regular Season
-DESCRIPTION:NBA Regular Season\nBerlin: 22.12.2026 01:30 CET\nDE: Übertrag
- ung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragun
- g nicht verifiziert\nUS: Übertragung nicht verifiziert
-URL:https://www.nba.com/game/0022600413
+DESCRIPTION:NBA Regular Season\nNBA-Saisonspielplan nach Spielnummer. Spät
+ ere Änderungen sind möglich.\nBerlin: 22.12.2026 01:30 CET\nDE: Übertra
+ gung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragu
+ ng nicht verifiziert\nUS: Übertragung nicht verifiziert
+URL:https://ak-static.cms.nba.com/wp-content/uploads/sites/46/2026/08/2026-
+ 27-NBA-Regular-Season-Schedule-By-Date.pdf
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-2026-414@sportzentrale-2027
-DTSTAMP:20261210T115749Z
-LAST-MODIFIED:20261210T115749Z
-SEQUENCE:1
+DTSTAMP:20261210T121622Z
+LAST-MODIFIED:20261210T121622Z
+SEQUENCE:2
 DTSTART:20261222T003000Z
-SUMMARY:Heat – Bulls
+SUMMARY:Miami – Chicago
 STATUS:CONFIRMED
 CATEGORIES:Basketball,NBA Regular Season
-DESCRIPTION:NBA Regular Season\nBerlin: 22.12.2026 01:30 CET\nDE: Übertrag
- ung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragun
- g nicht verifiziert\nUS: Übertragung nicht verifiziert
-URL:https://www.nba.com/game/0022600414
+DESCRIPTION:NBA Regular Season\nNBA-Saisonspielplan nach Spielnummer. Spät
+ ere Änderungen sind möglich.\nBerlin: 22.12.2026 01:30 CET\nDE: Übertra
+ gung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragu
+ ng nicht verifiziert\nUS: Übertragung nicht verifiziert
+URL:https://ak-static.cms.nba.com/wp-content/uploads/sites/46/2026/08/2026-
+ 27-NBA-Regular-Season-Schedule-By-Date.pdf
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-2026-415@sportzentrale-2027
-DTSTAMP:20261210T115749Z
-LAST-MODIFIED:20261210T115749Z
-SEQUENCE:1
+DTSTAMP:20261210T121622Z
+LAST-MODIFIED:20261210T121622Z
+SEQUENCE:2
 DTSTART:20261222T010000Z
-SUMMARY:Timberwolves – Suns
+SUMMARY:Minnesota – Phoenix
 STATUS:CONFIRMED
 CATEGORIES:Basketball,NBA Regular Season
-DESCRIPTION:NBA Regular Season\nBerlin: 22.12.2026 02:00 CET\nDE: Übertrag
- ung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragun
- g nicht verifiziert\nUS: Übertragung nicht verifiziert
-URL:https://www.nba.com/game/0022600415
+DESCRIPTION:NBA Regular Season\nNBA-Saisonspielplan nach Spielnummer. Spät
+ ere Änderungen sind möglich.\nBerlin: 22.12.2026 02:00 CET\nDE: Übertra
+ gung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragu
+ ng nicht verifiziert\nUS: Übertragung nicht verifiziert
+URL:https://ak-static.cms.nba.com/wp-content/uploads/sites/46/2026/08/2026-
+ 27-NBA-Regular-Season-Schedule-By-Date.pdf
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-2026-416@sportzentrale-2027
-DTSTAMP:20261210T115749Z
-LAST-MODIFIED:20261210T115749Z
-SEQUENCE:1
+DTSTAMP:20261210T121622Z
+LAST-MODIFIED:20261210T121622Z
+SEQUENCE:2
 DTSTART:20261222T010000Z
-SUMMARY:Pelicans – Grizzlies
+SUMMARY:New Orleans – Memphis
 STATUS:CONFIRMED
 CATEGORIES:Basketball,NBA Regular Season
-DESCRIPTION:NBA Regular Season\nBerlin: 22.12.2026 02:00 CET\nDE: Übertrag
- ung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragun
- g nicht verifiziert\nUS: Übertragung nicht verifiziert
-URL:https://www.nba.com/game/0022600416
+DESCRIPTION:NBA Regular Season\nNBA-Saisonspielplan nach Spielnummer. Spät
+ ere Änderungen sind möglich.\nBerlin: 22.12.2026 02:00 CET\nDE: Übertra
+ gung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragu
+ ng nicht verifiziert\nUS: Übertragung nicht verifiziert
+URL:https://ak-static.cms.nba.com/wp-content/uploads/sites/46/2026/08/2026-
+ 27-NBA-Regular-Season-Schedule-By-Date.pdf
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-2026-417@sportzentrale-2027
-DTSTAMP:20261210T115749Z
-LAST-MODIFIED:20261210T115749Z
-SEQUENCE:1
+DTSTAMP:20261210T121622Z
+LAST-MODIFIED:20261210T121622Z
+SEQUENCE:2
 DTSTART:20261222T010000Z
-SUMMARY:Spurs – Bucks
+SUMMARY:San Antonio – Milwaukee
 STATUS:CONFIRMED
 CATEGORIES:Basketball,NBA Regular Season
-DESCRIPTION:NBA Regular Season\nBerlin: 22.12.2026 02:00 CET\nDE: Übertrag
- ung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragun
- g nicht verifiziert\nUS: Übertragung nicht verifiziert
-URL:https://www.nba.com/game/0022600417
+DESCRIPTION:NBA Regular Season\nNBA-Saisonspielplan nach Spielnummer. Spät
+ ere Änderungen sind möglich.\nBerlin: 22.12.2026 02:00 CET\nDE: Übertra
+ gung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragu
+ ng nicht verifiziert\nUS: Übertragung nicht verifiziert
+URL:https://ak-static.cms.nba.com/wp-content/uploads/sites/46/2026/08/2026-
+ 27-NBA-Regular-Season-Schedule-By-Date.pdf
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-2026-418@sportzentrale-2027
-DTSTAMP:20261210T115749Z
-LAST-MODIFIED:20261210T115749Z
-SEQUENCE:1
+DTSTAMP:20261210T121622Z
+LAST-MODIFIED:20261210T121622Z
+SEQUENCE:2
 DTSTART:20261222T030000Z
-SUMMARY:Lakers – Pacers
+SUMMARY:LA Lakers – Indiana
 STATUS:CONFIRMED
 CATEGORIES:Basketball,NBA Regular Season
-DESCRIPTION:NBA Regular Season\nBerlin: 22.12.2026 04:00 CET\nDE: Übertrag
- ung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragun
- g nicht verifiziert\nUS: Übertragung nicht verifiziert
-URL:https://www.nba.com/game/0022600418
+DESCRIPTION:NBA Regular Season\nNBA-Saisonspielplan nach Spielnummer. Spät
+ ere Änderungen sind möglich.\nBerlin: 22.12.2026 04:00 CET\nDE: Übertra
+ gung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragu
+ ng nicht verifiziert\nUS: Übertragung nicht verifiziert
+URL:https://ak-static.cms.nba.com/wp-content/uploads/sites/46/2026/08/2026-
+ 27-NBA-Regular-Season-Schedule-By-Date.pdf
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-2026-419@sportzentrale-2027
-DTSTAMP:20261210T115749Z
-LAST-MODIFIED:20261210T115749Z
-SEQUENCE:1
+DTSTAMP:20261210T121622Z
+LAST-MODIFIED:20261210T121622Z
+SEQUENCE:2
 DTSTART:20261222T033000Z
-SUMMARY:Clippers – Nuggets
+SUMMARY:LA Clippers – Denver
 STATUS:CONFIRMED
 CATEGORIES:Basketball,NBA Regular Season
-DESCRIPTION:NBA Regular Season\nBerlin: 22.12.2026 04:30 CET\nDE: Übertrag
- ung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragun
- g nicht verifiziert\nUS: Übertragung nicht verifiziert
-URL:https://www.nba.com/game/0022600419
+DESCRIPTION:NBA Regular Season\nNBA-Saisonspielplan nach Spielnummer. Spät
+ ere Änderungen sind möglich.\nBerlin: 22.12.2026 04:30 CET\nDE: Übertra
+ gung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragu
+ ng nicht verifiziert\nUS: Übertragung nicht verifiziert
+URL:https://ak-static.cms.nba.com/wp-content/uploads/sites/46/2026/08/2026-
+ 27-NBA-Regular-Season-Schedule-By-Date.pdf
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-2026-420@sportzentrale-2027
-DTSTAMP:20261210T115749Z
-LAST-MODIFIED:20261210T115749Z
-SEQUENCE:1
+DTSTAMP:20261210T121622Z
+LAST-MODIFIED:20261210T121622Z
+SEQUENCE:2
 DTSTART:20261223T000000Z
-SUMMARY:Wizards – Raptors
+SUMMARY:Washington – Toronto
 STATUS:CONFIRMED
 CATEGORIES:Basketball,NBA Regular Season
-DESCRIPTION:NBA Regular Season\nBerlin: 23.12.2026 01:00 CET\nDE: Übertrag
- ung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragun
- g nicht verifiziert\nUS: Übertragung nicht verifiziert
-URL:https://www.nba.com/game/0022600420
+DESCRIPTION:NBA Regular Season\nNBA-Saisonspielplan nach Spielnummer. Spät
+ ere Änderungen sind möglich.\nBerlin: 23.12.2026 01:00 CET\nDE: Übertra
+ gung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragu
+ ng nicht verifiziert\nUS: Übertragung nicht verifiziert
+URL:https://ak-static.cms.nba.com/wp-content/uploads/sites/46/2026/08/2026-
+ 27-NBA-Regular-Season-Schedule-By-Date.pdf
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-2026-421@sportzentrale-2027
-DTSTAMP:20261210T115749Z
-LAST-MODIFIED:20261210T115749Z
-SEQUENCE:1
+DTSTAMP:20261210T121622Z
+LAST-MODIFIED:20261210T121622Z
+SEQUENCE:2
 DTSTART:20261223T010000Z
-SUMMARY:Thunder – Pistons
+SUMMARY:Oklahoma City – Detroit
 STATUS:CONFIRMED
 CATEGORIES:Basketball,NBA Regular Season
-DESCRIPTION:NBA Regular Season\nBerlin: 23.12.2026 02:00 CET\nDE: Übertrag
- ung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragun
- g nicht verifiziert\nUS: NBC\, Peacock
-URL:https://www.nba.com/game/0022600421
+DESCRIPTION:NBA Regular Season\nNBA-Saisonspielplan nach Spielnummer. Spät
+ ere Änderungen sind möglich.\nBerlin: 23.12.2026 02:00 CET\nDE: Übertra
+ gung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragu
+ ng nicht verifiziert\nUS: NBC\, Peacock
+URL:https://ak-static.cms.nba.com/wp-content/uploads/sites/46/2026/08/2026-
+ 27-NBA-Regular-Season-Schedule-By-Date.pdf
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-2026-422@sportzentrale-2027
-DTSTAMP:20261210T115749Z
-LAST-MODIFIED:20261210T115749Z
-SEQUENCE:1
+DTSTAMP:20261210T121622Z
+LAST-MODIFIED:20261210T121622Z
+SEQUENCE:2
 DTSTART:20261223T033000Z
-SUMMARY:Warriors – Mavericks
+SUMMARY:Golden State – Dallas
 STATUS:CONFIRMED
 CATEGORIES:Basketball,NBA Regular Season
-DESCRIPTION:NBA Regular Season\nBerlin: 23.12.2026 04:30 CET\nDE: Übertrag
- ung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragun
- g nicht verifiziert\nUS: NBC\, Peacock
-URL:https://www.nba.com/game/0022600422
+DESCRIPTION:NBA Regular Season\nNBA-Saisonspielplan nach Spielnummer. Spät
+ ere Änderungen sind möglich.\nBerlin: 23.12.2026 04:30 CET\nDE: Übertra
+ gung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragu
+ ng nicht verifiziert\nUS: NBC\, Peacock
+URL:https://ak-static.cms.nba.com/wp-content/uploads/sites/46/2026/08/2026-
+ 27-NBA-Regular-Season-Schedule-By-Date.pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-2026-423@sportzentrale-2027
+DTSTAMP:20261210T121622Z
+LAST-MODIFIED:20261210T121622Z
+SEQUENCE:2
+DTSTART:20261224T000000Z
+SUMMARY:Atlanta – Detroit
+STATUS:CONFIRMED
+CATEGORIES:Basketball,NBA Regular Season
+DESCRIPTION:NBA Regular Season\nNBA-Saisonspielplan nach Spielnummer. Spät
+ ere Änderungen sind möglich.\nBerlin: 24.12.2026 01:00 CET\nDE: Übertra
+ gung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragu
+ ng nicht verifiziert\nUS: Übertragung nicht verifiziert
+URL:https://ak-static.cms.nba.com/wp-content/uploads/sites/46/2026/08/2026-
+ 27-NBA-Regular-Season-Schedule-By-Date.pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-2026-424@sportzentrale-2027
+DTSTAMP:20261210T121622Z
+LAST-MODIFIED:20261210T121622Z
+SEQUENCE:2
+DTSTART:20261224T000000Z
+SUMMARY:Orlando – Charlotte
+STATUS:CONFIRMED
+CATEGORIES:Basketball,NBA Regular Season
+DESCRIPTION:NBA Regular Season\nNBA-Saisonspielplan nach Spielnummer. Spät
+ ere Änderungen sind möglich.\nBerlin: 24.12.2026 01:00 CET\nDE: Übertra
+ gung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragu
+ ng nicht verifiziert\nUS: Übertragung nicht verifiziert
+URL:https://ak-static.cms.nba.com/wp-content/uploads/sites/46/2026/08/2026-
+ 27-NBA-Regular-Season-Schedule-By-Date.pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-2026-425@sportzentrale-2027
+DTSTAMP:20261210T121622Z
+LAST-MODIFIED:20261210T121622Z
+SEQUENCE:2
+DTSTART:20261224T000000Z
+SUMMARY:Washington – Cleveland
+STATUS:CONFIRMED
+CATEGORIES:Basketball,NBA Regular Season
+DESCRIPTION:NBA Regular Season\nNBA-Saisonspielplan nach Spielnummer. Spät
+ ere Änderungen sind möglich.\nBerlin: 24.12.2026 01:00 CET\nDE: Übertra
+ gung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragu
+ ng nicht verifiziert\nUS: Übertragung nicht verifiziert
+URL:https://ak-static.cms.nba.com/wp-content/uploads/sites/46/2026/08/2026-
+ 27-NBA-Regular-Season-Schedule-By-Date.pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-2026-426@sportzentrale-2027
+DTSTAMP:20261210T121622Z
+LAST-MODIFIED:20261210T121622Z
+SEQUENCE:2
+DTSTART:20261224T003000Z
+SUMMARY:Boston – Portland
+STATUS:CONFIRMED
+CATEGORIES:Basketball,NBA Regular Season
+DESCRIPTION:NBA Regular Season\nNBA-Saisonspielplan nach Spielnummer. Spät
+ ere Änderungen sind möglich.\nBerlin: 24.12.2026 01:30 CET\nDE: Übertra
+ gung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragu
+ ng nicht verifiziert\nUS: Übertragung nicht verifiziert
+URL:https://ak-static.cms.nba.com/wp-content/uploads/sites/46/2026/08/2026-
+ 27-NBA-Regular-Season-Schedule-By-Date.pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-2026-427@sportzentrale-2027
+DTSTAMP:20261210T121622Z
+LAST-MODIFIED:20261210T121622Z
+SEQUENCE:2
+DTSTART:20261224T003000Z
+SUMMARY:Brooklyn – San Antonio
+STATUS:CONFIRMED
+CATEGORIES:Basketball,NBA Regular Season
+DESCRIPTION:NBA Regular Season\nNBA-Saisonspielplan nach Spielnummer. Spät
+ ere Änderungen sind möglich.\nBerlin: 24.12.2026 01:30 CET\nDE: Übertra
+ gung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragu
+ ng nicht verifiziert\nUS: Übertragung nicht verifiziert
+URL:https://ak-static.cms.nba.com/wp-content/uploads/sites/46/2026/08/2026-
+ 27-NBA-Regular-Season-Schedule-By-Date.pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-2026-428@sportzentrale-2027
+DTSTAMP:20261210T121622Z
+LAST-MODIFIED:20261210T121622Z
+SEQUENCE:2
+DTSTART:20261224T003000Z
+SUMMARY:Miami – Chicago
+STATUS:CONFIRMED
+CATEGORIES:Basketball,NBA Regular Season
+DESCRIPTION:NBA Regular Season\nNBA-Saisonspielplan nach Spielnummer. Spät
+ ere Änderungen sind möglich.\nBerlin: 24.12.2026 01:30 CET\nDE: Übertra
+ gung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragu
+ ng nicht verifiziert\nUS: Übertragung nicht verifiziert
+URL:https://ak-static.cms.nba.com/wp-content/uploads/sites/46/2026/08/2026-
+ 27-NBA-Regular-Season-Schedule-By-Date.pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-2026-429@sportzentrale-2027
+DTSTAMP:20261210T121622Z
+LAST-MODIFIED:20261210T121622Z
+SEQUENCE:2
+DTSTART:20261224T003000Z
+SUMMARY:New York – Utah
+STATUS:CONFIRMED
+CATEGORIES:Basketball,NBA Regular Season
+DESCRIPTION:NBA Regular Season\nNBA-Saisonspielplan nach Spielnummer. Spät
+ ere Änderungen sind möglich.\nBerlin: 24.12.2026 01:30 CET\nDE: Übertra
+ gung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragu
+ ng nicht verifiziert\nUS: Übertragung nicht verifiziert
+URL:https://ak-static.cms.nba.com/wp-content/uploads/sites/46/2026/08/2026-
+ 27-NBA-Regular-Season-Schedule-By-Date.pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-2026-430@sportzentrale-2027
+DTSTAMP:20261210T121622Z
+LAST-MODIFIED:20261210T121622Z
+SEQUENCE:2
+DTSTART:20261224T003000Z
+SUMMARY:Philadelphia – Houston
+STATUS:CONFIRMED
+CATEGORIES:Basketball,NBA Regular Season
+DESCRIPTION:NBA Regular Season\nNBA-Saisonspielplan nach Spielnummer. Spät
+ ere Änderungen sind möglich.\nBerlin: 24.12.2026 01:30 CET\nDE: Übertra
+ gung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragu
+ ng nicht verifiziert\nUS: Prime Video
+URL:https://ak-static.cms.nba.com/wp-content/uploads/sites/46/2026/08/2026-
+ 27-NBA-Regular-Season-Schedule-By-Date.pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-2026-431@sportzentrale-2027
+DTSTAMP:20261210T121622Z
+LAST-MODIFIED:20261210T121622Z
+SEQUENCE:2
+DTSTART:20261224T010000Z
+SUMMARY:Memphis – Toronto
+STATUS:CONFIRMED
+CATEGORIES:Basketball,NBA Regular Season
+DESCRIPTION:NBA Regular Season\nNBA-Saisonspielplan nach Spielnummer. Spät
+ ere Änderungen sind möglich.\nBerlin: 24.12.2026 02:00 CET\nDE: Übertra
+ gung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragu
+ ng nicht verifiziert\nUS: Übertragung nicht verifiziert
+URL:https://ak-static.cms.nba.com/wp-content/uploads/sites/46/2026/08/2026-
+ 27-NBA-Regular-Season-Schedule-By-Date.pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-2026-432@sportzentrale-2027
+DTSTAMP:20261210T121622Z
+LAST-MODIFIED:20261210T121622Z
+SEQUENCE:2
+DTSTART:20261224T010000Z
+SUMMARY:Milwaukee – Minnesota
+STATUS:CONFIRMED
+CATEGORIES:Basketball,NBA Regular Season
+DESCRIPTION:NBA Regular Season\nNBA-Saisonspielplan nach Spielnummer. Spät
+ ere Änderungen sind möglich.\nBerlin: 24.12.2026 02:00 CET\nDE: Übertra
+ gung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragu
+ ng nicht verifiziert\nUS: Übertragung nicht verifiziert
+URL:https://ak-static.cms.nba.com/wp-content/uploads/sites/46/2026/08/2026-
+ 27-NBA-Regular-Season-Schedule-By-Date.pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-2026-433@sportzentrale-2027
+DTSTAMP:20261210T121622Z
+LAST-MODIFIED:20261210T121622Z
+SEQUENCE:2
+DTSTART:20261224T010000Z
+SUMMARY:New Orleans – Oklahoma City
+STATUS:CONFIRMED
+CATEGORIES:Basketball,NBA Regular Season
+DESCRIPTION:NBA Regular Season\nNBA-Saisonspielplan nach Spielnummer. Spät
+ ere Änderungen sind möglich.\nBerlin: 24.12.2026 02:00 CET\nDE: Übertra
+ gung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragu
+ ng nicht verifiziert\nUS: Übertragung nicht verifiziert
+URL:https://ak-static.cms.nba.com/wp-content/uploads/sites/46/2026/08/2026-
+ 27-NBA-Regular-Season-Schedule-By-Date.pdf
 END:VEVENT
 BEGIN:VEVENT
 UID:tff-376884@sportzentrale-2027
@@ -2213,214 +2569,68 @@ URL:https://www.tff.org/Default.aspx?macId=376884&pageId=29
 LOCATION:RAMS Park\, İstanbul
 END:VEVENT
 BEGIN:VEVENT
-UID:nba-2026-423@sportzentrale-2027
-DTSTAMP:20261210T115749Z
-LAST-MODIFIED:20261210T115749Z
-SEQUENCE:1
-DTSTART:20261224T000000Z
-SUMMARY:Hawks – Pistons
-STATUS:CONFIRMED
-CATEGORIES:Basketball,NBA Regular Season
-DESCRIPTION:NBA Regular Season\nBerlin: 24.12.2026 01:00 CET\nDE: Übertrag
- ung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragun
- g nicht verifiziert\nUS: Übertragung nicht verifiziert
-URL:https://www.nba.com/game/0022600423
-END:VEVENT
-BEGIN:VEVENT
-UID:nba-2026-424@sportzentrale-2027
-DTSTAMP:20261210T115749Z
-LAST-MODIFIED:20261210T115749Z
-SEQUENCE:1
-DTSTART:20261224T000000Z
-SUMMARY:Magic – Hornets
-STATUS:CONFIRMED
-CATEGORIES:Basketball,NBA Regular Season
-DESCRIPTION:NBA Regular Season\nBerlin: 24.12.2026 01:00 CET\nDE: Übertrag
- ung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragun
- g nicht verifiziert\nUS: Übertragung nicht verifiziert
-URL:https://www.nba.com/game/0022600424
-END:VEVENT
-BEGIN:VEVENT
-UID:nba-2026-425@sportzentrale-2027
-DTSTAMP:20261210T115749Z
-LAST-MODIFIED:20261210T115749Z
-SEQUENCE:1
-DTSTART:20261224T000000Z
-SUMMARY:Wizards – Cavaliers
-STATUS:CONFIRMED
-CATEGORIES:Basketball,NBA Regular Season
-DESCRIPTION:NBA Regular Season\nBerlin: 24.12.2026 01:00 CET\nDE: Übertrag
- ung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragun
- g nicht verifiziert\nUS: Übertragung nicht verifiziert
-URL:https://www.nba.com/game/0022600425
-END:VEVENT
-BEGIN:VEVENT
-UID:nba-2026-426@sportzentrale-2027
-DTSTAMP:20261210T115749Z
-LAST-MODIFIED:20261210T115749Z
-SEQUENCE:1
-DTSTART:20261224T003000Z
-SUMMARY:Celtics – Trail Blazers
-STATUS:CONFIRMED
-CATEGORIES:Basketball,NBA Regular Season
-DESCRIPTION:NBA Regular Season\nBerlin: 24.12.2026 01:30 CET\nDE: Übertrag
- ung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragun
- g nicht verifiziert\nUS: Übertragung nicht verifiziert
-URL:https://www.nba.com/game/0022600426
-END:VEVENT
-BEGIN:VEVENT
-UID:nba-2026-427@sportzentrale-2027
-DTSTAMP:20261210T115749Z
-LAST-MODIFIED:20261210T115749Z
-SEQUENCE:1
-DTSTART:20261224T003000Z
-SUMMARY:Nets – Spurs
-STATUS:CONFIRMED
-CATEGORIES:Basketball,NBA Regular Season
-DESCRIPTION:NBA Regular Season\nBerlin: 24.12.2026 01:30 CET\nDE: Übertrag
- ung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragun
- g nicht verifiziert\nUS: Übertragung nicht verifiziert
-URL:https://www.nba.com/game/0022600427
-END:VEVENT
-BEGIN:VEVENT
-UID:nba-2026-428@sportzentrale-2027
-DTSTAMP:20261210T115749Z
-LAST-MODIFIED:20261210T115749Z
-SEQUENCE:1
-DTSTART:20261224T003000Z
-SUMMARY:Heat – Bulls
-STATUS:CONFIRMED
-CATEGORIES:Basketball,NBA Regular Season
-DESCRIPTION:NBA Regular Season\nBerlin: 24.12.2026 01:30 CET\nDE: Übertrag
- ung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragun
- g nicht verifiziert\nUS: Übertragung nicht verifiziert
-URL:https://www.nba.com/game/0022600428
-END:VEVENT
-BEGIN:VEVENT
-UID:nba-2026-429@sportzentrale-2027
-DTSTAMP:20261210T115749Z
-LAST-MODIFIED:20261210T115749Z
-SEQUENCE:1
-DTSTART:20261224T003000Z
-SUMMARY:Knicks – Jazz
-STATUS:CONFIRMED
-CATEGORIES:Basketball,NBA Regular Season
-DESCRIPTION:NBA Regular Season\nBerlin: 24.12.2026 01:30 CET\nDE: Übertrag
- ung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragun
- g nicht verifiziert\nUS: Übertragung nicht verifiziert
-URL:https://www.nba.com/game/0022600429
-END:VEVENT
-BEGIN:VEVENT
-UID:nba-2026-430@sportzentrale-2027
-DTSTAMP:20261210T115749Z
-LAST-MODIFIED:20261210T115749Z
-SEQUENCE:1
-DTSTART:20261224T003000Z
-SUMMARY:76ers – Rockets
-STATUS:CONFIRMED
-CATEGORIES:Basketball,NBA Regular Season
-DESCRIPTION:NBA Regular Season\nBerlin: 24.12.2026 01:30 CET\nDE: Übertrag
- ung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragun
- g nicht verifiziert\nUS: Prime Video
-URL:https://www.nba.com/game/0022600430
-END:VEVENT
-BEGIN:VEVENT
-UID:nba-2026-431@sportzentrale-2027
-DTSTAMP:20261210T115749Z
-LAST-MODIFIED:20261210T115749Z
-SEQUENCE:1
-DTSTART:20261224T010000Z
-SUMMARY:Grizzlies – Raptors
-STATUS:CONFIRMED
-CATEGORIES:Basketball,NBA Regular Season
-DESCRIPTION:NBA Regular Season\nBerlin: 24.12.2026 02:00 CET\nDE: Übertrag
- ung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragun
- g nicht verifiziert\nUS: Übertragung nicht verifiziert
-URL:https://www.nba.com/game/0022600431
-END:VEVENT
-BEGIN:VEVENT
-UID:nba-2026-432@sportzentrale-2027
-DTSTAMP:20261210T115749Z
-LAST-MODIFIED:20261210T115749Z
-SEQUENCE:1
-DTSTART:20261224T010000Z
-SUMMARY:Bucks – Timberwolves
-STATUS:CONFIRMED
-CATEGORIES:Basketball,NBA Regular Season
-DESCRIPTION:NBA Regular Season\nBerlin: 24.12.2026 02:00 CET\nDE: Übertrag
- ung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragun
- g nicht verifiziert\nUS: Übertragung nicht verifiziert
-URL:https://www.nba.com/game/0022600432
-END:VEVENT
-BEGIN:VEVENT
-UID:nba-2026-433@sportzentrale-2027
-DTSTAMP:20261210T115749Z
-LAST-MODIFIED:20261210T115749Z
-SEQUENCE:1
-DTSTART:20261224T010000Z
-SUMMARY:Pelicans – Thunder
-STATUS:CONFIRMED
-CATEGORIES:Basketball,NBA Regular Season
-DESCRIPTION:NBA Regular Season\nBerlin: 24.12.2026 02:00 CET\nDE: Übertrag
- ung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragun
- g nicht verifiziert\nUS: Übertragung nicht verifiziert
-URL:https://www.nba.com/game/0022600433
-END:VEVENT
-BEGIN:VEVENT
 UID:nba-2026-434@sportzentrale-2027
-DTSTAMP:20261210T115749Z
-LAST-MODIFIED:20261210T115749Z
-SEQUENCE:1
+DTSTAMP:20261210T121622Z
+LAST-MODIFIED:20261210T121622Z
+SEQUENCE:2
 DTSTART:20261224T020000Z
-SUMMARY:Suns – Pacers
+SUMMARY:Phoenix – Indiana
 STATUS:CONFIRMED
 CATEGORIES:Basketball,NBA Regular Season
-DESCRIPTION:NBA Regular Season\nBerlin: 24.12.2026 03:00 CET\nDE: Übertrag
- ung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragun
- g nicht verifiziert\nUS: Übertragung nicht verifiziert
-URL:https://www.nba.com/game/0022600434
+DESCRIPTION:NBA Regular Season\nNBA-Saisonspielplan nach Spielnummer. Spät
+ ere Änderungen sind möglich.\nBerlin: 24.12.2026 03:00 CET\nDE: Übertra
+ gung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragu
+ ng nicht verifiziert\nUS: Übertragung nicht verifiziert
+URL:https://ak-static.cms.nba.com/wp-content/uploads/sites/46/2026/08/2026-
+ 27-NBA-Regular-Season-Schedule-By-Date.pdf
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-2026-435@sportzentrale-2027
-DTSTAMP:20261210T115749Z
-LAST-MODIFIED:20261210T115749Z
-SEQUENCE:1
+DTSTAMP:20261210T121622Z
+LAST-MODIFIED:20261210T121622Z
+SEQUENCE:2
 DTSTART:20261224T030000Z
-SUMMARY:Lakers – Nuggets
+SUMMARY:LA Lakers – Denver
 STATUS:CONFIRMED
 CATEGORIES:Basketball,NBA Regular Season
-DESCRIPTION:NBA Regular Season\nBerlin: 24.12.2026 04:00 CET\nDE: Übertrag
- ung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragun
- g nicht verifiziert\nUS: Prime Video
-URL:https://www.nba.com/game/0022600435
+DESCRIPTION:NBA Regular Season\nNBA-Saisonspielplan nach Spielnummer. Spät
+ ere Änderungen sind möglich.\nBerlin: 24.12.2026 04:00 CET\nDE: Übertra
+ gung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragu
+ ng nicht verifiziert\nUS: Prime Video
+URL:https://ak-static.cms.nba.com/wp-content/uploads/sites/46/2026/08/2026-
+ 27-NBA-Regular-Season-Schedule-By-Date.pdf
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-2026-436@sportzentrale-2027
-DTSTAMP:20261210T115749Z
-LAST-MODIFIED:20261210T115749Z
-SEQUENCE:1
+DTSTAMP:20261210T121622Z
+LAST-MODIFIED:20261210T121622Z
+SEQUENCE:2
 DTSTART:20261224T030000Z
-SUMMARY:Kings – Mavericks
+SUMMARY:Sacramento – Dallas
 STATUS:CONFIRMED
 CATEGORIES:Basketball,NBA Regular Season
-DESCRIPTION:NBA Regular Season\nBerlin: 24.12.2026 04:00 CET\nDE: Übertrag
- ung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragun
- g nicht verifiziert\nUS: Übertragung nicht verifiziert
-URL:https://www.nba.com/game/0022600436
+DESCRIPTION:NBA Regular Season\nNBA-Saisonspielplan nach Spielnummer. Spät
+ ere Änderungen sind möglich.\nBerlin: 24.12.2026 04:00 CET\nDE: Übertra
+ gung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragu
+ ng nicht verifiziert\nUS: Übertragung nicht verifiziert
+URL:https://ak-static.cms.nba.com/wp-content/uploads/sites/46/2026/08/2026-
+ 27-NBA-Regular-Season-Schedule-By-Date.pdf
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-2026-437@sportzentrale-2027
-DTSTAMP:20261210T115749Z
-LAST-MODIFIED:20261210T115749Z
-SEQUENCE:1
+DTSTAMP:20261210T121622Z
+LAST-MODIFIED:20261210T121622Z
+SEQUENCE:2
 DTSTART:20261224T033000Z
-SUMMARY:Clippers – Warriors
+SUMMARY:LA Clippers – Golden State
 STATUS:CONFIRMED
 CATEGORIES:Basketball,NBA Regular Season
-DESCRIPTION:NBA Regular Season\nBerlin: 24.12.2026 04:30 CET\nDE: Übertrag
- ung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragun
- g nicht verifiziert\nUS: Übertragung nicht verifiziert
-URL:https://www.nba.com/game/0022600437
+DESCRIPTION:NBA Regular Season\nNBA-Saisonspielplan nach Spielnummer. Spät
+ ere Änderungen sind möglich.\nBerlin: 24.12.2026 04:30 CET\nDE: Übertra
+ gung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragu
+ ng nicht verifiziert\nUS: Übertragung nicht verifiziert
+URL:https://ak-static.cms.nba.com/wp-content/uploads/sites/46/2026/08/2026-
+ 27-NBA-Regular-Season-Schedule-By-Date.pdf
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-2026-10@sportzentrale-2027
@@ -5709,6 +5919,23 @@ URL:https://www.ufc.com/event/ufc-fight-night-january-16-2027
 LOCATION:American Airlines Center Dallas \, TX United States
 END:VEVENT
 BEGIN:VEVENT
+UID:ufc-fight-night-january-16-2027-chidi-njokuani-ignacio-bahamondes@sport
+ zentrale-2027
+DTSTAMP:20261210T121622Z
+LAST-MODIFIED:20261210T121622Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270117
+SUMMARY:Chidi Njokuani – Ignacio Bahamondes
+STATUS:TENTATIVE
+CATEGORIES:MMA,UFC
+DESCRIPTION:UFC\nKampftag nach deutscher Zeit. Individuelle Startzeit offen
+ .\nGanztägige Anzeige · Uhrzeit offen\nDE: Übertragung nicht verifizier
+ t\nTR: Übertragung nicht verifiziert\nGB: Übertragung nicht verifiziert\
+ nUS: Übertragung nicht verifiziert
+URL:https://www.ufc.com/event/ufc-fight-night-january-16-2027
+LOCATION:American Airlines Center Dallas \, TX United States
+END:VEVENT
+BEGIN:VEVENT
 UID:ufc-fight-night-january-16-2027-chris-curtis-geoff-neal@sportzentrale-2
  027
 DTSTAMP:20261210T115247Z
@@ -5777,6 +6004,23 @@ URL:https://www.ufc.com/event/ufc-fight-night-january-16-2027
 LOCATION:American Airlines Center Dallas \, TX United States
 END:VEVENT
 BEGIN:VEVENT
+UID:ufc-fight-night-january-16-2027-gilbert-urbina-robert-valentin-frey@spo
+ rtzentrale-2027
+DTSTAMP:20261210T121622Z
+LAST-MODIFIED:20261210T121622Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270117
+SUMMARY:Gilbert Urbina – Robert Valentin
+STATUS:TENTATIVE
+CATEGORIES:MMA,UFC
+DESCRIPTION:UFC\nKampftag nach deutscher Zeit. Individuelle Startzeit offen
+ .\nGanztägige Anzeige · Uhrzeit offen\nDE: Übertragung nicht verifizier
+ t\nTR: Übertragung nicht verifiziert\nGB: Übertragung nicht verifiziert\
+ nUS: Übertragung nicht verifiziert
+URL:https://www.ufc.com/event/ufc-fight-night-january-16-2027
+LOCATION:American Airlines Center Dallas \, TX United States
+END:VEVENT
+BEGIN:VEVENT
 UID:ufc-fight-night-january-16-2027-gokhan-saricam-steven-asplund@sportzent
  rale-2027
 DTSTAMP:20261210T115247Z
@@ -5801,6 +6045,23 @@ LAST-MODIFIED:20261210T115247Z
 SEQUENCE:1
 DTSTART;VALUE=DATE:20270117
 SUMMARY:John Garza – Toshiomi Kazama
+STATUS:TENTATIVE
+CATEGORIES:MMA,UFC
+DESCRIPTION:UFC\nKampftag nach deutscher Zeit. Individuelle Startzeit offen
+ .\nGanztägige Anzeige · Uhrzeit offen\nDE: Übertragung nicht verifizier
+ t\nTR: Übertragung nicht verifiziert\nGB: Übertragung nicht verifiziert\
+ nUS: Übertragung nicht verifiziert
+URL:https://www.ufc.com/event/ufc-fight-night-january-16-2027
+LOCATION:American Airlines Center Dallas \, TX United States
+END:VEVENT
+BEGIN:VEVENT
+UID:ufc-fight-night-january-16-2027-karolina-kowalkiewicz-sam-hughes@sportz
+ entrale-2027
+DTSTAMP:20261210T121622Z
+LAST-MODIFIED:20261210T121622Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270117
+SUMMARY:Sam Hughes – Karolina Kowalkiewicz
 STATUS:TENTATIVE
 CATEGORIES:MMA,UFC
 DESCRIPTION:UFC\nKampftag nach deutscher Zeit. Individuelle Startzeit offen
@@ -18238,9 +18499,9 @@ URL:https://editorial.uefa.com/resources/02ac-223fc7bd54f3-1a91ca1b4057-100
 END:VEVENT
 BEGIN:VEVENT
 UID:eq28-I-Türkiye-Slovakia@sportzentrale-2027
-DTSTAMP:20261210T115749Z
-LAST-MODIFIED:20261210T115749Z
-SEQUENCE:0
+DTSTAMP:20261210T121622Z
+LAST-MODIFIED:20261210T121622Z
+SEQUENCE:1
 DTSTART:20270326T170000Z
 SUMMARY:★ Türkiye – Slovakia
 STATUS:CONFIRMED
@@ -19018,9 +19279,9 @@ URL:https://editorial.uefa.com/resources/02ac-223fc7bd54f3-1a91ca1b4057-100
 END:VEVENT
 BEGIN:VEVENT
 UID:eq28-I-San_Marino-Türkiye@sportzentrale-2027
-DTSTAMP:20261210T115749Z
-LAST-MODIFIED:20261210T115749Z
-SEQUENCE:0
+DTSTAMP:20261210T121622Z
+LAST-MODIFIED:20261210T121622Z
+SEQUENCE:1
 DTSTART:20270329T184500Z
 SUMMARY:★ San Marino – Türkiye
 STATUS:CONFIRMED
@@ -25311,9 +25572,9 @@ URL:https://editorial.uefa.com/resources/02ac-223fc7bd54f3-1a91ca1b4057-100
 END:VEVENT
 BEGIN:VEVENT
 UID:eq28-I-Türkiye-Azerbaijan@sportzentrale-2027
-DTSTAMP:20261210T115749Z
-LAST-MODIFIED:20261210T115749Z
-SEQUENCE:0
+DTSTAMP:20261210T121622Z
+LAST-MODIFIED:20261210T121622Z
+SEQUENCE:1
 DTSTART:20270615T184500Z
 SUMMARY:★ Türkiye – Azerbaijan
 STATUS:CONFIRMED
@@ -31629,9 +31890,9 @@ URL:https://editorial.uefa.com/resources/02ac-223fc7bd54f3-1a91ca1b4057-100
 END:VEVENT
 BEGIN:VEVENT
 UID:eq28-I-Türkiye-QF4-DFT_BEL/GER@sportzentrale-2027
-DTSTAMP:20261210T115749Z
-LAST-MODIFIED:20261210T115749Z
-SEQUENCE:0
+DTSTAMP:20261210T121622Z
+LAST-MODIFIED:20261210T121622Z
+SEQUENCE:1
 DTSTART:20270925T184500Z
 SUMMARY:★ Türkiye – QF4-DFT BEL/GER
 STATUS:CONFIRMED
@@ -31966,9 +32227,9 @@ URL:https://editorial.uefa.com/resources/02ac-223fc7bd54f3-1a91ca1b4057-100
 END:VEVENT
 BEGIN:VEVENT
 UID:eq28-I-Azerbaijan-Türkiye@sportzentrale-2027
-DTSTAMP:20261210T115749Z
-LAST-MODIFIED:20261210T115749Z
-SEQUENCE:0
+DTSTAMP:20261210T121622Z
+LAST-MODIFIED:20261210T121622Z
+SEQUENCE:1
 DTSTART:20270928T160000Z
 SUMMARY:★ Azerbaijan – Türkiye
 STATUS:CONFIRMED
@@ -32994,9 +33255,9 @@ URL:https://editorial.uefa.com/resources/02ac-223fc7bd54f3-1a91ca1b4057-100
 END:VEVENT
 BEGIN:VEVENT
 UID:eq28-I-QF4-DFT_BEL/GER-Türkiye@sportzentrale-2027
-DTSTAMP:20261210T115749Z
-LAST-MODIFIED:20261210T115749Z
-SEQUENCE:0
+DTSTAMP:20261210T121622Z
+LAST-MODIFIED:20261210T121622Z
+SEQUENCE:1
 DTSTART:20271005T184500Z
 SUMMARY:★ QF4-DFT BEL/GER – Türkiye
 STATUS:CONFIRMED
@@ -33663,9 +33924,9 @@ LOCATION:São Paulo
 END:VEVENT
 BEGIN:VEVENT
 UID:eq28-I-Türkiye-San_Marino@sportzentrale-2027
-DTSTAMP:20261210T115749Z
-LAST-MODIFIED:20261210T115749Z
-SEQUENCE:0
+DTSTAMP:20261210T121622Z
+LAST-MODIFIED:20261210T121622Z
+SEQUENCE:1
 DTSTART:20271111T170000Z
 SUMMARY:★ Türkiye – San Marino
 STATUS:CONFIRMED
@@ -34191,9 +34452,9 @@ URL:https://editorial.uefa.com/resources/02ac-223fc7bd54f3-1a91ca1b4057-100
 END:VEVENT
 BEGIN:VEVENT
 UID:eq28-I-Slovakia-Türkiye@sportzentrale-2027
-DTSTAMP:20261210T115749Z
-LAST-MODIFIED:20261210T115749Z
-SEQUENCE:0
+DTSTAMP:20261210T121622Z
+LAST-MODIFIED:20261210T121622Z
+SEQUENCE:1
 DTSTART:20271114T194500Z
 SUMMARY:★ Slovakia – Türkiye
 STATUS:CONFIRMED
