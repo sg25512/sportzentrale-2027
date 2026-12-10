@@ -1,0 +1,37 @@
+name: Kostenloser KI-Funktionstest
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/ai-test.yml'
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Lokales Modell installieren
+        run: |
+          curl -fsSL https://ollama.com/install.sh -o /tmp/install-ollama.sh
+          sh /tmp/install-ollama.sh
+          ollama serve > /tmp/ollama.log 2>&1 &
+          for i in {1..30}; do
+            if curl -fsS http://127.0.0.1:11434/api/tags; then break; fi
+            sleep 2
+          done
+          ollama pull qwen2.5:3b
+      - name: Quellengebundene Extraktion testen
+        run: |
+          python3 - <<'PY'
+          import json, urllib.request, time
+          source = "TESTDATEN: Beispielrennen am 20. Juni um 15:00 Uhr. Live auf Testsport 1 in Deutschland. Kein Sender für die Türkei angegeben."
+          prompt = "Extrahiere ausschließlich ausdrücklich genannte Sender aus dem Text. Gib JSON mit DE und TR zurück; fehlende Werte null. Text: " + source
+          start=time.monotonic()
+          req=urllib.request.Request("http://127.0.0.1:11434/api/generate",data=json.dumps({"model":"qwen2.5:3b","prompt":prompt,"stream":False,"format":"json","options":{"temperature":0}}).encode(),headers={"Content-Type":"application/json"})
+          with urllib.request.urlopen(req,timeout=180) as r:
+              result=json.loads(json.load(r)["response"])
+          print(result, "Sekunden:", round(time.monotonic()-start,1))
+          assert result.get("DE")=="Testsport 1", result
+          assert "TR" in result and result["TR"] is None, result
+          PY
