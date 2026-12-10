@@ -102,7 +102,7 @@ def refresh(prefixes=()):
         if not areas or not areas.issubset(nba_areas):return True
         label=(e.get('title','')+' '+e.get('description','')).lower()
         return bool(areas & {18,19}) or (15 in areas and ('final' in label or 'championship game' in label) and 'semifinal' not in label and 'quarterfinal' not in label)
-    active=[e for e in active if wanted(e)]
+    active=[e for e in active if wanted(e) and e['id']!='fiba-tur-ltu-2027']
     # One UFC calendar entry per event, with bouts and preliminary times in notes.
     groups={}
     for e in active:
