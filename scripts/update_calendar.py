@@ -63,18 +63,13 @@ def render(events):
         if uid in seen or not e['source'].startswith('https://'):raise ValueError(uid)
         seen.add(uid)
         stamp=utc(e['updated'])
-        a=set(e['areas'])
-        context=[]
-        if a & {1,2,3,4,5,12}:context.append("Persönliches Highlight: Lieblingsmannschaft")
-        if a & {22,23,24,25,26,27,28,29}:context.append("Motorsport: "+e['title'])
-        elif a & set(range(30,44)):context.append("Wettkampf: "+e['title'])
-        elif a & {44,45,46,47}:context.append("Kampfsportveranstaltung: "+e['title'])
-        elif e.get('home') and e.get('away'):context.append("Begegnung: "+e['home']+" gegen "+e['away'])
-        desc=["KURZINFO", *context, "Sport: "+e['sport'], "Wettbewerb: "+e['competition']]
-        for field,label in [('round','Phase / Spieltag'),('season','Saison'),('location','Austragungsort'),('country','Land')]:
-            if e.get(field):desc.append(label+": "+str(e[field]))
-        if e.get('home') and e.get('away'):desc.append("Teilnehmer: "+e['home']+" – "+e['away'])
+        desc=[]
+        if e.get('research_summary'):
+            desc.extend(["KURZINFO",e['research_summary']])
         if e.get('description'):desc.append(e['description'])
+        for field,label in [('round','Phase / Spieltag'),('location','Austragungsort')]:
+            if e.get(field):desc.append(label+": "+str(e[field]))
+        if e.get('summary_source'):desc.append("Hintergrundquelle: "+e['summary_source'])
         desc.append("ZEITEN")
         if e.get('end') and len(e['end'])>10:
             desc.append("Ende (Berlin): "+datetime.fromisoformat(e['end']).astimezone(ZoneInfo("Europe/Berlin")).strftime("%d.%m.%Y %H:%M"))
