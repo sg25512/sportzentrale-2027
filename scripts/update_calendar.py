@@ -63,12 +63,21 @@ def render(events):
         if uid in seen or not e['source'].startswith('https://'):raise ValueError(uid)
         seen.add(uid)
         stamp=utc(e['updated'])
-        desc=[e['competition'],e.get('round',''),e.get('description','')]
+        desc=["KURZINFO", "Sport: "+e['sport'], "Wettbewerb: "+e['competition']]
+        for field,label in [('round','Phase / Spieltag'),('season','Saison'),('location','Austragungsort'),('country','Land')]:
+            if e.get(field):desc.append(label+": "+str(e[field]))
+        if e.get('home') and e.get('away'):desc.append("Teilnehmer: "+e['home']+" – "+e['away'])
+        if e.get('description'):desc.append(e['description'])
+        desc.append("ZEITEN")
+        if e.get('end') and len(e['end'])>10:
+            desc.append("Ende (Berlin): "+datetime.fromisoformat(e['end']).astimezone(ZoneInfo("Europe/Berlin")).strftime("%d.%m.%Y %H:%M"))
+
         if len(e['start'])==10:desc.append("Ganztägige Anzeige · Uhrzeit offen")
         else:
             dt=datetime.fromisoformat(e['start'])
             desc.append("Berlin: "+dt.astimezone(ZoneInfo("Europe/Berlin")).strftime("%d.%m.%Y %H:%M %Z"))
             if e.get('zone'):desc.append("Ortszeit: "+dt.astimezone(ZoneInfo(e['zone'])).strftime("%H:%M %Z"))
+        desc.append('TV UND STREAMING')
         for code in ('DE','TR','GB','US'):
             desc.append(code+": "+(", ".join(e.get('tv',{}).get(code,[])) or "Übertragung nicht verifiziert"))
             details=e.get('broadcast',{}).get(code,[])
@@ -78,6 +87,7 @@ def render(events):
                 if b.get('start'):
                     parts.append("Sendebeginn: "+datetime.fromisoformat(b['start']).astimezone(ZoneInfo("Europe/Berlin")).strftime("%d.%m.%Y %H:%M %Z"))
                 desc.append(" · ".join(filter(None,parts))+" | "+b['source'])
+        desc.append('Veranstaltungsquelle: '+e['source'])
         lines+=["BEGIN:VEVENT","UID:"+esc(uid)+"@sportzentrale-2027","DTSTAMP:"+stamp,"LAST-MODIFIED:"+stamp,"SEQUENCE:"+str(e['sequence']),when("DTSTART",e['start'])]
         if e.get('end'):
             if len(e['end'])==10 and len(e['start'])!=10:raise ValueError(uid)
