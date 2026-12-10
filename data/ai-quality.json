@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-10T14:40:07.381171+00:00",
+  "checked": "2026-12-10T14:52:06.478790+00:00",
   "processed": 12,
   "pages": 0,
   "ai_calls": 0,
@@ -145,6 +145,78 @@
     },
     "juve-2627-seriea-18": {
       "checked": "2026-12-10T14:40:07.381171+00:00",
+      "errors": [],
+      "pages": 0,
+      "calls": 0
+    },
+    "wa-7249622": {
+      "checked": "2026-12-10T14:52:06.478790+00:00",
+      "errors": [],
+      "pages": 0,
+      "calls": 0
+    },
+    "barca-liga-19": {
+      "checked": "2026-12-10T14:52:06.478790+00:00",
+      "errors": [],
+      "pages": 0,
+      "calls": 0
+    },
+    "real-liga-19": {
+      "checked": "2026-12-10T14:52:06.478790+00:00",
+      "errors": [],
+      "pages": 0,
+      "calls": 0
+    },
+    "juve-2627-seriea-19": {
+      "checked": "2026-12-10T14:52:06.478790+00:00",
+      "errors": [],
+      "pages": 0,
+      "calls": 0
+    },
+    "tff-317928": {
+      "checked": "2026-12-10T14:52:06.478790+00:00",
+      "errors": [],
+      "pages": 0,
+      "calls": 0
+    },
+    "barca-liga-20": {
+      "checked": "2026-12-10T14:52:06.478790+00:00",
+      "errors": [],
+      "pages": 0,
+      "calls": 0
+    },
+    "real-liga-20": {
+      "checked": "2026-12-10T14:52:06.478790+00:00",
+      "errors": [],
+      "pages": 0,
+      "calls": 0
+    },
+    "ucl-2027-md7-Galatasaray": {
+      "checked": "2026-12-10T14:52:06.478790+00:00",
+      "errors": [],
+      "pages": 0,
+      "calls": 0
+    },
+    "laliga-104760": {
+      "checked": "2026-12-10T14:52:06.478790+00:00",
+      "errors": [],
+      "pages": 0,
+      "calls": 0
+    },
+    "barca-ucl-7": {
+      "checked": "2026-12-10T14:52:06.478790+00:00",
+      "errors": [],
+      "pages": 0,
+      "calls": 0
+    },
+    "ucl-2027-md7-Manchester United": {
+      "checked": "2026-12-10T14:52:06.478790+00:00",
+      "errors": [],
+      "pages": 0,
+      "calls": 0
+    },
+    "wrc-wrc-rallye-monte-carlo-2027": {
+      "checked": "2026-12-10T14:52:06.478790+00:00",
       "errors": [],
       "pages": 0,
       "calls": 0
