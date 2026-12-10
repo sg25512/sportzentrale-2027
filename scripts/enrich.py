@@ -1,6 +1,7 @@
 """Direct public schedule feeds; exact team/date matching, no search scraping."""
 import json,re,unicodedata,concurrent.futures
 from datetime import datetime,timezone,timedelta
+from zoneinfo import ZoneInfo
 from pathlib import Path
 from urllib.request import Request,urlopen
 from urllib.parse import urlencode
@@ -21,7 +22,10 @@ def fetch(job):
     except Exception as exc:return url,[],str(exc)
 def match(e,row):
     if not e.get('home') or not e.get('away'):return False
-    if row.get('date','')[:10]!=e['start'][:10]:return False
+    try:
+        day=datetime.fromisoformat(row['date'].replace('Z','+00:00')).astimezone(ZoneInfo('Europe/Berlin')).date().isoformat()
+    except (ValueError,KeyError,TypeError):return False
+    if day!=e['start'][:10]:return False
     for comp in row.get('competitions',[]):
         teams={x.get('homeAway'):names(x.get('team',{})) for x in comp.get('competitors',[])}
         if norm(e['home']) in teams.get('home',set()) and norm(e['away']) in teams.get('away',set()):return True
@@ -61,7 +65,14 @@ def main():
             for e in jobs[job]:
                 hits=[r for r in rows if isinstance(r,dict) and match(e,r)]
                 if len(hits)!=1:continue
-                for code,channel in broadcasts(hits[0]):
+                row=hits[0]
+                if 'T' not in e['start'] and not row.get('dateValid') is False and not row.get('timeValid') is False:
+                    try:
+                        dt=datetime.fromisoformat(row['date'].replace('Z','+00:00'))
+                        if dt.tzinfo and (dt.hour or dt.minute) and row.get('status',{}).get('type',{}).get('name')=='STATUS_SCHEDULED':
+                            e['start']=dt.isoformat();e['time_source']=url;changed.add(e['id'])
+                    except (ValueError,KeyError,TypeError):pass
+                for code,channel in broadcasts(row):
                     b=e.setdefault('broadcast',{}).setdefault(code,[])
                     item={'channel':channel,'source':url,'access':'Einzeltermin: Quellenbeleg'}
                     if item not in b:
@@ -71,6 +82,15 @@ def main():
         if e['id'] in changed:e['updated']=now.isoformat();e['sequence']=e.get('sequence',0)+1
     tmp=path.with_suffix('.tmp')
     tmp.write_text(json.dumps(events,ensure_ascii=False,indent=2)+'\n');tmp.replace(path)
+    audit=[]
+    for e in personal_events(events):
+        missing=[]
+        if 'T' not in e['start']:missing.append('time')
+        for country in ('DE','TR','GB','US'):
+            if not e.get('tv',{}).get(country) and not any(b.get('access')=='Einzeltermin: Quellenbeleg' for b in e.get('broadcast',{}).get(country,[]) if isinstance(b,dict)):missing.append('TV:'+country)
+        if not e.get('location'):missing.append('location')
+        if missing:audit.append({'id':e['id'],'title':e['title'],'start':e['start'],'missing':missing,'source':e['source']})
+    (ROOT/'data/quality-queue.json').write_text(json.dumps(audit,ensure_ascii=False,indent=2))
     report={'checked':now.isoformat(),'events':len(selected),'requests':len(jobs),'changed':len(changed),'sources':results}
     (ROOT/'data/tv-research.json').write_text(json.dumps(report,ensure_ascii=False,indent=2))
     print('TV research:',len(jobs),'requests;',sum(bool(r['error']) for r in results),'errors;',len(changed),'changed')
