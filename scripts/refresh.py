@@ -103,6 +103,31 @@ def refresh(prefixes=()):
         label=(e.get('title','')+' '+e.get('description','')).lower()
         return bool(areas & {18,19}) or (15 in areas and ('final' in label or 'championship game' in label) and 'semifinal' not in label and 'quarterfinal' not in label)
     active=[e for e in active if wanted(e)]
+    # One UFC calendar entry per event, with bouts and preliminary times in notes.
+    groups={}
+    for e in active:
+        if 45 in e['areas'] and '/event/' in e['source']:
+            groups.setdefault(e['source'].rstrip('/'),[]).append(e)
+    removed=set()
+    for rows in groups.values():
+        main=next((e for e in rows if e.get('round')=='Main Card'),None)
+        if main is None:
+            continue
+        notes=[]
+        for e in rows:
+            if e is main:continue
+            if e.get('home') and e.get('away'):
+                notes.append(e['title'])
+            elif e.get('round') in ('Prelims','Early Prelims'):
+                notes.append(e['round']+': '+datetime.fromisoformat(e['start']).astimezone(s.BERLIN).strftime('%d.%m. %H:%M') if len(e['start'])>10 else e['round']+': Uhrzeit offen')
+            removed.add(e['id'])
+        description='Kampfprogramm (Einzelkampfzeiten offen):\n'+'\n'.join(dict.fromkeys(notes))
+        prev=existing.get(main['id'],{})
+        if main.get('description')!=description:
+            main['description']=description
+            main['updated']=now
+            main['sequence']=main.get('sequence',0)+1
+    active=[e for e in active if e['id'] not in removed]
     write('events.json',sorted(active,key=lambda e:(e['start'],e['id'])))
     write('sources.json',status)
     print(len(active),'Termine')
