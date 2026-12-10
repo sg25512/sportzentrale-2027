@@ -7,6 +7,7 @@ on:
     - cron: '37 3,15 * * *'
 permissions:
   contents: write
+  actions: read
   pages: write
   id-token: write
 concurrency:
@@ -48,6 +49,16 @@ jobs:
       - uses: actions/upload-pages-artifact@v3
         with:
           path: public
+      - name: Auf Sichtbarkeit des Veröffentlichungsartefakts warten
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for i in {1..20}; do
+            if gh api "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID/artifacts" --jq '.artifacts[] | select(.name == "github-pages" and .expired == false) | .id' | grep -q '[0-9]'; then exit 0; fi
+            sleep 5
+          done
+          echo 'Pages-Artefakt nicht über API sichtbar' >&2
+          exit 1
       - id: deployment
         uses: actions/deploy-pages@v4
       - name: Öffentliche Dateien byteweise vergleichen
