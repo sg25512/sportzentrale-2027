@@ -274,3 +274,30 @@ def nba_feed():
 _previous_extra_jobs=extra_jobs
 def extra_jobs(today):
     return {**_previous_extra_jobs(today),'NBA offizieller JSON-Spielplan':nba_feed}
+
+
+# Independent public scoreboard fallback. Only concrete scheduled matchups.
+def nba_espn(day):
+    url="https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates="+day.strftime('%Y%m%d')+"&limit=100"
+    payload=json.loads(fetch(url))
+    for g in payload.get('events',[]):
+        season=g.get('season',{})
+        typ=season.get('type')
+        area={1:13,2:14,3:17}.get(typ)
+        if not area:continue
+        for match in g.get('competitions',[]):
+            teams={t['homeAway']:t for t in match.get('competitors',[]) if t.get('homeAway') in ('home','away')}
+            if len(teams)!=2:continue
+            h,a=(teams[k]['team'].get('displayName') for k in ('home','away'))
+            if not h or not a:continue
+            label=' '.join(str(n.get('headline','')) for n in match.get('notes',[]))
+            areas=[area]
+            if re.search(r'play.in',label,re.I):areas=[16]
+            if re.search(r'NBA Finals',label,re.I):areas=[17,18]
+            if re.search(r'NBA Cup',label,re.I):areas.append(15)
+            raw=match.get('date') or g.get('date')
+            if not raw:continue
+            start=datetime.fromisoformat(raw.replace('Z','+00:00'))
+            if start.tzinfo is None:continue
+            venue=match.get('venue') or {}
+            yield event('espn-nba-'+str(g['id']),h+' – '+a,start.isoformat(),url,areas,'Basketball','NBA',home=h,away=a,location=venue.get('fullName',''),description=label)
