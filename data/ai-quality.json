@@ -1,225 +1,104 @@
 {
-  "checked": "2026-12-10T14:52:06.478790+00:00",
-  "processed": 12,
-  "pages": 0,
+  "checked": "2026-12-10T15:12:21.927485+00:00",
+  "sources": [
+    {
+      "country": "DE",
+      "source": "https://fussballgucken.info/",
+      "http": 200,
+      "characters": 2390
+    },
+    {
+      "country": "DE",
+      "source": "https://www.sportschau.de/live-und-ergebnisse/",
+      "http": 200,
+      "characters": 3711
+    },
+    {
+      "country": "TR",
+      "source": "https://www.sporekrani.com/",
+      "http": 200,
+      "characters": 9215
+    },
+    {
+      "country": "TR",
+      "source": "https://www.beinsports.com.tr/yayin-akisi",
+      "http": 200,
+      "characters": 2712
+    },
+    {
+      "country": "GB",
+      "source": "https://www.live-footballontv.com/",
+      "http": 200,
+      "characters": 82404
+    },
+    {
+      "country": "US",
+      "source": "https://www.foxsports.com/tv-schedule",
+      "http": 200,
+      "characters": 13229
+    },
+    {
+      "country": "US",
+      "source": "https://www.cbssports.com/tv/",
+      "http": 200,
+      "characters": 2059
+    },
+    {
+      "country": "",
+      "source": "https://www.fotmob.com/",
+      "http": 200,
+      "characters": 3651
+    },
+    {
+      "country": "",
+      "source": "https://www.uefa.com/uefachampionsleague/fixtures-results/",
+      "http": 200,
+      "characters": 1801
+    },
+    {
+      "country": "",
+      "source": "https://www.matchroomboxing.com/events/",
+      "http": 200,
+      "characters": 3485
+    },
+    {
+      "country": "",
+      "source": "https://www.ufc.com/events",
+      "http": 200,
+      "characters": 1892
+    },
+    {
+      "country": "",
+      "source": "https://www.formula1.com/en/racing/2027",
+      "http": 200,
+      "characters": 3147
+    },
+    {
+      "country": "",
+      "source": "https://worldathletics.org/competition/calendar-results",
+      "http": 200,
+      "characters": 12842
+    },
+    {
+      "country": "",
+      "source": "https://www.motogp.com/en/calendar",
+      "http": 200,
+      "characters": 5212
+    },
+    {
+      "country": "",
+      "source": "https://www.wrc.com/en/calendar",
+      "http": 200,
+      "characters": 471
+    },
+    {
+      "country": "",
+      "source": "https://www.indycar.com/Schedule",
+      "http": 200,
+      "characters": 3793
+    }
+  ],
   "ai_calls": 0,
   "changed": 0,
-  "events": {
-    "juve-uel-6": {
-      "checked": "2026-12-10T14:17:51.528174+00:00",
-      "errors": [],
-      "pages": 0,
-      "calls": 0
-    },
-    "box-fury-joshua": {
-      "checked": "2026-12-10T14:17:51.528174+00:00",
-      "errors": [],
-      "pages": 0,
-      "calls": 0
-    },
-    "nba-cup-26-final": {
-      "checked": "2026-12-10T14:17:51.528174+00:00",
-      "errors": [],
-      "pages": 0,
-      "calls": 0
-    },
-    "box-bivol-smith": {
-      "checked": "2026-12-10T14:17:51.528174+00:00",
-      "errors": [],
-      "pages": 0,
-      "calls": 0
-    },
-    "barca-liga-16": {
-      "checked": "2026-12-10T14:17:51.528174+00:00",
-      "errors": [],
-      "pages": 0,
-      "calls": 0
-    },
-    "tff-317911": {
-      "checked": "2026-12-10T14:17:51.528174+00:00",
-      "errors": [],
-      "pages": 0,
-      "calls": 0
-    },
-    "wa-7181228": {
-      "checked": "2026-12-10T14:17:51.528174+00:00",
-      "errors": [],
-      "pages": 0,
-      "calls": 0
-    },
-    "ufc-335-main": {
-      "checked": "2026-12-10T14:17:51.528174+00:00",
-      "errors": [],
-      "pages": 0,
-      "calls": 0
-    },
-    "real-liga-16": {
-      "checked": "2026-12-10T14:17:51.528174+00:00",
-      "errors": [],
-      "pages": 0,
-      "calls": 0
-    },
-    "juve-2627-seriea-15": {
-      "checked": "2026-12-10T14:17:51.528174+00:00",
-      "errors": [],
-      "pages": 0,
-      "calls": 0
-    },
-    "barca-copa-r32": {
-      "checked": "2026-12-10T14:17:51.528174+00:00",
-      "errors": [],
-      "pages": 0,
-      "calls": 0
-    },
-    "real-copa-r32": {
-      "checked": "2026-12-10T14:17:51.528174+00:00",
-      "errors": [],
-      "pages": 0,
-      "calls": 0
-    },
-    "wa-7246635": {
-      "checked": "2026-12-10T14:40:07.381171+00:00",
-      "errors": [],
-      "pages": 0,
-      "calls": 0
-    },
-    "tff-317925": {
-      "checked": "2026-12-10T14:40:07.381171+00:00",
-      "errors": [],
-      "pages": 0,
-      "calls": 0
-    },
-    "juve-2627-seriea-16": {
-      "checked": "2026-12-10T14:40:07.381171+00:00",
-      "errors": [],
-      "pages": 0,
-      "calls": 0
-    },
-    "barca-liga-17": {
-      "checked": "2026-12-10T14:40:07.381171+00:00",
-      "errors": [],
-      "pages": 0,
-      "calls": 0
-    },
-    "real-liga-17": {
-      "checked": "2026-12-10T14:40:07.381171+00:00",
-      "errors": [],
-      "pages": 0,
-      "calls": 0
-    },
-    "tff-376884": {
-      "checked": "2026-12-10T14:40:07.381171+00:00",
-      "errors": [],
-      "pages": 0,
-      "calls": 0
-    },
-    "oktagon-100-jotko-muradov": {
-      "checked": "2026-12-10T14:40:07.381171+00:00",
-      "errors": [],
-      "pages": 0,
-      "calls": 0
-    },
-    "oktagon-100": {
-      "checked": "2026-12-10T14:40:07.381171+00:00",
-      "errors": [],
-      "pages": 0,
-      "calls": 0
-    },
-    "barca-liga-18": {
-      "checked": "2026-12-10T14:40:07.381171+00:00",
-      "errors": [],
-      "pages": 0,
-      "calls": 0
-    },
-    "real-liga-18": {
-      "checked": "2026-12-10T14:40:07.381171+00:00",
-      "errors": [],
-      "pages": 0,
-      "calls": 0
-    },
-    "juve-2627-seriea-17": {
-      "checked": "2026-12-10T14:40:07.381171+00:00",
-      "errors": [],
-      "pages": 0,
-      "calls": 0
-    },
-    "juve-2627-seriea-18": {
-      "checked": "2026-12-10T14:40:07.381171+00:00",
-      "errors": [],
-      "pages": 0,
-      "calls": 0
-    },
-    "wa-7249622": {
-      "checked": "2026-12-10T14:52:06.478790+00:00",
-      "errors": [],
-      "pages": 0,
-      "calls": 0
-    },
-    "barca-liga-19": {
-      "checked": "2026-12-10T14:52:06.478790+00:00",
-      "errors": [],
-      "pages": 0,
-      "calls": 0
-    },
-    "real-liga-19": {
-      "checked": "2026-12-10T14:52:06.478790+00:00",
-      "errors": [],
-      "pages": 0,
-      "calls": 0
-    },
-    "juve-2627-seriea-19": {
-      "checked": "2026-12-10T14:52:06.478790+00:00",
-      "errors": [],
-      "pages": 0,
-      "calls": 0
-    },
-    "tff-317928": {
-      "checked": "2026-12-10T14:52:06.478790+00:00",
-      "errors": [],
-      "pages": 0,
-      "calls": 0
-    },
-    "barca-liga-20": {
-      "checked": "2026-12-10T14:52:06.478790+00:00",
-      "errors": [],
-      "pages": 0,
-      "calls": 0
-    },
-    "real-liga-20": {
-      "checked": "2026-12-10T14:52:06.478790+00:00",
-      "errors": [],
-      "pages": 0,
-      "calls": 0
-    },
-    "ucl-2027-md7-Galatasaray": {
-      "checked": "2026-12-10T14:52:06.478790+00:00",
-      "errors": [],
-      "pages": 0,
-      "calls": 0
-    },
-    "laliga-104760": {
-      "checked": "2026-12-10T14:52:06.478790+00:00",
-      "errors": [],
-      "pages": 0,
-      "calls": 0
-    },
-    "barca-ucl-7": {
-      "checked": "2026-12-10T14:52:06.478790+00:00",
-      "errors": [],
-      "pages": 0,
-      "calls": 0
-    },
-    "ucl-2027-md7-Manchester United": {
-      "checked": "2026-12-10T14:52:06.478790+00:00",
-      "errors": [],
-      "pages": 0,
-      "calls": 0
-    },
-    "wrc-wrc-rallye-monte-carlo-2027": {
-      "checked": "2026-12-10T14:52:06.478790+00:00",
-      "errors": [],
-      "pages": 0,
-      "calls": 0
-    }
-  }
+  "matches": 0
 }
