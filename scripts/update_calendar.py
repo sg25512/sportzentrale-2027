@@ -86,8 +86,10 @@ def render(events):
             if e.get('zone'):desc.append("Ortszeit: "+dt.astimezone(ZoneInfo(e['zone'])).strftime("%H:%M %Z"))
         desc.append('TV UND STREAMING')
         for code in ('DE','TR','GB','US'):
-            desc.append(code+": "+(", ".join(e.get('tv',{}).get(code,[])) or "Übertragung nicht verifiziert"))
             details=e.get('broadcast',{}).get(code,[])
+            exact=[b['channel'] for b in details if b.get('access')=='Einzeltermin: Quellenbeleg' and b.get('channel')]
+            channels=list(dict.fromkeys(e.get('tv',{}).get(code,[])+exact))
+            desc.append(code+": "+(", ".join(channels) or ("Konkrete Übertragung offen; Anbieterhinweise unten" if details else "Übertragung nicht verifiziert")))
             for b in details:
                 if not b.get('source','').startswith('https://'):continue
                 parts=[b.get('channel',''),b.get('platform',''),b.get('access','')]
