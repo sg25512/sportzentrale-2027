@@ -14,7 +14,7 @@ def plain(s):
 def links(query,domains):
     raw=get('https://html.duckduckgo.com/html/?'+urlencode({'q':query}))
     out=[]
-    for h in re.findall(r'href=["']([^"']+)["']',raw):
+    for h in re.findall(r"""href=["']([^"']+)["']""",raw):
         h=html.unescape(h)
         if 'uddg=' in h:h=parse_qs(urlparse(h).query).get('uddg',[''])[0]
         p=urlparse(h)
