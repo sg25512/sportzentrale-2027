@@ -6,6 +6,21 @@ METHOD:PUBLISH
 X-WR-CALNAME:Sportzentrale
 X-WR-TIMEZONE:Europe/Berlin
 BEGIN:VEVENT
+UID:box-diaz-chaves@sportzentrale-2027
+DTSTAMP:20261210T124023Z
+LAST-MODIFIED:20261210T124023Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261210
+SUMMARY:Diaz vs Chaves
+STATUS:TENTATIVE
+CATEGORIES:Boxen,Matchroom Boxing
+DESCRIPTION:Matchroom Boxing\nGanztägige Anzeige · Uhrzeit offen\nDE: Üb
+ ertragung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Über
+ tragung nicht verifiziert\nUS: Übertragung nicht verifiziert
+URL:https://www.matchroomboxing.com/events/
+LOCATION:Caribe Royale\, Orlando
+END:VEVENT
+BEGIN:VEVENT
 UID:juve-uel-6@sportzentrale-2027
 DTSTAMP:20261210T115247Z
 LAST-MODIFIED:20261210T115247Z
@@ -21,6 +36,21 @@ URL:https://www.juventus.com/en/teams/first-team-men/fixtures-results/
 LOCATION:Arena Giulești
 END:VEVENT
 BEGIN:VEVENT
+UID:box-fury-joshua@sportzentrale-2027
+DTSTAMP:20261210T124023Z
+LAST-MODIFIED:20261210T124023Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261211
+SUMMARY:Fury vs Joshua
+STATUS:TENTATIVE
+CATEGORIES:Boxen,Matchroom Boxing
+DESCRIPTION:Matchroom Boxing\nGanztägige Anzeige · Uhrzeit offen\nDE: Üb
+ ertragung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Über
+ tragung nicht verifiziert\nUS: Übertragung nicht verifiziert
+URL:https://www.matchroomboxing.com/events/
+LOCATION:Principality Stadium\, Cardiff
+END:VEVENT
+BEGIN:VEVENT
 UID:nba-cup-26-final@sportzentrale-2027
 DTSTAMP:20261210T115247Z
 LAST-MODIFIED:20261210T115247Z
@@ -34,6 +64,21 @@ DESCRIPTION:NBA Cup\nGanztägige Anzeige · Uhrzeit offen\nDE: Übertragung
  icht verifiziert\nUS: Prime Video
 URL:https://pr.nba.com/2026-27-nba-regular-season-schedule/
 LOCATION:Hinkle Fieldhouse\, Indianapolis
+END:VEVENT
+BEGIN:VEVENT
+UID:box-bivol-smith@sportzentrale-2027
+DTSTAMP:20261210T124023Z
+LAST-MODIFIED:20261210T124023Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261212
+SUMMARY:Bivol vs Smith
+STATUS:TENTATIVE
+CATEGORIES:Boxen,Matchroom Boxing
+DESCRIPTION:Matchroom Boxing\nGanztägige Anzeige · Uhrzeit offen\nDE: Üb
+ ertragung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Über
+ tragung nicht verifiziert\nUS: Übertragung nicht verifiziert
+URL:https://www.matchroomboxing.com/events/
+LOCATION:UMMC Arena\, Jekaterinburg
 END:VEVENT
 BEGIN:VEVENT
 UID:box-monaco-7@sportzentrale-2027
@@ -332,21 +377,21 @@ LOCATION:Pune (IND)
 END:VEVENT
 BEGIN:VEVENT
 UID:ufc-335-main@sportzentrale-2027
-DTSTAMP:20261210T123151Z
-LAST-MODIFIED:20261210T123151Z
-SEQUENCE:2
+DTSTAMP:20261210T124023Z
+LAST-MODIFIED:20261210T124023Z
+SEQUENCE:4
 DTSTART:20261213T020000Z
 SUMMARY:Oliveira vs Lopes · Main Card
 STATUS:CONFIRMED
 CATEGORIES:MMA,UFC
-DESCRIPTION:UFC\nMain Card\nKampfprogramm (Einzelkampfzeiten offen):\nEarly
-  Prelims: 12.12. 23:00\nAlex Pereira – Sergei Pavlovich\nAngela Hill –
-  Shanelle Dyer\nBrandon Moreno – Charles Johnson\nCharles Oliveira – D
- iego Lopes\nChase Hooper – Chris Padilla\nChris Gutierrez – Cody Haddo
- n\nDamian Pinas – Chris Ewert\nKyler Phillips – Ethyn Ewing\nJacquelin
- e Cavalcanti – Michelle Montague\nKing Green – Jared Gordon\nMalcolm W
- ellmaker – John Yannis\nQuentin Pasley – Junior Tafa\nRoque Conceiçã
- o – Nilson Rojas\nPrelims: 13.12. 01:00\nBerlin: 13.12.2026 03:00 CET\nD
+DESCRIPTION:UFC\nMain Card\nKampfprogramm (Einzelkampfzeiten offen):\nPreli
+ ms: 13.12. 01:00\nEarly Prelims: 12.12. 23:00\nCharles Oliveira – Diego 
+ Lopes\nAlex Pereira – Sergei Pavlovich\nBrandon Moreno – Charles Johns
+ on\nKing Green – Jared Gordon\nDamian Pinas – Chris Ewert\nKyler Phill
+ ips – Ethyn Ewing\nChase Hooper – Chris Padilla\nChris Gutierrez – C
+ ody Haddon\nQuentin Pasley – Junior Tafa\nJacqueline Cavalcanti – Mich
+ elle Montague\nMalcolm Wellmaker – John Yannis\nAngela Hill – Shanelle
+  Dyer\nRoque Conceição – Nilson Rojas\nBerlin: 13.12.2026 03:00 CET\nD
  E: Übertragung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB:
   Übertragung nicht verifiziert\nUS: Übertragung nicht verifiziert
 URL:https://www.ufc.com/event/ufc-335
@@ -414,6 +459,21 @@ URL:https://www.laliga.com/en-GB/clubs/real-madrid/next-matches
 LOCATION:Municipal Adolfo Suárez\, Madrid
 END:VEVENT
 BEGIN:VEVENT
+UID:box-queensberry-belfast@sportzentrale-2027
+DTSTAMP:20261210T124023Z
+LAST-MODIFIED:20261210T124023Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261219
+SUMMARY:Weight For It
+STATUS:TENTATIVE
+CATEGORIES:Boxen,Queensberry
+DESCRIPTION:Queensberry\nGanztägige Anzeige · Uhrzeit offen\nDE: Übertra
+ gung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragu
+ ng nicht verifiziert\nUS: Übertragung nicht verifiziert
+URL:https://queensberry.co.uk/pages/events
+LOCATION:Belfast
+END:VEVENT
+BEGIN:VEVENT
 UID:wa-7246635@sportzentrale-2027
 DTSTAMP:20261210T115045Z
 LAST-MODIFIED:20261210T115045Z
@@ -475,6 +535,21 @@ DESCRIPTION:LALIGA EA SPORTS\n17\nBerlin: 19.12.2026 21:00 CET\nOrtszeit: 2
  iert
 URL:https://www.laliga.com/en-GB/clubs/fc-barcelona/next-matches
 LOCATION:Spotify Camp Nou\, Barcelona
+END:VEVENT
+BEGIN:VEVENT
+UID:box-miller-yoka@sportzentrale-2027
+DTSTAMP:20261210T124023Z
+LAST-MODIFIED:20261210T124023Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261220
+SUMMARY:Miller vs Yoka
+STATUS:TENTATIVE
+CATEGORIES:Boxen,Matchroom Boxing
+DESCRIPTION:Matchroom Boxing\nGanztägige Anzeige · Uhrzeit offen\nDE: Üb
+ ertragung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Über
+ tragung nicht verifiziert\nUS: Übertragung nicht verifiziert
+URL:https://www.matchroomboxing.com/events/
+LOCATION:Accra\, Ghana
 END:VEVENT
 BEGIN:VEVENT
 UID:wa-7235584@sportzentrale-2027
@@ -1197,21 +1272,21 @@ LOCATION:Hong Kong (HKG)
 END:VEVENT
 BEGIN:VEVENT
 UID:ufc-fight-night-january-16-2027-main@sportzentrale-2027
-DTSTAMP:20261210T123151Z
-LAST-MODIFIED:20261210T123151Z
-SEQUENCE:2
+DTSTAMP:20261210T124023Z
+LAST-MODIFIED:20261210T124023Z
+SEQUENCE:4
 DTSTART:20270117T010000Z
 SUMMARY:Rodriguez vs Garcia · Main Card
 STATUS:CONFIRMED
 CATEGORIES:MMA,UFC
 DESCRIPTION:UFC\nMain Card\nKampfprogramm (Einzelkampfzeiten offen):\nPreli
- ms: 16.01. 23:00\nAlden Coria – Michael Aljarouj\nChidi Njokuani – Ign
- acio Bahamondes\nGeoff Neal – Chris Curtis\nDaniel Rodriguez – Roberto
-  Soldić\nDiego Ferreira – MarQuel Mederos\nKennedy Nzechukwu – Elisha
-  Ellison\nGilbert Urbina – Robert Valentin\nSteven Asplund – Gokhan Sa
- ricam\nJohn Garza – Toshiomi Kazama\nSam Hughes – Karolina Kowalkiewic
- z\nRyan Spann – Louie Sutherland\nMagomed Zaynukov – Piero Guaylupo\nY
- air Rodriguez – Steve Garcia\nBerlin: 17.01.2027 02:00 CET\nDE: Übertra
+ ms: 16.01. 23:00\nYair Rodriguez – Steve Garcia\nDaniel Rodriguez – Ro
+ berto Soldić\nGeoff Neal – Chris Curtis\nChidi Njokuani – Ignacio Bah
+ amondes\nRyan Spann – Louie Sutherland\nKennedy Nzechukwu – Elisha Ell
+ ison\nGilbert Urbina – Robert Valentin\nAlden Coria – Michael Aljarouj
+ \nDiego Ferreira – MarQuel Mederos\nMagomed Zaynukov – Piero Guaylupo\
+ nJohn Garza – Toshiomi Kazama\nSteven Asplund – Gokhan Saricam\nSam Hu
+ ghes – Karolina Kowalkiewicz\nBerlin: 17.01.2027 02:00 CET\nDE: Übertra
  gung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragu
  ng nicht verifiziert\nUS: Übertragung nicht verifiziert
 URL:https://www.ufc.com/event/ufc-fight-night-january-16-2027
@@ -1853,22 +1928,22 @@ LOCATION:Santa Pola (ESP)
 END:VEVENT
 BEGIN:VEVENT
 UID:ufc-fight-night-january-23-2027-main@sportzentrale-2027
-DTSTAMP:20261210T123151Z
-LAST-MODIFIED:20261210T123151Z
-SEQUENCE:2
+DTSTAMP:20261210T124023Z
+LAST-MODIFIED:20261210T124023Z
+SEQUENCE:4
 DTSTART:20270124T010000Z
 SUMMARY:Brady vs Bonfim · Main Card
 STATUS:CONFIRMED
 CATEGORIES:MMA,UFC
 DESCRIPTION:UFC\nMain Card\nKampfprogramm (Einzelkampfzeiten offen):\nPreli
- ms: 23.01. 23:00\nAnna Melisano – Marina Spasić\nAzamat Bekoev – Eric
-  McConico\nTy Miller – Christopher Alvidrez\nNeil Magny – Daniil Donch
- enko\nYadier del Valle – Ezra Elliot\nSean Brady – Gabriel Bonfim\nJam
- all Emmers – Ramiro Jimenez\nSmilla Sundell – Melissa Mullins\nTrent M
- iller – Nick Klein\nPat Sabatini – Vinicius Oliveira\nRamon Taveras 
- – Roman Puga\nBerlin: 24.01.2027 02:00 CET\nDE: Übertragung nicht verif
- iziert\nTR: Übertragung nicht verifiziert\nGB: Übertragung nicht verifiz
- iert\nUS: Übertragung nicht verifiziert
+ ms: 23.01. 23:00\nSean Brady – Gabriel Bonfim\nPat Sabatini – Vinicius
+  Oliveira\nNeil Magny – Daniil Donchenko\nAzamat Bekoev – Eric McConic
+ o\nYadier del Valle – Ezra Elliot\nTrent Miller – Nick Klein\nRamon Ta
+ veras – Roman Puga\nJamall Emmers – Ramiro Jimenez\nAnna Melisano – 
+ Marina Spasić\nTy Miller – Christopher Alvidrez\nSmilla Sundell – Mel
+ issa Mullins\nBerlin: 24.01.2027 02:00 CET\nDE: Übertragung nicht verifiz
+ iert\nTR: Übertragung nicht verifiziert\nGB: Übertragung nicht verifizie
+ rt\nUS: Übertragung nicht verifiziert
 URL:https://www.ufc.com/event/ufc-fight-night-january-23-2027
 LOCATION:Meta APEX Las Vegas \, NV United States
 END:VEVENT
@@ -2352,6 +2427,21 @@ URL:https://worldathletics.org/competition/calendar-results?startDate=2027-
 LOCATION:Cliff Rovelto Indoor Track\, Manhattan\, KS (USA)
 END:VEVENT
 BEGIN:VEVENT
+UID:box-queensberry-manchester@sportzentrale-2027
+DTSTAMP:20261210T124023Z
+LAST-MODIFIED:20261210T124023Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270130
+SUMMARY:New Year's Retribution
+STATUS:TENTATIVE
+CATEGORIES:Boxen,Queensberry
+DESCRIPTION:Queensberry\nGanztägige Anzeige · Uhrzeit offen\nDE: Übertra
+ gung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragu
+ ng nicht verifiziert\nUS: Übertragung nicht verifiziert
+URL:https://queensberry.co.uk/pages/events
+LOCATION:Co-op Live\, Manchester
+END:VEVENT
+BEGIN:VEVENT
 UID:wa-7244455@sportzentrale-2027
 DTSTAMP:20261210T115247Z
 LAST-MODIFIED:20261210T115247Z
@@ -2704,19 +2794,19 @@ LOCATION:Osaka (JPN)
 END:VEVENT
 BEGIN:VEVENT
 UID:ufc-336-main@sportzentrale-2027
-DTSTAMP:20261210T123151Z
-LAST-MODIFIED:20261210T123151Z
-SEQUENCE:2
+DTSTAMP:20261210T124023Z
+LAST-MODIFIED:20261210T124023Z
+SEQUENCE:4
 DTSTART:20270131T020000Z
 SUMMARY:Van vs Kape · Main Card
 STATUS:CONFIRMED
 CATEGORIES:MMA,UFC
-DESCRIPTION:UFC\nMain Card\nKampfprogramm (Einzelkampfzeiten offen):\nEarly
-  Prelims: 30.01. 23:00\nCam Nelson – Sean Clancy Jr.\nCarlos Prates – 
- Michael Morales\nGable Steveson – Terrance Chatman\nTanner Boser – Jos
- é Montanha\nJoshua Van – Manel Kape\nJulien Leblanc – Vlasto Čepo\nL
- ance Gibson Jr. – Michael Johnson\nSerhiy Sidey – Louis Lee Scott\nMar
- c-Andre Barriault – Tresean Gore\nPrelims: 31.01. 01:00\nBerlin: 31.01.2
+DESCRIPTION:UFC\nMain Card\nKampfprogramm (Einzelkampfzeiten offen):\nPreli
+ ms: 31.01. 01:00\nEarly Prelims: 30.01. 23:00\nJoshua Van – Manel Kape\n
+ Carlos Prates – Michael Morales\nLance Gibson Jr. – Michael Johnson\nT
+ anner Boser – José Montanha\nMarc-Andre Barriault – Tresean Gore\nGab
+ le Steveson – Terrance Chatman\nSerhiy Sidey – Louis Lee Scott\nCam Ne
+ lson – Sean Clancy Jr.\nJulien Leblanc – Vlasto Čepo\nBerlin: 31.01.2
  027 03:00 CET\nDE: Übertragung nicht verifiziert\nTR: Übertragung nicht 
  verifiziert\nGB: Übertragung nicht verifiziert\nUS: Übertragung nicht ve
  rifiziert
@@ -3168,19 +3258,19 @@ LOCATION:Marugame (JPN)
 END:VEVENT
 BEGIN:VEVENT
 UID:ufc-fight-night-february-06-2027-main@sportzentrale-2027
-DTSTAMP:20261210T123151Z
-LAST-MODIFIED:20261210T123151Z
-SEQUENCE:2
+DTSTAMP:20261210T124023Z
+LAST-MODIFIED:20261210T124023Z
+SEQUENCE:4
 DTSTART:20270207T010000Z
 SUMMARY:Salkilld vs Saint Denis · Main Card
 STATUS:CONFIRMED
 CATEGORIES:MMA,UFC
 DESCRIPTION:UFC\nMain Card\nKampfprogramm (Einzelkampfzeiten offen):\nPreli
  ms: 06.02. 23:00\nQuillan Salkilld – Benoît Saint Denis\nBogdan Guskov 
- – Robert Whittaker\nKaan Ofli – Joanderson Brito\nJonathan Micallef 
- – Sam Patterson\nMarwan Rahiki – JooSang Yoo\nBerlin: 07.02.2027 02:00
-  CET\nDE: Übertragung nicht verifiziert\nTR: Übertragung nicht verifizie
- rt\nGB: Übertragung nicht verifiziert\nUS: Übertragung nicht verifiziert
+ – Robert Whittaker\nJonathan Micallef – Sam Patterson\nMarwan Rahiki 
+ – JooSang Yoo\nKaan Ofli – Joanderson Brito\nBerlin: 07.02.2027 02:00 
+ CET\nDE: Übertragung nicht verifiziert\nTR: Übertragung nicht verifizier
+ t\nGB: Übertragung nicht verifiziert\nUS: Übertragung nicht verifiziert
 URL:https://www.ufc.com/event/ufc-fight-night-february-06-2027
 LOCATION:Afterpay Arena Sydney Olympic Park NSW Australia
 END:VEVENT
@@ -3587,18 +3677,18 @@ LOCATION:Barcelona (ESP)
 END:VEVENT
 BEGIN:VEVENT
 UID:ufc-fight-night-february-13-2027-main@sportzentrale-2027
-DTSTAMP:20261210T123151Z
-LAST-MODIFIED:20261210T123151Z
-SEQUENCE:2
+DTSTAMP:20261210T124023Z
+LAST-MODIFIED:20261210T124023Z
+SEQUENCE:4
 DTSTART:20270214T010000Z
 SUMMARY:Pyfer vs Nickal · Main Card
 STATUS:CONFIRMED
 CATEGORIES:MMA,UFC
 DESCRIPTION:UFC\nMain Card\nKampfprogramm (Einzelkampfzeiten offen):\nPreli
- ms: 13.02. 23:00\nMitch Raposo – Alex Perez\nJoe Pyfer – Bo Nickal\nCo
- dy Garbrandt – Carlos Vera\nCezary Oleksiejczuk – Ryan Loder\nJovan Le
- ka – Thomas Petersen\nTaner Trembley – Manolo Zecchini\nSean King III 
- – Ollie Schmid\nBerlin: 14.02.2027 02:00 CET\nDE: Übertragung nicht ver
+ ms: 13.02. 23:00\nJoe Pyfer – Bo Nickal\nCody Garbrandt – Carlos Vera\
+ nJovan Leka – Thomas Petersen\nTaner Trembley – Manolo Zecchini\nMitch
+  Raposo – Alex Perez\nSean King III – Ollie Schmid\nCezary Oleksiejczu
+ k – Ryan Loder\nBerlin: 14.02.2027 02:00 CET\nDE: Übertragung nicht ver
  ifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragung nicht verif
  iziert\nUS: Übertragung nicht verifiziert
 URL:https://www.ufc.com/event/ufc-fight-night-february-13-2027
@@ -3793,9 +3883,9 @@ LOCATION:Sevilla (ESP)
 END:VEVENT
 BEGIN:VEVENT
 UID:ufc-337-main@sportzentrale-2027
-DTSTAMP:20261210T123151Z
-LAST-MODIFIED:20261210T123151Z
-SEQUENCE:2
+DTSTAMP:20261210T124023Z
+LAST-MODIFIED:20261210T124023Z
+SEQUENCE:4
 DTSTART:20270220T220000Z
 SUMMARY:TBD vs TBD · Main Card
 STATUS:CONFIRMED
@@ -4091,6 +4181,21 @@ URL:https://www.formula1.com/en/racing/2027/pre-season-testing
 LOCATION:Sakhir
 END:VEVENT
 BEGIN:VEVENT
+UID:box-ennis-kelly@sportzentrale-2027
+DTSTAMP:20261210T124023Z
+LAST-MODIFIED:20261210T124023Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270227
+SUMMARY:Ennis vs Kelly
+STATUS:TENTATIVE
+CATEGORIES:Boxen,Matchroom Boxing
+DESCRIPTION:Matchroom Boxing\nGanztägige Anzeige · Uhrzeit offen\nDE: Üb
+ ertragung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Über
+ tragung nicht verifiziert\nUS: Übertragung nicht verifiziert
+URL:https://www.matchroomboxing.com/events/
+LOCATION:State Farm Arena\, Atlanta
+END:VEVENT
+BEGIN:VEVENT
 UID:wa-7242677@sportzentrale-2027
 DTSTAMP:20261210T115247Z
 LAST-MODIFIED:20261210T115247Z
@@ -4313,9 +4418,9 @@ LOCATION:Nanjing (CHN)
 END:VEVENT
 BEGIN:VEVENT
 UID:ufc-fight-night-february-27-2027-main@sportzentrale-2027
-DTSTAMP:20261210T123151Z
-LAST-MODIFIED:20261210T123151Z
-SEQUENCE:2
+DTSTAMP:20261210T124023Z
+LAST-MODIFIED:20261210T124023Z
+SEQUENCE:4
 DTSTART:20270228T010000Z
 SUMMARY:TBD vs TBD · Main Card
 STATUS:CONFIRMED
@@ -4326,6 +4431,21 @@ DESCRIPTION:UFC\nMain Card\nKampfprogramm (Einzelkampfzeiten offen):\nPreli
  iziert\nUS: Übertragung nicht verifiziert
 URL:https://www.ufc.com/event/ufc-fight-night-february-27-2027
 LOCATION:Meta APEX Las Vegas \, NV United States
+END:VEVENT
+BEGIN:VEVENT
+UID:fiba-tur-ita-2027@sportzentrale-2027
+DTSTAMP:20261210T124023Z
+LAST-MODIFIED:20261210T124023Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270301
+SUMMARY:★ Türkei – Italien
+STATUS:TENTATIVE
+CATEGORIES:Basketball,FIBA WM-Qualifikation 2027
+DESCRIPTION:FIBA WM-Qualifikation 2027\nGanztägige Anzeige · Uhrzeit offe
+ n\nDE: Übertragung nicht verifiziert\nTR: Übertragung nicht verifiziert\
+ nGB: Übertragung nicht verifiziert\nUS: Übertragung nicht verifiziert
+URL:https://www.fiba.basketball/en/events/fiba-basketball-world-cup-2027-eu
+ ropean-qualifiers
 END:VEVENT
 BEGIN:VEVENT
 UID:wa-7204665@sportzentrale-2027
@@ -5277,6 +5397,96 @@ URL:https://www.fiawec.com/en/news/fia-wec-reveals-nine-round-2027-calendar
  -as-series-expands/13598
 END:VEVENT
 BEGIN:VEVENT
+UID:unl-2027-17@sportzentrale-2027
+DTSTAMP:20261210T124023Z
+LAST-MODIFIED:20261210T124023Z
+SEQUENCE:0
+DTSTART:20270325T170000Z
+SUMMARY:Zypern – Nordmazedonien
+STATUS:CONFIRMED
+CATEGORIES:Fußball,UEFA Nations League
+DESCRIPTION:UEFA Nations League\nPlay-offs B/C\nBerlin: 25.03.2027 18:00 CE
+ T\nDE: Übertragung nicht verifiziert\nTR: Übertragung nicht verifiziert\
+ nGB: Übertragung nicht verifiziert\nUS: Übertragung nicht verifiziert
+URL:https://www.uefa.com/uefanationsleague/news/02a2-1fea18abbcbc-456e84650
+ 9e7-1000/
+END:VEVENT
+BEGIN:VEVENT
+UID:unl-2027-1@sportzentrale-2027
+DTSTAMP:20261210T124023Z
+LAST-MODIFIED:20261210T124023Z
+SEQUENCE:0
+DTSTART:20270325T194500Z
+SUMMARY:Belgien – Deutschland
+STATUS:CONFIRMED
+CATEGORIES:Fußball,UEFA Nations League
+DESCRIPTION:UEFA Nations League\nViertelfinale\nBerlin: 25.03.2027 20:45 CE
+ T\nDE: Übertragung nicht verifiziert\nTR: Übertragung nicht verifiziert\
+ nGB: Übertragung nicht verifiziert\nUS: Übertragung nicht verifiziert
+URL:https://www.uefa.com/uefanationsleague/news/02a2-1fea18abbcbc-456e84650
+ 9e7-1000/
+END:VEVENT
+BEGIN:VEVENT
+UID:unl-2027-10@sportzentrale-2027
+DTSTAMP:20261210T124023Z
+LAST-MODIFIED:20261210T124023Z
+SEQUENCE:0
+DTSTART:20270325T194500Z
+SUMMARY:Ungarn – Serbien
+STATUS:CONFIRMED
+CATEGORIES:Fußball,UEFA Nations League
+DESCRIPTION:UEFA Nations League\nPlay-offs A/B\nBerlin: 25.03.2027 20:45 CE
+ T\nDE: Übertragung nicht verifiziert\nTR: Übertragung nicht verifiziert\
+ nGB: Übertragung nicht verifiziert\nUS: Übertragung nicht verifiziert
+URL:https://www.uefa.com/uefanationsleague/news/02a2-1fea18abbcbc-456e84650
+ 9e7-1000/
+END:VEVENT
+BEGIN:VEVENT
+UID:unl-2027-18@sportzentrale-2027
+DTSTAMP:20261210T124023Z
+LAST-MODIFIED:20261210T124023Z
+SEQUENCE:0
+DTSTART:20270325T194500Z
+SUMMARY:Belarus – Israel
+STATUS:CONFIRMED
+CATEGORIES:Fußball,UEFA Nations League
+DESCRIPTION:UEFA Nations League\nPlay-offs B/C\nBerlin: 25.03.2027 20:45 CE
+ T\nDE: Übertragung nicht verifiziert\nTR: Übertragung nicht verifiziert\
+ nGB: Übertragung nicht verifiziert\nUS: Übertragung nicht verifiziert
+URL:https://www.uefa.com/uefanationsleague/news/02a2-1fea18abbcbc-456e84650
+ 9e7-1000/
+END:VEVENT
+BEGIN:VEVENT
+UID:unl-2027-2@sportzentrale-2027
+DTSTAMP:20261210T124023Z
+LAST-MODIFIED:20261210T124023Z
+SEQUENCE:0
+DTSTART:20270325T194500Z
+SUMMARY:Spanien – Frankreich
+STATUS:CONFIRMED
+CATEGORIES:Fußball,UEFA Nations League
+DESCRIPTION:UEFA Nations League\nViertelfinale\nBerlin: 25.03.2027 20:45 CE
+ T\nDE: Übertragung nicht verifiziert\nTR: Übertragung nicht verifiziert\
+ nGB: Übertragung nicht verifiziert\nUS: Übertragung nicht verifiziert
+URL:https://www.uefa.com/uefanationsleague/news/02a2-1fea18abbcbc-456e84650
+ 9e7-1000/
+END:VEVENT
+BEGIN:VEVENT
+UID:unl-2027-9@sportzentrale-2027
+DTSTAMP:20261210T124023Z
+LAST-MODIFIED:20261210T124023Z
+SEQUENCE:0
+DTSTART:20270325T194500Z
+SUMMARY:Bosnien und Herzegowina – Dänemark
+STATUS:CONFIRMED
+CATEGORIES:Fußball,UEFA Nations League
+DESCRIPTION:UEFA Nations League\nPlay-offs A/B\nBerlin: 25.03.2027 20:45 CE
+ T\nDE: Übertragung nicht verifiziert\nTR: Übertragung nicht verifiziert\
+ nGB: Übertragung nicht verifiziert\nUS: Übertragung nicht verifiziert
+URL:https://www.uefa.com/uefanationsleague/news/02a2-1fea18abbcbc-456e84650
+ 9e7-1000/
+END:VEVENT
+BEGIN:VEVENT
 UID:wa-7242725@sportzentrale-2027
 DTSTAMP:20261210T115045Z
 LAST-MODIFIED:20261210T115045Z
@@ -5505,6 +5715,96 @@ URL:https://worldathletics.org/competition/calendar-results?startDate=2027-
 LOCATION:Levy Mwanawasa Stadion\, Ndola (ZAM)
 END:VEVENT
 BEGIN:VEVENT
+UID:unl-2027-19@sportzentrale-2027
+DTSTAMP:20261210T124023Z
+LAST-MODIFIED:20261210T124023Z
+SEQUENCE:0
+DTSTART:20270327T140000Z
+SUMMARY:Färöer – Georgien
+STATUS:CONFIRMED
+CATEGORIES:Fußball,UEFA Nations League
+DESCRIPTION:UEFA Nations League\nPlay-offs B/C\nBerlin: 27.03.2027 15:00 CE
+ T\nDE: Übertragung nicht verifiziert\nTR: Übertragung nicht verifiziert\
+ nGB: Übertragung nicht verifiziert\nUS: Übertragung nicht verifiziert
+URL:https://www.uefa.com/uefanationsleague/news/02a2-1fea18abbcbc-456e84650
+ 9e7-1000/
+END:VEVENT
+BEGIN:VEVENT
+UID:unl-2027-20@sportzentrale-2027
+DTSTAMP:20261210T124023Z
+LAST-MODIFIED:20261210T124023Z
+SEQUENCE:0
+DTSTART:20270327T170000Z
+SUMMARY:Estland – Rumänien
+STATUS:CONFIRMED
+CATEGORIES:Fußball,UEFA Nations League
+DESCRIPTION:UEFA Nations League\nPlay-offs B/C\nBerlin: 27.03.2027 18:00 CE
+ T\nDE: Übertragung nicht verifiziert\nTR: Übertragung nicht verifiziert\
+ nGB: Übertragung nicht verifiziert\nUS: Übertragung nicht verifiziert
+URL:https://www.uefa.com/uefanationsleague/news/02a2-1fea18abbcbc-456e84650
+ 9e7-1000/
+END:VEVENT
+BEGIN:VEVENT
+UID:unl-2027-3@sportzentrale-2027
+DTSTAMP:20261210T124023Z
+LAST-MODIFIED:20261210T124023Z
+SEQUENCE:0
+DTSTART:20270327T170000Z
+SUMMARY:Norwegen – England
+STATUS:CONFIRMED
+CATEGORIES:Fußball,UEFA Nations League
+DESCRIPTION:UEFA Nations League\nViertelfinale\nBerlin: 27.03.2027 18:00 CE
+ T\nDE: Übertragung nicht verifiziert\nTR: Übertragung nicht verifiziert\
+ nGB: Übertragung nicht verifiziert\nUS: Übertragung nicht verifiziert
+URL:https://www.uefa.com/uefanationsleague/news/02a2-1fea18abbcbc-456e84650
+ 9e7-1000/
+END:VEVENT
+BEGIN:VEVENT
+UID:unl-2027-11@sportzentrale-2027
+DTSTAMP:20261210T124023Z
+LAST-MODIFIED:20261210T124023Z
+SEQUENCE:0
+DTSTART:20270327T194500Z
+SUMMARY:Irland – Kroatien
+STATUS:CONFIRMED
+CATEGORIES:Fußball,UEFA Nations League
+DESCRIPTION:UEFA Nations League\nPlay-offs A/B\nBerlin: 27.03.2027 20:45 CE
+ T\nDE: Übertragung nicht verifiziert\nTR: Übertragung nicht verifiziert\
+ nGB: Übertragung nicht verifiziert\nUS: Übertragung nicht verifiziert
+URL:https://www.uefa.com/uefanationsleague/news/02a2-1fea18abbcbc-456e84650
+ 9e7-1000/
+END:VEVENT
+BEGIN:VEVENT
+UID:unl-2027-12@sportzentrale-2027
+DTSTAMP:20261210T124023Z
+LAST-MODIFIED:20261210T124023Z
+SEQUENCE:0
+DTSTART:20270327T194500Z
+SUMMARY:Slowenien – Wales
+STATUS:CONFIRMED
+CATEGORIES:Fußball,UEFA Nations League
+DESCRIPTION:UEFA Nations League\nPlay-offs A/B\nBerlin: 27.03.2027 20:45 CE
+ T\nDE: Übertragung nicht verifiziert\nTR: Übertragung nicht verifiziert\
+ nGB: Übertragung nicht verifiziert\nUS: Übertragung nicht verifiziert
+URL:https://www.uefa.com/uefanationsleague/news/02a2-1fea18abbcbc-456e84650
+ 9e7-1000/
+END:VEVENT
+BEGIN:VEVENT
+UID:unl-2027-4@sportzentrale-2027
+DTSTAMP:20261210T124023Z
+LAST-MODIFIED:20261210T124023Z
+SEQUENCE:0
+DTSTART:20270327T194500Z
+SUMMARY:Niederlande – Portugal
+STATUS:CONFIRMED
+CATEGORIES:Fußball,UEFA Nations League
+DESCRIPTION:UEFA Nations League\nViertelfinale\nBerlin: 27.03.2027 20:45 CE
+ T\nDE: Übertragung nicht verifiziert\nTR: Übertragung nicht verifiziert\
+ nGB: Übertragung nicht verifiziert\nUS: Übertragung nicht verifiziert
+URL:https://www.uefa.com/uefanationsleague/news/02a2-1fea18abbcbc-456e84650
+ 9e7-1000/
+END:VEVENT
+BEGIN:VEVENT
 UID:athletics-2027-03-28-14@sportzentrale-2027
 DTSTAMP:20261210T115045Z
 LAST-MODIFIED:20261210T115045Z
@@ -5577,6 +5877,96 @@ DESCRIPTION:World Athletics Label Road Races – Label\nVeröffentlichter V
 URL:https://worldathletics.org/competition/calendar-results?startDate=2027-
  03-17&endDate=2027-03-31
 LOCATION:Lusaka (ZAM)
+END:VEVENT
+BEGIN:VEVENT
+UID:unl-2027-21@sportzentrale-2027
+DTSTAMP:20261210T124023Z
+LAST-MODIFIED:20261210T124023Z
+SEQUENCE:0
+DTSTART:20270328T130000Z
+SUMMARY:Nordmazedonien – Zypern
+STATUS:CONFIRMED
+CATEGORIES:Fußball,UEFA Nations League
+DESCRIPTION:UEFA Nations League\nPlay-offs B/C\nBerlin: 28.03.2027 15:00 CE
+ ST\nDE: Übertragung nicht verifiziert\nTR: Übertragung nicht verifiziert
+ \nGB: Übertragung nicht verifiziert\nUS: Übertragung nicht verifiziert
+URL:https://www.uefa.com/uefanationsleague/news/02a2-1fea18abbcbc-456e84650
+ 9e7-1000/
+END:VEVENT
+BEGIN:VEVENT
+UID:unl-2027-13@sportzentrale-2027
+DTSTAMP:20261210T124023Z
+LAST-MODIFIED:20261210T124023Z
+SEQUENCE:0
+DTSTART:20270328T160000Z
+SUMMARY:Serbien – Ungarn
+STATUS:CONFIRMED
+CATEGORIES:Fußball,UEFA Nations League
+DESCRIPTION:UEFA Nations League\nPlay-offs A/B\nBerlin: 28.03.2027 18:00 CE
+ ST\nDE: Übertragung nicht verifiziert\nTR: Übertragung nicht verifiziert
+ \nGB: Übertragung nicht verifiziert\nUS: Übertragung nicht verifiziert
+URL:https://www.uefa.com/uefanationsleague/news/02a2-1fea18abbcbc-456e84650
+ 9e7-1000/
+END:VEVENT
+BEGIN:VEVENT
+UID:unl-2027-14@sportzentrale-2027
+DTSTAMP:20261210T124023Z
+LAST-MODIFIED:20261210T124023Z
+SEQUENCE:0
+DTSTART:20270328T184500Z
+SUMMARY:Dänemark – Bosnien und Herzegowina
+STATUS:CONFIRMED
+CATEGORIES:Fußball,UEFA Nations League
+DESCRIPTION:UEFA Nations League\nPlay-offs A/B\nBerlin: 28.03.2027 20:45 CE
+ ST\nDE: Übertragung nicht verifiziert\nTR: Übertragung nicht verifiziert
+ \nGB: Übertragung nicht verifiziert\nUS: Übertragung nicht verifiziert
+URL:https://www.uefa.com/uefanationsleague/news/02a2-1fea18abbcbc-456e84650
+ 9e7-1000/
+END:VEVENT
+BEGIN:VEVENT
+UID:unl-2027-22@sportzentrale-2027
+DTSTAMP:20261210T124023Z
+LAST-MODIFIED:20261210T124023Z
+SEQUENCE:0
+DTSTART:20270328T184500Z
+SUMMARY:Israel – Belarus
+STATUS:CONFIRMED
+CATEGORIES:Fußball,UEFA Nations League
+DESCRIPTION:UEFA Nations League\nPlay-offs B/C\nBerlin: 28.03.2027 20:45 CE
+ ST\nDE: Übertragung nicht verifiziert\nTR: Übertragung nicht verifiziert
+ \nGB: Übertragung nicht verifiziert\nUS: Übertragung nicht verifiziert
+URL:https://www.uefa.com/uefanationsleague/news/02a2-1fea18abbcbc-456e84650
+ 9e7-1000/
+END:VEVENT
+BEGIN:VEVENT
+UID:unl-2027-5@sportzentrale-2027
+DTSTAMP:20261210T124023Z
+LAST-MODIFIED:20261210T124023Z
+SEQUENCE:0
+DTSTART:20270328T184500Z
+SUMMARY:Frankreich – Spanien
+STATUS:CONFIRMED
+CATEGORIES:Fußball,UEFA Nations League
+DESCRIPTION:UEFA Nations League\nViertelfinale\nBerlin: 28.03.2027 20:45 CE
+ ST\nDE: Übertragung nicht verifiziert\nTR: Übertragung nicht verifiziert
+ \nGB: Übertragung nicht verifiziert\nUS: Übertragung nicht verifiziert
+URL:https://www.uefa.com/uefanationsleague/news/02a2-1fea18abbcbc-456e84650
+ 9e7-1000/
+END:VEVENT
+BEGIN:VEVENT
+UID:unl-2027-6@sportzentrale-2027
+DTSTAMP:20261210T124023Z
+LAST-MODIFIED:20261210T124023Z
+SEQUENCE:0
+DTSTART:20270328T184500Z
+SUMMARY:Deutschland – Belgien
+STATUS:CONFIRMED
+CATEGORIES:Fußball,UEFA Nations League
+DESCRIPTION:UEFA Nations League\nViertelfinale\nBerlin: 28.03.2027 20:45 CE
+ ST\nDE: Übertragung nicht verifiziert\nTR: Übertragung nicht verifiziert
+ \nGB: Übertragung nicht verifiziert\nUS: Übertragung nicht verifiziert
+URL:https://www.uefa.com/uefanationsleague/news/02a2-1fea18abbcbc-456e84650
+ 9e7-1000/
 END:VEVENT
 BEGIN:VEVENT
 UID:eq28-H-Kazakhstan-Liechtenstein@sportzentrale-2027
@@ -5769,6 +6159,96 @@ DESCRIPTION:EM-Qualifikation\nGruppe L · Spieltag 2\nBerlin: 29.03.2027 20
  iert
 URL:https://editorial.uefa.com/resources/02ac-223fc7bd54f3-1a91ca1b4057-100
  0/eq_26-28_qualifying_group_stage_fixtures_by_group.pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:unl-2027-23@sportzentrale-2027
+DTSTAMP:20261210T124023Z
+LAST-MODIFIED:20261210T124023Z
+SEQUENCE:0
+DTSTART:20270330T160000Z
+SUMMARY:Georgien – Färöer
+STATUS:CONFIRMED
+CATEGORIES:Fußball,UEFA Nations League
+DESCRIPTION:UEFA Nations League\nPlay-offs B/C\nBerlin: 30.03.2027 18:00 CE
+ ST\nDE: Übertragung nicht verifiziert\nTR: Übertragung nicht verifiziert
+ \nGB: Übertragung nicht verifiziert\nUS: Übertragung nicht verifiziert
+URL:https://www.uefa.com/uefanationsleague/news/02a2-1fea18abbcbc-456e84650
+ 9e7-1000/
+END:VEVENT
+BEGIN:VEVENT
+UID:unl-2027-15@sportzentrale-2027
+DTSTAMP:20261210T124023Z
+LAST-MODIFIED:20261210T124023Z
+SEQUENCE:0
+DTSTART:20270330T184500Z
+SUMMARY:Kroatien – Irland
+STATUS:CONFIRMED
+CATEGORIES:Fußball,UEFA Nations League
+DESCRIPTION:UEFA Nations League\nPlay-offs A/B\nBerlin: 30.03.2027 20:45 CE
+ ST\nDE: Übertragung nicht verifiziert\nTR: Übertragung nicht verifiziert
+ \nGB: Übertragung nicht verifiziert\nUS: Übertragung nicht verifiziert
+URL:https://www.uefa.com/uefanationsleague/news/02a2-1fea18abbcbc-456e84650
+ 9e7-1000/
+END:VEVENT
+BEGIN:VEVENT
+UID:unl-2027-16@sportzentrale-2027
+DTSTAMP:20261210T124023Z
+LAST-MODIFIED:20261210T124023Z
+SEQUENCE:0
+DTSTART:20270330T184500Z
+SUMMARY:Wales – Slowenien
+STATUS:CONFIRMED
+CATEGORIES:Fußball,UEFA Nations League
+DESCRIPTION:UEFA Nations League\nPlay-offs A/B\nBerlin: 30.03.2027 20:45 CE
+ ST\nDE: Übertragung nicht verifiziert\nTR: Übertragung nicht verifiziert
+ \nGB: Übertragung nicht verifiziert\nUS: Übertragung nicht verifiziert
+URL:https://www.uefa.com/uefanationsleague/news/02a2-1fea18abbcbc-456e84650
+ 9e7-1000/
+END:VEVENT
+BEGIN:VEVENT
+UID:unl-2027-24@sportzentrale-2027
+DTSTAMP:20261210T124023Z
+LAST-MODIFIED:20261210T124023Z
+SEQUENCE:0
+DTSTART:20270330T184500Z
+SUMMARY:Rumänien – Estland
+STATUS:CONFIRMED
+CATEGORIES:Fußball,UEFA Nations League
+DESCRIPTION:UEFA Nations League\nPlay-offs B/C\nBerlin: 30.03.2027 20:45 CE
+ ST\nDE: Übertragung nicht verifiziert\nTR: Übertragung nicht verifiziert
+ \nGB: Übertragung nicht verifiziert\nUS: Übertragung nicht verifiziert
+URL:https://www.uefa.com/uefanationsleague/news/02a2-1fea18abbcbc-456e84650
+ 9e7-1000/
+END:VEVENT
+BEGIN:VEVENT
+UID:unl-2027-7@sportzentrale-2027
+DTSTAMP:20261210T124023Z
+LAST-MODIFIED:20261210T124023Z
+SEQUENCE:0
+DTSTART:20270330T184500Z
+SUMMARY:England – Norwegen
+STATUS:CONFIRMED
+CATEGORIES:Fußball,UEFA Nations League
+DESCRIPTION:UEFA Nations League\nViertelfinale\nBerlin: 30.03.2027 20:45 CE
+ ST\nDE: Übertragung nicht verifiziert\nTR: Übertragung nicht verifiziert
+ \nGB: Übertragung nicht verifiziert\nUS: Übertragung nicht verifiziert
+URL:https://www.uefa.com/uefanationsleague/news/02a2-1fea18abbcbc-456e84650
+ 9e7-1000/
+END:VEVENT
+BEGIN:VEVENT
+UID:unl-2027-8@sportzentrale-2027
+DTSTAMP:20261210T124023Z
+LAST-MODIFIED:20261210T124023Z
+SEQUENCE:0
+DTSTART:20270330T184500Z
+SUMMARY:Portugal – Niederlande
+STATUS:CONFIRMED
+CATEGORIES:Fußball,UEFA Nations League
+DESCRIPTION:UEFA Nations League\nViertelfinale\nBerlin: 30.03.2027 20:45 CE
+ ST\nDE: Übertragung nicht verifiziert\nTR: Übertragung nicht verifiziert
+ \nGB: Übertragung nicht verifiziert\nUS: Übertragung nicht verifiziert
+URL:https://www.uefa.com/uefanationsleague/news/02a2-1fea18abbcbc-456e84650
+ 9e7-1000/
 END:VEVENT
 BEGIN:VEVENT
 UID:wa-7247885@sportzentrale-2027
@@ -9553,6 +10033,36 @@ URL:https://www.fiawec.com/en/news/fia-wec-reveals-nine-round-2027-calendar
  -as-series-expands/13598
 END:VEVENT
 BEGIN:VEVENT
+UID:unl-2027-25@sportzentrale-2027
+DTSTAMP:20261210T124023Z
+LAST-MODIFIED:20261210T124023Z
+SEQUENCE:0
+DTSTART:20270609T190000Z
+SUMMARY:Nations League – Halbfinale 1
+STATUS:CONFIRMED
+CATEGORIES:Fußball,UEFA Nations League
+DESCRIPTION:UEFA Nations League\nHalbfinale 1\nBerlin: 09.06.2027 21:00 CES
+ T\nDE: Übertragung nicht verifiziert\nTR: Übertragung nicht verifiziert\
+ nGB: Übertragung nicht verifiziert\nUS: Übertragung nicht verifiziert
+URL:https://www.uefa.com/uefanationsleague/news/02a2-1fea18abbcbc-456e84650
+ 9e7-1000/
+END:VEVENT
+BEGIN:VEVENT
+UID:unl-2027-26@sportzentrale-2027
+DTSTAMP:20261210T124023Z
+LAST-MODIFIED:20261210T124023Z
+SEQUENCE:0
+DTSTART:20270610T190000Z
+SUMMARY:Nations League – Halbfinale 2
+STATUS:CONFIRMED
+CATEGORIES:Fußball,UEFA Nations League
+DESCRIPTION:UEFA Nations League\nHalbfinale 2\nBerlin: 10.06.2027 21:00 CES
+ T\nDE: Übertragung nicht verifiziert\nTR: Übertragung nicht verifiziert\
+ nGB: Übertragung nicht verifiziert\nUS: Übertragung nicht verifiziert
+URL:https://www.uefa.com/uefanationsleague/news/02a2-1fea18abbcbc-456e84650
+ 9e7-1000/
+END:VEVENT
+BEGIN:VEVENT
 UID:motogp-87010858-4f81-4546-9cfb-2bc0684cc849@sportzentrale-2027
 DTSTAMP:20261210T115045Z
 LAST-MODIFIED:20261210T115045Z
@@ -9990,6 +10500,22 @@ URL:https://cf.nascar.com/cacher/2027/race_list_basic.json
 LOCATION:Pocono Raceway
 END:VEVENT
 BEGIN:VEVENT
+UID:unl-2027-27@sportzentrale-2027
+DTSTAMP:20261210T124023Z
+LAST-MODIFIED:20261210T124023Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270613
+SUMMARY:Nations League – Spiel um Platz 3
+STATUS:TENTATIVE
+CATEGORIES:Fußball,UEFA Nations League
+DESCRIPTION:UEFA Nations League\nSpiel um Platz 3\n15:00 vorläufig\; Best
+ ätigung ausstehend.\nGanztägige Anzeige · Uhrzeit offen\nDE: Übertragu
+ ng nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Übertragung
+  nicht verifiziert\nUS: Übertragung nicht verifiziert
+URL:https://www.uefa.com/uefanationsleague/news/02a2-1fea18abbcbc-456e84650
+ 9e7-1000/
+END:VEVENT
+BEGIN:VEVENT
 UID:wa-7204670@sportzentrale-2027
 DTSTAMP:20261210T115045Z
 LAST-MODIFIED:20261210T115045Z
@@ -10132,6 +10658,21 @@ DESCRIPTION:World Athletics Continental Tour – Bronze\nVeröffentlichter
 URL:https://worldathletics.org/competition/calendar-results?startDate=2027-
  06-09&endDate=2027-06-15
 LOCATION:Alumni Field\, Windsor (CAN)
+END:VEVENT
+BEGIN:VEVENT
+UID:unl-2027-28@sportzentrale-2027
+DTSTAMP:20261210T124023Z
+LAST-MODIFIED:20261210T124023Z
+SEQUENCE:0
+DTSTART:20270613T190000Z
+SUMMARY:Nations League – Finale
+STATUS:CONFIRMED
+CATEGORIES:Fußball,UEFA Nations League
+DESCRIPTION:UEFA Nations League\nFinale\nBerlin: 13.06.2027 21:00 CEST\nDE:
+  Übertragung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: 
+ Übertragung nicht verifiziert\nUS: Übertragung nicht verifiziert
+URL:https://www.uefa.com/uefanationsleague/news/02a2-1fea18abbcbc-456e84650
+ 9e7-1000/
 END:VEVENT
 BEGIN:VEVENT
 UID:eq28-H-Hungary-Greece@sportzentrale-2027
@@ -13485,6 +14026,23 @@ DESCRIPTION:World Athletics Label Road Races – Gold\nVeröffentlichter Ve
 URL:https://worldathletics.org/competition/calendar-results?startDate=2027-
  08-01&endDate=2027-08-31
 LOCATION:Ciudad de México (MEX)
+END:VEVENT
+BEGIN:VEVENT
+UID:concacaf-wcq-2027-start@sportzentrale-2027
+DTSTAMP:20261210T124023Z
+LAST-MODIFIED:20261210T124023Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270901
+DTEND;VALUE=DATE:20271001
+SUMMARY:WM-Qualifikation 2030 – CONCACAF: Start im September
+STATUS:TENTATIVE
+CATEGORIES:Fußball,WM-Qualifikation 2030
+DESCRIPTION:WM-Qualifikation 2030\nNur Monatsrahmen\, kein bestätigter Spi
+ eltag\; Einzelpaarungen offen.\nGanztägige Anzeige · Uhrzeit offen\nDE: 
+ Übertragung nicht verifiziert\nTR: Übertragung nicht verifiziert\nGB: Ü
+ bertragung nicht verifiziert\nUS: Übertragung nicht verifiziert
+URL:https://www.concacaf.com/news/concacaf-anuncia-calendario-de-competicio
+ nes-de-selecciones-nacionales-masculinas-del-2026-2030
 END:VEVENT
 BEGIN:VEVENT
 UID:wa-7247675@sportzentrale-2027
