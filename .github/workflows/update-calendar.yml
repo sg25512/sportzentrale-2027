@@ -43,8 +43,8 @@ jobs:
               if curl -fsS --max-time 3 http://127.0.0.1:11434/api/tags >/dev/null; then break; fi
               sleep 2
             done
-            if curl -fsS http://127.0.0.1:11434/api/tags >/dev/null && timeout 240 ollama pull qwen2.5:7b; then
-              timeout 330 python3 scripts/ai_quality.py || echo '::warning::KI-Nachrecherche unvollständig'
+            if curl -fsS http://127.0.0.1:11434/api/tags >/dev/null && timeout 240 ollama pull qwen2.5:3b; then
+              timeout 850 python3 scripts/ai_quality.py || echo '::warning::KI-Nachrecherche unvollständig'
             else
               echo '::warning::KI-Modell nicht verfügbar'
             fi
