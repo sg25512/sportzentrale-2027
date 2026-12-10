@@ -19,7 +19,7 @@ jobs:
     timeout-minutes: 30
     environment:
       name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+      url: ${{ steps.deployment.outputs.page_url || steps.deployment_first.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
       - name: Öffentliche Spielpläne abrufen
@@ -54,12 +54,19 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           for i in {1..20}; do
-            if gh api "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID/artifacts" --jq '.artifacts[] | select(.name == "github-pages" and .expired == false) | .id' | grep -q '[0-9]'; then exit 0; fi
+            if gh api "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID/artifacts" --jq '.artifacts[] | select(.name == "github-pages" and .expired == false) | .id' | grep -q '[0-9]'; then sleep 30; exit 0; fi
             sleep 5
           done
           echo 'Pages-Artefakt nicht über API sichtbar' >&2
           exit 1
+      - id: deployment_first
+        continue-on-error: true
+        uses: actions/deploy-pages@v4
+      - name: Veröffentlichungsartefakt erneut abwarten
+        if: steps.deployment_first.outcome == 'failure'
+        run: sleep 60
       - id: deployment
+        if: steps.deployment_first.outcome == 'failure'
         uses: actions/deploy-pages@v4
       - name: Öffentliche Dateien byteweise vergleichen
         run: |
