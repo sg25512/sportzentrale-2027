@@ -431,8 +431,8 @@
     "adapter": "UFC",
     "status": "CONFIRMED",
     "verified": true,
-    "updated": "2026-12-10T13:23:25+00:00",
-    "sequence": 26,
+    "updated": "2026-12-10T13:29:49+00:00",
+    "sequence": 28,
     "description": "Kampfprogramm (Einzelkampfzeiten offen):\nPrelims: 13.12. 01:00\nEarly Prelims: 12.12. 23:00\nCharles Oliveira – Diego Lopes\nAlex Pereira – Sergei Pavlovich\nBrandon Moreno – Charles Johnson\nKing Green – Jared Gordon\nDamian Pinas – Chris Ewert\nKyler Phillips – Ethyn Ewing\nChase Hooper – Chris Padilla\nChris Gutierrez – Cody Haddon\nQuentin Pasley – Junior Tafa\nJacqueline Cavalcanti – Michelle Montague\nMalcolm Wellmaker – John Yannis\nAngela Hill – Shanelle Dyer\nRoque Conceição – Nilson Rojas"
   },
   {
@@ -1496,8 +1496,8 @@
     "adapter": "UFC",
     "status": "CONFIRMED",
     "verified": true,
-    "updated": "2026-12-10T13:23:25+00:00",
-    "sequence": 26,
+    "updated": "2026-12-10T13:29:49+00:00",
+    "sequence": 28,
     "description": "Kampfprogramm (Einzelkampfzeiten offen):\nPrelims: 16.01. 23:00\nYair Rodriguez – Steve Garcia\nDaniel Rodriguez – Roberto Soldić\nGeoff Neal – Chris Curtis\nChidi Njokuani – Ignacio Bahamondes\nRyan Spann – Louie Sutherland\nKennedy Nzechukwu – Elisha Ellison\nGilbert Urbina – Robert Valentin\nAlden Coria – Michael Aljarouj\nDiego Ferreira – MarQuel Mederos\nMagomed Zaynukov – Piero Guaylupo\nJohn Garza – Toshiomi Kazama\nSteven Asplund – Gokhan Saricam\nSam Hughes – Karolina Kowalkiewicz"
   },
   {
@@ -1661,8 +1661,8 @@
     "description": "",
     "adapter": "real-madrid",
     "verified": true,
-    "updated": "2026-12-10T13:23:25+00:00",
-    "sequence": 15,
+    "updated": "2026-12-10T13:29:49+00:00",
+    "sequence": 17,
     "broadcast": {
       "DE": [
         {
@@ -2116,8 +2116,8 @@
     "description": "",
     "adapter": "fc-barcelona",
     "verified": true,
-    "updated": "2026-12-10T13:23:25+00:00",
-    "sequence": 16,
+    "updated": "2026-12-10T13:29:49+00:00",
+    "sequence": 18,
     "broadcast": {
       "DE": [
         {
@@ -2817,8 +2817,8 @@
     "adapter": "UFC",
     "status": "CONFIRMED",
     "verified": true,
-    "updated": "2026-12-10T13:23:25+00:00",
-    "sequence": 26,
+    "updated": "2026-12-10T13:29:49+00:00",
+    "sequence": 28,
     "description": "Kampfprogramm (Einzelkampfzeiten offen):\nPrelims: 23.01. 23:00\nSean Brady – Gabriel Bonfim\nPat Sabatini – Vinicius Oliveira\nNeil Magny – Daniil Donchenko\nAzamat Bekoev – Eric McConico\nYadier del Valle – Ezra Elliot\nTrent Miller – Nick Klein\nRamon Taveras – Roman Puga\nJamall Emmers – Ramiro Jimenez\nAnna Melisano – Marina Spasić\nTy Miller – Christopher Alvidrez\nSmilla Sundell – Melissa Mullins"
   },
   {
@@ -2900,8 +2900,8 @@
     "description": "",
     "adapter": "fc-barcelona",
     "verified": true,
-    "updated": "2026-12-10T13:23:25+00:00",
-    "sequence": 16,
+    "updated": "2026-12-10T13:29:49+00:00",
+    "sequence": 18,
     "broadcast": {
       "DE": [
         {
@@ -2955,8 +2955,8 @@
     "description": "",
     "adapter": "real-madrid",
     "verified": true,
-    "updated": "2026-12-10T13:23:25+00:00",
-    "sequence": 15,
+    "updated": "2026-12-10T13:29:49+00:00",
+    "sequence": 17,
     "broadcast": {
       "DE": [
         {
@@ -3844,8 +3844,8 @@
     "adapter": "MotoGP 2027",
     "status": "TENTATIVE",
     "verified": true,
-    "updated": "2026-12-10T13:23:25+00:00",
-    "sequence": 17,
+    "updated": "2026-12-10T13:29:49+00:00",
+    "sequence": 19,
     "broadcast": {
       "DE": [
         {
@@ -4271,8 +4271,8 @@
     "adapter": "MotoGP 2027",
     "status": "TENTATIVE",
     "verified": true,
-    "updated": "2026-12-10T13:23:25+00:00",
-    "sequence": 17,
+    "updated": "2026-12-10T13:29:49+00:00",
+    "sequence": 19,
     "broadcast": {
       "DE": [
         {
@@ -4426,8 +4426,8 @@
     "adapter": "UFC",
     "status": "CONFIRMED",
     "verified": true,
-    "updated": "2026-12-10T13:23:25+00:00",
-    "sequence": 26,
+    "updated": "2026-12-10T13:29:49+00:00",
+    "sequence": 28,
     "description": "Kampfprogramm (Einzelkampfzeiten offen):\nPrelims: 31.01. 01:00\nEarly Prelims: 30.01. 23:00\nJoshua Van – Manel Kape\nCarlos Prates – Michael Morales\nLance Gibson Jr. – Michael Johnson\nTanner Boser – José Montanha\nMarc-Andre Barriault – Tresean Gore\nGable Steveson – Terrance Chatman\nSerhiy Sidey – Louis Lee Scott\nCam Nelson – Sean Clancy Jr.\nJulien Leblanc – Vlasto Čepo"
   },
   {
@@ -4560,8 +4560,8 @@
     "adapter": "MotoGP 2027",
     "status": "TENTATIVE",
     "verified": true,
-    "updated": "2026-12-10T13:23:25+00:00",
-    "sequence": 17,
+    "updated": "2026-12-10T13:29:49+00:00",
+    "sequence": 19,
     "broadcast": {
       "DE": [
         {
@@ -4938,8 +4938,8 @@
     "adapter": "UFC",
     "status": "CONFIRMED",
     "verified": true,
-    "updated": "2026-12-10T13:23:25+00:00",
-    "sequence": 26,
+    "updated": "2026-12-10T13:29:49+00:00",
+    "sequence": 28,
     "description": "Kampfprogramm (Einzelkampfzeiten offen):\nPrelims: 06.02. 23:00\nQuillan Salkilld – Benoît Saint Denis\nBogdan Guskov – Robert Whittaker\nJonathan Micallef – Sam Patterson\nMarwan Rahiki – JooSang Yoo\nKaan Ofli – Joanderson Brito"
   },
   {
@@ -5404,8 +5404,8 @@
     "adapter": "UFC",
     "status": "CONFIRMED",
     "verified": true,
-    "updated": "2026-12-10T13:23:25+00:00",
-    "sequence": 26,
+    "updated": "2026-12-10T13:29:49+00:00",
+    "sequence": 28,
     "description": "Kampfprogramm (Einzelkampfzeiten offen):\nPrelims: 13.02. 23:00\nJoe Pyfer – Bo Nickal\nCody Garbrandt – Carlos Vera\nJovan Leka – Thomas Petersen\nTaner Trembley – Manolo Zecchini\nMitch Raposo – Alex Perez\nSean King III – Ollie Schmid\nCezary Oleksiejczuk – Ryan Loder"
   },
   {
@@ -5627,8 +5627,8 @@
     "adapter": "UFC",
     "status": "CONFIRMED",
     "verified": true,
-    "updated": "2026-12-10T13:23:25+00:00",
-    "sequence": 26,
+    "updated": "2026-12-10T13:29:49+00:00",
+    "sequence": 28,
     "description": "Kampfprogramm (Einzelkampfzeiten offen):\nPrelims: 20.02. 21:00"
   },
   {
@@ -5813,8 +5813,8 @@
     "status": "CONFIRMED",
     "adapter": "Formel 1 2027",
     "verified": true,
-    "updated": "2026-12-10T13:23:25+00:00",
-    "sequence": 18,
+    "updated": "2026-12-10T13:29:49+00:00",
+    "sequence": 20,
     "broadcast": {
       "DE": [
         {
@@ -5861,8 +5861,8 @@
     "status": "CONFIRMED",
     "adapter": "Formel 1 2027",
     "verified": true,
-    "updated": "2026-12-10T13:23:25+00:00",
-    "sequence": 18,
+    "updated": "2026-12-10T13:29:49+00:00",
+    "sequence": 20,
     "broadcast": {
       "DE": [
         {
@@ -6081,8 +6081,8 @@
     "status": "CONFIRMED",
     "adapter": "Formel 1 2027",
     "verified": true,
-    "updated": "2026-12-10T13:23:25+00:00",
-    "sequence": 18,
+    "updated": "2026-12-10T13:29:49+00:00",
+    "sequence": 20,
     "broadcast": {
       "DE": [
         {
@@ -6202,8 +6202,8 @@
     "status": "CONFIRMED",
     "adapter": "Formel 1 2027",
     "verified": true,
-    "updated": "2026-12-10T13:23:25+00:00",
-    "sequence": 18,
+    "updated": "2026-12-10T13:29:49+00:00",
+    "sequence": 20,
     "broadcast": {
       "DE": [
         {
@@ -6432,8 +6432,8 @@
     "adapter": "UFC",
     "status": "CONFIRMED",
     "verified": true,
-    "updated": "2026-12-10T13:23:25+00:00",
-    "sequence": 26,
+    "updated": "2026-12-10T13:29:49+00:00",
+    "sequence": 28,
     "description": "Kampfprogramm (Einzelkampfzeiten offen):\nPrelims: 27.02. 23:00"
   },
   {
@@ -6539,8 +6539,8 @@
     "adapter": "MotoGP 2027",
     "status": "TENTATIVE",
     "verified": true,
-    "updated": "2026-12-10T13:23:25+00:00",
-    "sequence": 17,
+    "updated": "2026-12-10T13:29:49+00:00",
+    "sequence": 19,
     "broadcast": {
       "DE": [
         {
@@ -6818,8 +6818,8 @@
     "adapter": "MotoGP 2027",
     "status": "TENTATIVE",
     "verified": true,
-    "updated": "2026-12-10T13:23:25+00:00",
-    "sequence": 17,
+    "updated": "2026-12-10T13:29:49+00:00",
+    "sequence": 19,
     "broadcast": {
       "DE": [
         {
@@ -6890,8 +6890,8 @@
     "status": "CONFIRMED",
     "adapter": "Formel 1 2027",
     "verified": true,
-    "updated": "2026-12-10T13:23:25+00:00",
-    "sequence": 17,
+    "updated": "2026-12-10T13:29:49+00:00",
+    "sequence": 19,
     "broadcast": {
       "DE": [
         {
@@ -6938,8 +6938,8 @@
     "status": "CONFIRMED",
     "adapter": "Formel 1 2027",
     "verified": true,
-    "updated": "2026-12-10T13:23:25+00:00",
-    "sequence": 17,
+    "updated": "2026-12-10T13:29:49+00:00",
+    "sequence": 19,
     "broadcast": {
       "DE": [
         {
@@ -7084,8 +7084,8 @@
     "status": "CONFIRMED",
     "adapter": "Formel 1 2027",
     "verified": true,
-    "updated": "2026-12-10T13:23:25+00:00",
-    "sequence": 18,
+    "updated": "2026-12-10T13:29:49+00:00",
+    "sequence": 20,
     "broadcast": {
       "DE": [
         {
@@ -7132,8 +7132,8 @@
     "status": "CONFIRMED",
     "adapter": "Formel 1 2027",
     "verified": true,
-    "updated": "2026-12-10T13:23:25+00:00",
-    "sequence": 18,
+    "updated": "2026-12-10T13:29:49+00:00",
+    "sequence": 20,
     "broadcast": {
       "DE": [
         {
@@ -7305,8 +7305,8 @@
     "status": "CONFIRMED",
     "adapter": "Formel 1 2027",
     "verified": true,
-    "updated": "2026-12-10T13:23:25+00:00",
-    "sequence": 18,
+    "updated": "2026-12-10T13:29:49+00:00",
+    "sequence": 20,
     "broadcast": {
       "DE": [
         {
@@ -7371,8 +7371,8 @@
     "status": "CONFIRMED",
     "adapter": "Formel 1 2027",
     "verified": true,
-    "updated": "2026-12-10T13:23:25+00:00",
-    "sequence": 17,
+    "updated": "2026-12-10T13:29:49+00:00",
+    "sequence": 19,
     "broadcast": {
       "DE": [
         {
@@ -7419,8 +7419,8 @@
     "status": "CONFIRMED",
     "adapter": "Formel 1 2027",
     "verified": true,
-    "updated": "2026-12-10T13:23:25+00:00",
-    "sequence": 17,
+    "updated": "2026-12-10T13:29:49+00:00",
+    "sequence": 19,
     "broadcast": {
       "DE": [
         {
@@ -7505,8 +7505,8 @@
     "status": "CONFIRMED",
     "adapter": "Formel 1 2027",
     "verified": true,
-    "updated": "2026-12-10T13:23:25+00:00",
-    "sequence": 17,
+    "updated": "2026-12-10T13:29:49+00:00",
+    "sequence": 19,
     "broadcast": {
       "DE": [
         {
@@ -7553,8 +7553,8 @@
     "status": "CONFIRMED",
     "adapter": "Formel 1 2027",
     "verified": true,
-    "updated": "2026-12-10T13:23:25+00:00",
-    "sequence": 18,
+    "updated": "2026-12-10T13:29:49+00:00",
+    "sequence": 20,
     "broadcast": {
       "DE": [
         {
@@ -7860,8 +7860,8 @@
     "status": "CONFIRMED",
     "adapter": "Formel 1 2027",
     "verified": true,
-    "updated": "2026-12-10T13:23:25+00:00",
-    "sequence": 18,
+    "updated": "2026-12-10T13:29:49+00:00",
+    "sequence": 20,
     "broadcast": {
       "DE": [
         {
@@ -9040,8 +9040,8 @@
     "adapter": "MotoGP 2027",
     "status": "TENTATIVE",
     "verified": true,
-    "updated": "2026-12-10T13:23:25+00:00",
-    "sequence": 17,
+    "updated": "2026-12-10T13:29:49+00:00",
+    "sequence": 19,
     "broadcast": {
       "DE": [
         {
@@ -9074,8 +9074,8 @@
     "status": "CONFIRMED",
     "adapter": "Formel 1 2027",
     "verified": true,
-    "updated": "2026-12-10T13:23:25+00:00",
-    "sequence": 17,
+    "updated": "2026-12-10T13:29:49+00:00",
+    "sequence": 19,
     "broadcast": {
       "DE": [
         {
@@ -9122,8 +9122,8 @@
     "status": "CONFIRMED",
     "adapter": "Formel 1 2027",
     "verified": true,
-    "updated": "2026-12-10T13:23:25+00:00",
-    "sequence": 17,
+    "updated": "2026-12-10T13:29:49+00:00",
+    "sequence": 19,
     "broadcast": {
       "DE": [
         {
@@ -9263,8 +9263,8 @@
     "status": "CONFIRMED",
     "adapter": "Formel 1 2027",
     "verified": true,
-    "updated": "2026-12-10T13:23:25+00:00",
-    "sequence": 18,
+    "updated": "2026-12-10T13:29:49+00:00",
+    "sequence": 20,
     "broadcast": {
       "DE": [
         {
@@ -9311,8 +9311,8 @@
     "status": "CONFIRMED",
     "adapter": "Formel 1 2027",
     "verified": true,
-    "updated": "2026-12-10T13:23:25+00:00",
-    "sequence": 18,
+    "updated": "2026-12-10T13:29:49+00:00",
+    "sequence": 20,
     "broadcast": {
       "DE": [
         {
@@ -9564,8 +9564,8 @@
     "status": "CONFIRMED",
     "adapter": "Formel 1 2027",
     "verified": true,
-    "updated": "2026-12-10T13:23:25+00:00",
-    "sequence": 18,
+    "updated": "2026-12-10T13:29:49+00:00",
+    "sequence": 20,
     "broadcast": {
       "DE": [
         {
@@ -9651,8 +9651,8 @@
     "adapter": "MotoGP 2027",
     "status": "TENTATIVE",
     "verified": true,
-    "updated": "2026-12-10T13:23:25+00:00",
-    "sequence": 17,
+    "updated": "2026-12-10T13:29:49+00:00",
+    "sequence": 19,
     "broadcast": {
       "DE": [
         {
@@ -9722,8 +9722,8 @@
     "status": "CONFIRMED",
     "adapter": "Formel 1 2027",
     "verified": true,
-    "updated": "2026-12-10T13:23:25+00:00",
-    "sequence": 17,
+    "updated": "2026-12-10T13:29:49+00:00",
+    "sequence": 19,
     "broadcast": {
       "DE": [
         {
@@ -9770,8 +9770,8 @@
     "status": "CONFIRMED",
     "adapter": "Formel 1 2027",
     "verified": true,
-    "updated": "2026-12-10T13:23:25+00:00",
-    "sequence": 17,
+    "updated": "2026-12-10T13:29:49+00:00",
+    "sequence": 19,
     "broadcast": {
       "DE": [
         {
@@ -9837,8 +9837,8 @@
     "status": "CONFIRMED",
     "adapter": "Formel 1 2027",
     "verified": true,
-    "updated": "2026-12-10T13:23:25+00:00",
-    "sequence": 18,
+    "updated": "2026-12-10T13:29:49+00:00",
+    "sequence": 20,
     "broadcast": {
       "DE": [
         {
@@ -9885,8 +9885,8 @@
     "status": "CONFIRMED",
     "adapter": "Formel 1 2027",
     "verified": true,
-    "updated": "2026-12-10T13:23:25+00:00",
-    "sequence": 18,
+    "updated": "2026-12-10T13:29:49+00:00",
+    "sequence": 20,
     "broadcast": {
       "DE": [
         {
@@ -10134,8 +10134,8 @@
     "status": "CONFIRMED",
     "adapter": "Formel 1 2027",
     "verified": true,
-    "updated": "2026-12-10T13:23:25+00:00",
-    "sequence": 18,
+    "updated": "2026-12-10T13:29:49+00:00",
+    "sequence": 20,
     "broadcast": {
       "DE": [
         {
@@ -10200,8 +10200,8 @@
     "status": "CONFIRMED",
     "adapter": "Formel 1 2027",
     "verified": true,
-    "updated": "2026-12-10T13:23:25+00:00",
-    "sequence": 17,
+    "updated": "2026-12-10T13:29:49+00:00",
+    "sequence": 19,
     "broadcast": {
       "DE": [
         {
@@ -10248,8 +10248,8 @@
     "status": "CONFIRMED",
     "adapter": "Formel 1 2027",
     "verified": true,
-    "updated": "2026-12-10T13:23:25+00:00",
-    "sequence": 17,
+    "updated": "2026-12-10T13:29:49+00:00",
+    "sequence": 19,
     "broadcast": {
       "DE": [
         {
@@ -10390,8 +10390,8 @@
     "status": "CONFIRMED",
     "adapter": "Formel 1 2027",
     "verified": true,
-    "updated": "2026-12-10T13:23:25+00:00",
-    "sequence": 17,
+    "updated": "2026-12-10T13:29:49+00:00",
+    "sequence": 19,
     "broadcast": {
       "DE": [
         {
@@ -10438,8 +10438,8 @@
     "status": "CONFIRMED",
     "adapter": "Formel 1 2027",
     "verified": true,
-    "updated": "2026-12-10T13:23:25+00:00",
-    "sequence": 18,
+    "updated": "2026-12-10T13:29:49+00:00",
+    "sequence": 20,
     "broadcast": {
       "DE": [
         {
@@ -10672,8 +10672,8 @@
     "status": "CONFIRMED",
     "adapter": "Formel 1 2027",
     "verified": true,
-    "updated": "2026-12-10T13:23:25+00:00",
-    "sequence": 18,
+    "updated": "2026-12-10T13:29:49+00:00",
+    "sequence": 20,
     "broadcast": {
       "DE": [
         {
@@ -10789,8 +10789,8 @@
     "adapter": "MotoGP 2027",
     "status": "TENTATIVE",
     "verified": true,
-    "updated": "2026-12-10T13:23:25+00:00",
-    "sequence": 17,
+    "updated": "2026-12-10T13:29:49+00:00",
+    "sequence": 19,
     "broadcast": {
       "DE": [
         {
@@ -11088,8 +11088,8 @@
     "status": "CONFIRMED",
     "adapter": "Formel 1 2027",
     "verified": true,
-    "updated": "2026-12-10T13:23:25+00:00",
-    "sequence": 17,
+    "updated": "2026-12-10T13:29:49+00:00",
+    "sequence": 19,
     "broadcast": {
       "DE": [
         {
@@ -11136,8 +11136,8 @@
     "status": "CONFIRMED",
     "adapter": "Formel 1 2027",
     "verified": true,
-    "updated": "2026-12-10T13:23:25+00:00",
-    "sequence": 17,
+    "updated": "2026-12-10T13:29:49+00:00",
+    "sequence": 19,
     "broadcast": {
       "DE": [
         {
@@ -11202,8 +11202,8 @@
     "status": "CONFIRMED",
     "adapter": "Formel 1 2027",
     "verified": true,
-    "updated": "2026-12-10T13:23:25+00:00",
-    "sequence": 17,
+    "updated": "2026-12-10T13:29:49+00:00",
+    "sequence": 19,
     "broadcast": {
       "DE": [
         {
@@ -11250,8 +11250,8 @@
     "status": "CONFIRMED",
     "adapter": "Formel 1 2027",
     "verified": true,
-    "updated": "2026-12-10T13:23:25+00:00",
-    "sequence": 18,
+    "updated": "2026-12-10T13:29:49+00:00",
+    "sequence": 20,
     "broadcast": {
       "DE": [
         {
@@ -11460,8 +11460,8 @@
     "status": "CONFIRMED",
     "adapter": "Formel 1 2027",
     "verified": true,
-    "updated": "2026-12-10T13:23:25+00:00",
-    "sequence": 18,
+    "updated": "2026-12-10T13:29:49+00:00",
+    "sequence": 20,
     "broadcast": {
       "DE": [
         {
@@ -11622,8 +11622,8 @@
     "adapter": "MotoGP 2027",
     "status": "TENTATIVE",
     "verified": true,
-    "updated": "2026-12-10T13:23:25+00:00",
-    "sequence": 17,
+    "updated": "2026-12-10T13:29:49+00:00",
+    "sequence": 19,
     "broadcast": {
       "DE": [
         {
@@ -12027,8 +12027,8 @@
     "adapter": "MotoGP 2027",
     "status": "TENTATIVE",
     "verified": true,
-    "updated": "2026-12-10T13:23:25+00:00",
-    "sequence": 17,
+    "updated": "2026-12-10T13:29:49+00:00",
+    "sequence": 19,
     "broadcast": {
       "DE": [
         {
@@ -12494,8 +12494,8 @@
     "status": "CONFIRMED",
     "adapter": "Formel 1 2027",
     "verified": true,
-    "updated": "2026-12-10T13:23:25+00:00",
-    "sequence": 17,
+    "updated": "2026-12-10T13:29:49+00:00",
+    "sequence": 19,
     "broadcast": {
       "DE": [
         {
@@ -12542,8 +12542,8 @@
     "status": "CONFIRMED",
     "adapter": "Formel 1 2027",
     "verified": true,
-    "updated": "2026-12-10T13:23:25+00:00",
-    "sequence": 17,
+    "updated": "2026-12-10T13:29:49+00:00",
+    "sequence": 19,
     "broadcast": {
       "DE": [
         {
@@ -12723,8 +12723,8 @@
     "status": "CONFIRMED",
     "adapter": "Formel 1 2027",
     "verified": true,
-    "updated": "2026-12-10T13:23:25+00:00",
-    "sequence": 18,
+    "updated": "2026-12-10T13:29:49+00:00",
+    "sequence": 20,
     "broadcast": {
       "DE": [
         {
@@ -12789,8 +12789,8 @@
     "status": "CONFIRMED",
     "adapter": "Formel 1 2027",
     "verified": true,
-    "updated": "2026-12-10T13:23:25+00:00",
-    "sequence": 18,
+    "updated": "2026-12-10T13:29:49+00:00",
+    "sequence": 20,
     "broadcast": {
       "DE": [
         {
@@ -12981,8 +12981,8 @@
     "status": "CONFIRMED",
     "adapter": "Formel 1 2027",
     "verified": true,
-    "updated": "2026-12-10T13:23:25+00:00",
-    "sequence": 18,
+    "updated": "2026-12-10T13:29:49+00:00",
+    "sequence": 20,
     "broadcast": {
       "DE": [
         {
@@ -13088,8 +13088,8 @@
     "adapter": "MotoGP 2027",
     "status": "TENTATIVE",
     "verified": true,
-    "updated": "2026-12-10T13:23:25+00:00",
-    "sequence": 17,
+    "updated": "2026-12-10T13:29:49+00:00",
+    "sequence": 19,
     "broadcast": {
       "DE": [
         {
@@ -13664,8 +13664,8 @@
     "status": "CONFIRMED",
     "adapter": "Formel 1 2027",
     "verified": true,
-    "updated": "2026-12-10T13:23:25+00:00",
-    "sequence": 17,
+    "updated": "2026-12-10T13:29:49+00:00",
+    "sequence": 19,
     "broadcast": {
       "DE": [
         {
@@ -13712,8 +13712,8 @@
     "status": "CONFIRMED",
     "adapter": "Formel 1 2027",
     "verified": true,
-    "updated": "2026-12-10T13:23:25+00:00",
-    "sequence": 17,
+    "updated": "2026-12-10T13:29:49+00:00",
+    "sequence": 19,
     "broadcast": {
       "DE": [
         {
@@ -13921,8 +13921,8 @@
     "status": "CONFIRMED",
     "adapter": "Formel 1 2027",
     "verified": true,
-    "updated": "2026-12-10T13:23:25+00:00",
-    "sequence": 18,
+    "updated": "2026-12-10T13:29:49+00:00",
+    "sequence": 20,
     "broadcast": {
       "DE": [
         {
@@ -13969,8 +13969,8 @@
     "status": "CONFIRMED",
     "adapter": "Formel 1 2027",
     "verified": true,
-    "updated": "2026-12-10T13:23:25+00:00",
-    "sequence": 18,
+    "updated": "2026-12-10T13:29:49+00:00",
+    "sequence": 20,
     "broadcast": {
       "DE": [
         {
@@ -14134,8 +14134,8 @@
     "status": "CONFIRMED",
     "adapter": "Formel 1 2027",
     "verified": true,
-    "updated": "2026-12-10T13:23:25+00:00",
-    "sequence": 18,
+    "updated": "2026-12-10T13:29:49+00:00",
+    "sequence": 20,
     "broadcast": {
       "DE": [
         {
@@ -14373,8 +14373,8 @@
     "adapter": "MotoGP 2027",
     "status": "TENTATIVE",
     "verified": true,
-    "updated": "2026-12-10T13:23:25+00:00",
-    "sequence": 17,
+    "updated": "2026-12-10T13:29:49+00:00",
+    "sequence": 19,
     "broadcast": {
       "DE": [
         {
@@ -15464,8 +15464,8 @@
     "status": "CONFIRMED",
     "adapter": "Formel 1 2027",
     "verified": true,
-    "updated": "2026-12-10T13:23:25+00:00",
-    "sequence": 17,
+    "updated": "2026-12-10T13:29:49+00:00",
+    "sequence": 19,
     "broadcast": {
       "DE": [
         {
@@ -15512,8 +15512,8 @@
     "status": "CONFIRMED",
     "adapter": "Formel 1 2027",
     "verified": true,
-    "updated": "2026-12-10T13:23:25+00:00",
-    "sequence": 17,
+    "updated": "2026-12-10T13:29:49+00:00",
+    "sequence": 19,
     "broadcast": {
       "DE": [
         {
@@ -15654,8 +15654,8 @@
     "status": "CONFIRMED",
     "adapter": "Formel 1 2027",
     "verified": true,
-    "updated": "2026-12-10T13:23:25+00:00",
-    "sequence": 17,
+    "updated": "2026-12-10T13:29:49+00:00",
+    "sequence": 19,
     "broadcast": {
       "DE": [
         {
@@ -15702,8 +15702,8 @@
     "status": "CONFIRMED",
     "adapter": "Formel 1 2027",
     "verified": true,
-    "updated": "2026-12-10T13:23:25+00:00",
-    "sequence": 18,
+    "updated": "2026-12-10T13:29:49+00:00",
+    "sequence": 20,
     "broadcast": {
       "DE": [
         {
@@ -15768,8 +15768,8 @@
     "status": "CONFIRMED",
     "adapter": "Formel 1 2027",
     "verified": true,
-    "updated": "2026-12-10T13:23:25+00:00",
-    "sequence": 18,
+    "updated": "2026-12-10T13:29:49+00:00",
+    "sequence": 20,
     "broadcast": {
       "DE": [
         {
@@ -15950,8 +15950,8 @@
     "adapter": "MotoGP 2027",
     "status": "TENTATIVE",
     "verified": true,
-    "updated": "2026-12-10T13:23:25+00:00",
-    "sequence": 17,
+    "updated": "2026-12-10T13:29:49+00:00",
+    "sequence": 19,
     "broadcast": {
       "DE": [
         {
@@ -16555,8 +16555,8 @@
     "status": "CONFIRMED",
     "adapter": "Formel 1 2027",
     "verified": true,
-    "updated": "2026-12-10T13:23:25+00:00",
-    "sequence": 17,
+    "updated": "2026-12-10T13:29:49+00:00",
+    "sequence": 19,
     "broadcast": {
       "DE": [
         {
@@ -16603,8 +16603,8 @@
     "status": "CONFIRMED",
     "adapter": "Formel 1 2027",
     "verified": true,
-    "updated": "2026-12-10T13:23:25+00:00",
-    "sequence": 17,
+    "updated": "2026-12-10T13:29:49+00:00",
+    "sequence": 19,
     "broadcast": {
       "DE": [
         {
@@ -16803,8 +16803,8 @@
     "status": "CONFIRMED",
     "adapter": "Formel 1 2027",
     "verified": true,
-    "updated": "2026-12-10T13:23:25+00:00",
-    "sequence": 18,
+    "updated": "2026-12-10T13:29:49+00:00",
+    "sequence": 20,
     "broadcast": {
       "DE": [
         {
@@ -16851,8 +16851,8 @@
     "status": "CONFIRMED",
     "adapter": "Formel 1 2027",
     "verified": true,
-    "updated": "2026-12-10T13:23:25+00:00",
-    "sequence": 18,
+    "updated": "2026-12-10T13:29:49+00:00",
+    "sequence": 20,
     "broadcast": {
       "DE": [
         {
@@ -16978,8 +16978,8 @@
     "status": "CONFIRMED",
     "adapter": "Formel 1 2027",
     "verified": true,
-    "updated": "2026-12-10T13:23:25+00:00",
-    "sequence": 18,
+    "updated": "2026-12-10T13:29:49+00:00",
+    "sequence": 20,
     "broadcast": {
       "DE": [
         {
@@ -17198,8 +17198,8 @@
     "adapter": "MotoGP 2027",
     "status": "TENTATIVE",
     "verified": true,
-    "updated": "2026-12-10T13:23:25+00:00",
-    "sequence": 17,
+    "updated": "2026-12-10T13:29:49+00:00",
+    "sequence": 19,
     "broadcast": {
       "DE": [
         {
@@ -17326,8 +17326,8 @@
     "status": "CONFIRMED",
     "adapter": "Formel 1 2027",
     "verified": true,
-    "updated": "2026-12-10T13:23:25+00:00",
-    "sequence": 17,
+    "updated": "2026-12-10T13:29:49+00:00",
+    "sequence": 19,
     "broadcast": {
       "DE": [
         {
@@ -17374,8 +17374,8 @@
     "status": "CONFIRMED",
     "adapter": "Formel 1 2027",
     "verified": true,
-    "updated": "2026-12-10T13:23:25+00:00",
-    "sequence": 17,
+    "updated": "2026-12-10T13:29:49+00:00",
+    "sequence": 19,
     "broadcast": {
       "DE": [
         {
@@ -17554,8 +17554,8 @@
     "status": "CONFIRMED",
     "adapter": "Formel 1 2027",
     "verified": true,
-    "updated": "2026-12-10T13:23:25+00:00",
-    "sequence": 17,
+    "updated": "2026-12-10T13:29:49+00:00",
+    "sequence": 19,
     "broadcast": {
       "DE": [
         {
@@ -17602,8 +17602,8 @@
     "status": "CONFIRMED",
     "adapter": "Formel 1 2027",
     "verified": true,
-    "updated": "2026-12-10T13:23:25+00:00",
-    "sequence": 18,
+    "updated": "2026-12-10T13:29:49+00:00",
+    "sequence": 20,
     "broadcast": {
       "DE": [
         {
@@ -17686,8 +17686,8 @@
     "status": "CONFIRMED",
     "adapter": "Formel 1 2027",
     "verified": true,
-    "updated": "2026-12-10T13:23:25+00:00",
-    "sequence": 18,
+    "updated": "2026-12-10T13:29:49+00:00",
+    "sequence": 20,
     "broadcast": {
       "DE": [
         {
@@ -17774,8 +17774,8 @@
     "adapter": "MotoGP 2027",
     "status": "TENTATIVE",
     "verified": true,
-    "updated": "2026-12-10T13:23:25+00:00",
-    "sequence": 17,
+    "updated": "2026-12-10T13:29:49+00:00",
+    "sequence": 19,
     "broadcast": {
       "DE": [
         {
@@ -18019,8 +18019,8 @@
     "status": "CONFIRMED",
     "adapter": "Formel 1 2027",
     "verified": true,
-    "updated": "2026-12-10T13:23:25+00:00",
-    "sequence": 17,
+    "updated": "2026-12-10T13:29:49+00:00",
+    "sequence": 19,
     "broadcast": {
       "DE": [
         {
@@ -18067,8 +18067,8 @@
     "status": "CONFIRMED",
     "adapter": "Formel 1 2027",
     "verified": true,
-    "updated": "2026-12-10T13:23:25+00:00",
-    "sequence": 17,
+    "updated": "2026-12-10T13:29:49+00:00",
+    "sequence": 19,
     "broadcast": {
       "DE": [
         {
@@ -18133,8 +18133,8 @@
     "status": "CONFIRMED",
     "adapter": "Formel 1 2027",
     "verified": true,
-    "updated": "2026-12-10T13:23:25+00:00",
-    "sequence": 17,
+    "updated": "2026-12-10T13:29:49+00:00",
+    "sequence": 19,
     "broadcast": {
       "DE": [
         {
@@ -18181,8 +18181,8 @@
     "status": "CONFIRMED",
     "adapter": "Formel 1 2027",
     "verified": true,
-    "updated": "2026-12-10T13:23:25+00:00",
-    "sequence": 18,
+    "updated": "2026-12-10T13:29:49+00:00",
+    "sequence": 20,
     "broadcast": {
       "DE": [
         {
@@ -18322,8 +18322,8 @@
     "status": "CONFIRMED",
     "adapter": "Formel 1 2027",
     "verified": true,
-    "updated": "2026-12-10T13:23:25+00:00",
-    "sequence": 18,
+    "updated": "2026-12-10T13:29:49+00:00",
+    "sequence": 20,
     "broadcast": {
       "DE": [
         {
@@ -18388,8 +18388,8 @@
     "status": "CONFIRMED",
     "adapter": "Formel 1 2027",
     "verified": true,
-    "updated": "2026-12-10T13:23:25+00:00",
-    "sequence": 17,
+    "updated": "2026-12-10T13:29:49+00:00",
+    "sequence": 19,
     "broadcast": {
       "DE": [
         {
@@ -18436,8 +18436,8 @@
     "status": "CONFIRMED",
     "adapter": "Formel 1 2027",
     "verified": true,
-    "updated": "2026-12-10T13:23:25+00:00",
-    "sequence": 17,
+    "updated": "2026-12-10T13:29:49+00:00",
+    "sequence": 19,
     "broadcast": {
       "DE": [
         {
@@ -18502,8 +18502,8 @@
     "status": "CONFIRMED",
     "adapter": "Formel 1 2027",
     "verified": true,
-    "updated": "2026-12-10T13:23:25+00:00",
-    "sequence": 17,
+    "updated": "2026-12-10T13:29:49+00:00",
+    "sequence": 19,
     "broadcast": {
       "DE": [
         {
@@ -18550,8 +18550,8 @@
     "status": "CONFIRMED",
     "adapter": "Formel 1 2027",
     "verified": true,
-    "updated": "2026-12-10T13:23:25+00:00",
-    "sequence": 18,
+    "updated": "2026-12-10T13:29:49+00:00",
+    "sequence": 20,
     "broadcast": {
       "DE": [
         {
@@ -18639,8 +18639,8 @@
     "status": "CONFIRMED",
     "adapter": "Formel 1 2027",
     "verified": true,
-    "updated": "2026-12-10T13:23:25+00:00",
-    "sequence": 18,
+    "updated": "2026-12-10T13:29:49+00:00",
+    "sequence": 20,
     "broadcast": {
       "DE": [
         {
@@ -18879,8 +18879,8 @@
     "adapter": "MotoGP 2027",
     "status": "TENTATIVE",
     "verified": true,
-    "updated": "2026-12-10T13:23:25+00:00",
-    "sequence": 17,
+    "updated": "2026-12-10T13:29:49+00:00",
+    "sequence": 19,
     "broadcast": {
       "DE": [
         {
@@ -19448,8 +19448,8 @@
     "adapter": "MotoGP 2027",
     "status": "TENTATIVE",
     "verified": true,
-    "updated": "2026-12-10T13:23:25+00:00",
-    "sequence": 17,
+    "updated": "2026-12-10T13:29:49+00:00",
+    "sequence": 19,
     "broadcast": {
       "DE": [
         {
@@ -19677,8 +19677,8 @@
     "status": "CONFIRMED",
     "adapter": "Formel 1 2027",
     "verified": true,
-    "updated": "2026-12-10T13:23:25+00:00",
-    "sequence": 17,
+    "updated": "2026-12-10T13:29:49+00:00",
+    "sequence": 19,
     "broadcast": {
       "DE": [
         {
@@ -19725,8 +19725,8 @@
     "status": "CONFIRMED",
     "adapter": "Formel 1 2027",
     "verified": true,
-    "updated": "2026-12-10T13:23:25+00:00",
-    "sequence": 17,
+    "updated": "2026-12-10T13:29:49+00:00",
+    "sequence": 19,
     "broadcast": {
       "DE": [
         {
@@ -19848,8 +19848,8 @@
     "status": "CONFIRMED",
     "adapter": "Formel 1 2027",
     "verified": true,
-    "updated": "2026-12-10T13:23:25+00:00",
-    "sequence": 18,
+    "updated": "2026-12-10T13:29:49+00:00",
+    "sequence": 20,
     "broadcast": {
       "DE": [
         {
@@ -19896,8 +19896,8 @@
     "status": "CONFIRMED",
     "adapter": "Formel 1 2027",
     "verified": true,
-    "updated": "2026-12-10T13:23:25+00:00",
-    "sequence": 18,
+    "updated": "2026-12-10T13:29:49+00:00",
+    "sequence": 20,
     "broadcast": {
       "DE": [
         {
@@ -20004,8 +20004,8 @@
     "status": "CONFIRMED",
     "adapter": "Formel 1 2027",
     "verified": true,
-    "updated": "2026-12-10T13:23:25+00:00",
-    "sequence": 18,
+    "updated": "2026-12-10T13:29:49+00:00",
+    "sequence": 20,
     "broadcast": {
       "DE": [
         {
@@ -20054,8 +20054,8 @@
     "adapter": "MotoGP 2027",
     "status": "TENTATIVE",
     "verified": true,
-    "updated": "2026-12-10T13:23:25+00:00",
-    "sequence": 17,
+    "updated": "2026-12-10T13:29:49+00:00",
+    "sequence": 19,
     "broadcast": {
       "DE": [
         {
@@ -20125,8 +20125,8 @@
     "status": "CONFIRMED",
     "adapter": "Formel 1 2027",
     "verified": true,
-    "updated": "2026-12-10T13:23:25+00:00",
-    "sequence": 17,
+    "updated": "2026-12-10T13:29:49+00:00",
+    "sequence": 19,
     "broadcast": {
       "DE": [
         {
@@ -20173,8 +20173,8 @@
     "status": "CONFIRMED",
     "adapter": "Formel 1 2027",
     "verified": true,
-    "updated": "2026-12-10T13:23:25+00:00",
-    "sequence": 17,
+    "updated": "2026-12-10T13:29:49+00:00",
+    "sequence": 19,
     "broadcast": {
       "DE": [
         {
@@ -20505,8 +20505,8 @@
     "status": "CONFIRMED",
     "adapter": "Formel 1 2027",
     "verified": true,
-    "updated": "2026-12-10T13:23:25+00:00",
-    "sequence": 17,
+    "updated": "2026-12-10T13:29:49+00:00",
+    "sequence": 19,
     "broadcast": {
       "DE": [
         {
@@ -20610,8 +20610,8 @@
     "status": "CONFIRMED",
     "adapter": "Formel 1 2027",
     "verified": true,
-    "updated": "2026-12-10T13:23:25+00:00",
-    "sequence": 18,
+    "updated": "2026-12-10T13:29:49+00:00",
+    "sequence": 20,
     "broadcast": {
       "DE": [
         {
@@ -21076,8 +21076,8 @@
     "status": "CONFIRMED",
     "adapter": "Formel 1 2027",
     "verified": true,
-    "updated": "2026-12-10T13:23:25+00:00",
-    "sequence": 18,
+    "updated": "2026-12-10T13:29:49+00:00",
+    "sequence": 20,
     "broadcast": {
       "DE": [
         {
@@ -22114,8 +22114,8 @@
     "adapter": "MotoGP 2027",
     "status": "TENTATIVE",
     "verified": true,
-    "updated": "2026-12-10T13:23:25+00:00",
-    "sequence": 17,
+    "updated": "2026-12-10T13:29:49+00:00",
+    "sequence": 19,
     "broadcast": {
       "DE": [
         {
@@ -23206,8 +23206,8 @@
     "status": "CONFIRMED",
     "adapter": "Formel 1 2027",
     "verified": true,
-    "updated": "2026-12-10T13:23:25+00:00",
-    "sequence": 17,
+    "updated": "2026-12-10T13:29:49+00:00",
+    "sequence": 19,
     "broadcast": {
       "DE": [
         {
@@ -23254,8 +23254,8 @@
     "status": "CONFIRMED",
     "adapter": "Formel 1 2027",
     "verified": true,
-    "updated": "2026-12-10T13:23:25+00:00",
-    "sequence": 17,
+    "updated": "2026-12-10T13:29:49+00:00",
+    "sequence": 19,
     "broadcast": {
       "DE": [
         {
@@ -23512,8 +23512,8 @@
     "status": "CONFIRMED",
     "adapter": "Formel 1 2027",
     "verified": true,
-    "updated": "2026-12-10T13:23:25+00:00",
-    "sequence": 17,
+    "updated": "2026-12-10T13:29:49+00:00",
+    "sequence": 19,
     "broadcast": {
       "DE": [
         {
@@ -23560,8 +23560,8 @@
     "status": "CONFIRMED",
     "adapter": "Formel 1 2027",
     "verified": true,
-    "updated": "2026-12-10T13:23:25+00:00",
-    "sequence": 18,
+    "updated": "2026-12-10T13:29:49+00:00",
+    "sequence": 20,
     "broadcast": {
       "DE": [
         {
@@ -23790,8 +23790,8 @@
     "status": "CONFIRMED",
     "adapter": "Formel 1 2027",
     "verified": true,
-    "updated": "2026-12-10T13:23:25+00:00",
-    "sequence": 18,
+    "updated": "2026-12-10T13:29:49+00:00",
+    "sequence": 20,
     "broadcast": {
       "DE": [
         {
@@ -24531,8 +24531,8 @@
     "adapter": "MotoGP 2027",
     "status": "TENTATIVE",
     "verified": true,
-    "updated": "2026-12-10T13:23:25+00:00",
-    "sequence": 17,
+    "updated": "2026-12-10T13:29:49+00:00",
+    "sequence": 19,
     "broadcast": {
       "DE": [
         {
@@ -24565,8 +24565,8 @@
     "status": "CONFIRMED",
     "adapter": "Formel 1 2027",
     "verified": true,
-    "updated": "2026-12-10T13:23:25+00:00",
-    "sequence": 17,
+    "updated": "2026-12-10T13:29:49+00:00",
+    "sequence": 19,
     "broadcast": {
       "DE": [
         {
@@ -24613,8 +24613,8 @@
     "status": "CONFIRMED",
     "adapter": "Formel 1 2027",
     "verified": true,
-    "updated": "2026-12-10T13:23:25+00:00",
-    "sequence": 17,
+    "updated": "2026-12-10T13:29:49+00:00",
+    "sequence": 19,
     "broadcast": {
       "DE": [
         {
@@ -24871,8 +24871,8 @@
     "status": "CONFIRMED",
     "adapter": "Formel 1 2027",
     "verified": true,
-    "updated": "2026-12-10T13:23:25+00:00",
-    "sequence": 17,
+    "updated": "2026-12-10T13:29:49+00:00",
+    "sequence": 19,
     "broadcast": {
       "DE": [
         {
@@ -24919,8 +24919,8 @@
     "status": "CONFIRMED",
     "adapter": "Formel 1 2027",
     "verified": true,
-    "updated": "2026-12-10T13:23:25+00:00",
-    "sequence": 18,
+    "updated": "2026-12-10T13:29:49+00:00",
+    "sequence": 20,
     "broadcast": {
       "DE": [
         {
@@ -25149,8 +25149,8 @@
     "status": "CONFIRMED",
     "adapter": "Formel 1 2027",
     "verified": true,
-    "updated": "2026-12-10T13:23:25+00:00",
-    "sequence": 18,
+    "updated": "2026-12-10T13:29:49+00:00",
+    "sequence": 20,
     "broadcast": {
       "DE": [
         {
@@ -25702,8 +25702,8 @@
     "status": "CONFIRMED",
     "adapter": "Formel 1 2027",
     "verified": true,
-    "updated": "2026-12-10T13:23:25+00:00",
-    "sequence": 17,
+    "updated": "2026-12-10T13:29:49+00:00",
+    "sequence": 19,
     "broadcast": {
       "DE": [
         {
@@ -25750,8 +25750,8 @@
     "status": "CONFIRMED",
     "adapter": "Formel 1 2027",
     "verified": true,
-    "updated": "2026-12-10T13:23:25+00:00",
-    "sequence": 17,
+    "updated": "2026-12-10T13:29:49+00:00",
+    "sequence": 19,
     "broadcast": {
       "DE": [
         {
@@ -25817,8 +25817,8 @@
     "status": "CONFIRMED",
     "adapter": "Formel 1 2027",
     "verified": true,
-    "updated": "2026-12-10T13:23:25+00:00",
-    "sequence": 17,
+    "updated": "2026-12-10T13:29:49+00:00",
+    "sequence": 19,
     "broadcast": {
       "DE": [
         {
@@ -25865,8 +25865,8 @@
     "status": "CONFIRMED",
     "adapter": "Formel 1 2027",
     "verified": true,
-    "updated": "2026-12-10T13:23:25+00:00",
-    "sequence": 18,
+    "updated": "2026-12-10T13:29:49+00:00",
+    "sequence": 20,
     "broadcast": {
       "DE": [
         {
@@ -25987,8 +25987,8 @@
     "status": "CONFIRMED",
     "adapter": "Formel 1 2027",
     "verified": true,
-    "updated": "2026-12-10T13:23:25+00:00",
-    "sequence": 18,
+    "updated": "2026-12-10T13:29:49+00:00",
+    "sequence": 20,
     "broadcast": {
       "DE": [
         {
@@ -26037,8 +26037,8 @@
     "adapter": "MotoGP 2027",
     "status": "TENTATIVE",
     "verified": true,
-    "updated": "2026-12-10T13:23:25+00:00",
-    "sequence": 17,
+    "updated": "2026-12-10T13:29:49+00:00",
+    "sequence": 19,
     "broadcast": {
       "DE": [
         {
@@ -26146,8 +26146,8 @@
     "adapter": "MotoGP 2027",
     "status": "TENTATIVE",
     "verified": true,
-    "updated": "2026-12-10T13:23:25+00:00",
-    "sequence": 17,
+    "updated": "2026-12-10T13:29:49+00:00",
+    "sequence": 19,
     "broadcast": {
       "DE": [
         {
@@ -26180,8 +26180,8 @@
     "status": "CONFIRMED",
     "adapter": "Formel 1 2027",
     "verified": true,
-    "updated": "2026-12-10T13:23:25+00:00",
-    "sequence": 17,
+    "updated": "2026-12-10T13:29:49+00:00",
+    "sequence": 19,
     "broadcast": {
       "DE": [
         {
@@ -26228,8 +26228,8 @@
     "status": "CONFIRMED",
     "adapter": "Formel 1 2027",
     "verified": true,
-    "updated": "2026-12-10T13:23:25+00:00",
-    "sequence": 17,
+    "updated": "2026-12-10T13:29:49+00:00",
+    "sequence": 19,
     "broadcast": {
       "DE": [
         {
@@ -26276,8 +26276,8 @@
     "status": "CONFIRMED",
     "adapter": "Formel 1 2027",
     "verified": true,
-    "updated": "2026-12-10T13:23:25+00:00",
-    "sequence": 17,
+    "updated": "2026-12-10T13:29:49+00:00",
+    "sequence": 19,
     "broadcast": {
       "DE": [
         {
@@ -26324,8 +26324,8 @@
     "status": "CONFIRMED",
     "adapter": "Formel 1 2027",
     "verified": true,
-    "updated": "2026-12-10T13:23:25+00:00",
-    "sequence": 18,
+    "updated": "2026-12-10T13:29:49+00:00",
+    "sequence": 20,
     "broadcast": {
       "DE": [
         {
@@ -26409,8 +26409,8 @@
     "status": "CONFIRMED",
     "adapter": "Formel 1 2027",
     "verified": true,
-    "updated": "2026-12-10T13:23:25+00:00",
-    "sequence": 18,
+    "updated": "2026-12-10T13:29:49+00:00",
+    "sequence": 20,
     "broadcast": {
       "DE": [
         {
@@ -26459,8 +26459,8 @@
     "adapter": "MotoGP 2027",
     "status": "TENTATIVE",
     "verified": true,
-    "updated": "2026-12-10T13:23:25+00:00",
-    "sequence": 17,
+    "updated": "2026-12-10T13:29:49+00:00",
+    "sequence": 19,
     "broadcast": {
       "DE": [
         {
@@ -26493,8 +26493,8 @@
     "status": "CONFIRMED",
     "adapter": "Formel 1 2027",
     "verified": true,
-    "updated": "2026-12-10T13:23:25+00:00",
-    "sequence": 17,
+    "updated": "2026-12-10T13:29:49+00:00",
+    "sequence": 19,
     "broadcast": {
       "DE": [
         {
@@ -26541,8 +26541,8 @@
     "status": "CONFIRMED",
     "adapter": "Formel 1 2027",
     "verified": true,
-    "updated": "2026-12-10T13:23:25+00:00",
-    "sequence": 17,
+    "updated": "2026-12-10T13:29:49+00:00",
+    "sequence": 19,
     "broadcast": {
       "DE": [
         {
@@ -26589,8 +26589,8 @@
     "status": "CONFIRMED",
     "adapter": "Formel 1 2027",
     "verified": true,
-    "updated": "2026-12-10T13:23:25+00:00",
-    "sequence": 17,
+    "updated": "2026-12-10T13:29:49+00:00",
+    "sequence": 19,
     "broadcast": {
       "DE": [
         {
@@ -26637,8 +26637,8 @@
     "status": "CONFIRMED",
     "adapter": "Formel 1 2027",
     "verified": true,
-    "updated": "2026-12-10T13:23:25+00:00",
-    "sequence": 18,
+    "updated": "2026-12-10T13:29:49+00:00",
+    "sequence": 20,
     "broadcast": {
       "DE": [
         {
@@ -26703,8 +26703,8 @@
     "status": "CONFIRMED",
     "adapter": "Formel 1 2027",
     "verified": true,
-    "updated": "2026-12-10T13:23:25+00:00",
-    "sequence": 18,
+    "updated": "2026-12-10T13:29:49+00:00",
+    "sequence": 20,
     "broadcast": {
       "DE": [
         {
@@ -26787,8 +26787,8 @@
     "status": "CONFIRMED",
     "adapter": "Formel 1 2027",
     "verified": true,
-    "updated": "2026-12-10T13:23:25+00:00",
-    "sequence": 17,
+    "updated": "2026-12-10T13:29:49+00:00",
+    "sequence": 19,
     "broadcast": {
       "DE": [
         {
@@ -26835,8 +26835,8 @@
     "status": "CONFIRMED",
     "adapter": "Formel 1 2027",
     "verified": true,
-    "updated": "2026-12-10T13:23:25+00:00",
-    "sequence": 17,
+    "updated": "2026-12-10T13:29:49+00:00",
+    "sequence": 19,
     "broadcast": {
       "DE": [
         {
@@ -26901,8 +26901,8 @@
     "status": "CONFIRMED",
     "adapter": "Formel 1 2027",
     "verified": true,
-    "updated": "2026-12-10T13:23:25+00:00",
-    "sequence": 18,
+    "updated": "2026-12-10T13:29:49+00:00",
+    "sequence": 20,
     "broadcast": {
       "DE": [
         {
@@ -26949,8 +26949,8 @@
     "status": "CONFIRMED",
     "adapter": "Formel 1 2027",
     "verified": true,
-    "updated": "2026-12-10T13:23:25+00:00",
-    "sequence": 18,
+    "updated": "2026-12-10T13:29:49+00:00",
+    "sequence": 20,
     "broadcast": {
       "DE": [
         {
@@ -27072,8 +27072,8 @@
     "status": "CONFIRMED",
     "adapter": "Formel 1 2027",
     "verified": true,
-    "updated": "2026-12-10T13:23:25+00:00",
-    "sequence": 18,
+    "updated": "2026-12-10T13:29:49+00:00",
+    "sequence": 20,
     "broadcast": {
       "DE": [
         {
@@ -27291,8 +27291,8 @@
     "adapter": "MotoGP 2027",
     "status": "TENTATIVE",
     "verified": true,
-    "updated": "2026-12-10T13:23:25+00:00",
-    "sequence": 17,
+    "updated": "2026-12-10T13:29:49+00:00",
+    "sequence": 19,
     "broadcast": {
       "DE": [
         {
@@ -28184,8 +28184,8 @@
     "status": "CONFIRMED",
     "adapter": "Formel 1 2027",
     "verified": true,
-    "updated": "2026-12-10T13:23:25+00:00",
-    "sequence": 17,
+    "updated": "2026-12-10T13:29:49+00:00",
+    "sequence": 19,
     "broadcast": {
       "DE": [
         {
@@ -28232,8 +28232,8 @@
     "status": "CONFIRMED",
     "adapter": "Formel 1 2027",
     "verified": true,
-    "updated": "2026-12-10T13:23:25+00:00",
-    "sequence": 17,
+    "updated": "2026-12-10T13:29:49+00:00",
+    "sequence": 19,
     "broadcast": {
       "DE": [
         {
@@ -28317,8 +28317,8 @@
     "status": "CONFIRMED",
     "adapter": "Formel 1 2027",
     "verified": true,
-    "updated": "2026-12-10T13:23:25+00:00",
-    "sequence": 17,
+    "updated": "2026-12-10T13:29:49+00:00",
+    "sequence": 19,
     "broadcast": {
       "DE": [
         {
@@ -28365,8 +28365,8 @@
     "status": "CONFIRMED",
     "adapter": "Formel 1 2027",
     "verified": true,
-    "updated": "2026-12-10T13:23:25+00:00",
-    "sequence": 18,
+    "updated": "2026-12-10T13:29:49+00:00",
+    "sequence": 20,
     "broadcast": {
       "DE": [
         {
@@ -28450,8 +28450,8 @@
     "status": "CONFIRMED",
     "adapter": "Formel 1 2027",
     "verified": true,
-    "updated": "2026-12-10T13:23:25+00:00",
-    "sequence": 18,
+    "updated": "2026-12-10T13:29:49+00:00",
+    "sequence": 20,
     "broadcast": {
       "DE": [
         {
@@ -28518,8 +28518,8 @@
     "adapter": "MotoGP 2027",
     "status": "TENTATIVE",
     "verified": true,
-    "updated": "2026-12-10T13:23:25+00:00",
-    "sequence": 17,
+    "updated": "2026-12-10T13:29:49+00:00",
+    "sequence": 19,
     "broadcast": {
       "DE": [
         {
@@ -28571,8 +28571,8 @@
     "status": "CONFIRMED",
     "adapter": "Formel 1 2027",
     "verified": true,
-    "updated": "2026-12-10T13:23:25+00:00",
-    "sequence": 17,
+    "updated": "2026-12-10T13:29:49+00:00",
+    "sequence": 19,
     "broadcast": {
       "DE": [
         {
@@ -28619,8 +28619,8 @@
     "status": "CONFIRMED",
     "adapter": "Formel 1 2027",
     "verified": true,
-    "updated": "2026-12-10T13:23:25+00:00",
-    "sequence": 17,
+    "updated": "2026-12-10T13:29:49+00:00",
+    "sequence": 19,
     "broadcast": {
       "DE": [
         {
@@ -28667,8 +28667,8 @@
     "status": "CONFIRMED",
     "adapter": "Formel 1 2027",
     "verified": true,
-    "updated": "2026-12-10T13:23:25+00:00",
-    "sequence": 18,
+    "updated": "2026-12-10T13:29:49+00:00",
+    "sequence": 20,
     "broadcast": {
       "DE": [
         {
@@ -28715,8 +28715,8 @@
     "status": "CONFIRMED",
     "adapter": "Formel 1 2027",
     "verified": true,
-    "updated": "2026-12-10T13:23:25+00:00",
-    "sequence": 18,
+    "updated": "2026-12-10T13:29:49+00:00",
+    "sequence": 20,
     "broadcast": {
       "DE": [
         {
@@ -28820,8 +28820,8 @@
     "status": "CONFIRMED",
     "adapter": "Formel 1 2027",
     "verified": true,
-    "updated": "2026-12-10T13:23:25+00:00",
-    "sequence": 18,
+    "updated": "2026-12-10T13:29:49+00:00",
+    "sequence": 20,
     "broadcast": {
       "DE": [
         {
@@ -28868,8 +28868,8 @@
     "status": "CONFIRMED",
     "adapter": "Formel 1 2027",
     "verified": true,
-    "updated": "2026-12-10T13:23:25+00:00",
-    "sequence": 17,
+    "updated": "2026-12-10T13:29:49+00:00",
+    "sequence": 19,
     "broadcast": {
       "DE": [
         {
@@ -28916,8 +28916,8 @@
     "status": "CONFIRMED",
     "adapter": "Formel 1 2027",
     "verified": true,
-    "updated": "2026-12-10T13:23:25+00:00",
-    "sequence": 17,
+    "updated": "2026-12-10T13:29:49+00:00",
+    "sequence": 19,
     "broadcast": {
       "DE": [
         {
@@ -28964,8 +28964,8 @@
     "status": "CONFIRMED",
     "adapter": "Formel 1 2027",
     "verified": true,
-    "updated": "2026-12-10T13:23:25+00:00",
-    "sequence": 18,
+    "updated": "2026-12-10T13:29:49+00:00",
+    "sequence": 20,
     "broadcast": {
       "DE": [
         {
@@ -29012,8 +29012,8 @@
     "status": "CONFIRMED",
     "adapter": "Formel 1 2027",
     "verified": true,
-    "updated": "2026-12-10T13:23:25+00:00",
-    "sequence": 18,
+    "updated": "2026-12-10T13:29:49+00:00",
+    "sequence": 20,
     "broadcast": {
       "DE": [
         {
@@ -29079,8 +29079,8 @@
     "status": "CONFIRMED",
     "adapter": "Formel 1 2027",
     "verified": true,
-    "updated": "2026-12-10T13:23:25+00:00",
-    "sequence": 18,
+    "updated": "2026-12-10T13:29:49+00:00",
+    "sequence": 20,
     "broadcast": {
       "DE": [
         {

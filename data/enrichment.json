@@ -239,5 +239,126 @@
     "source": "https://www.tff.org/Default.aspx?pageId=29&macId=317943",
     "start": "2027-01-24",
     "matches": {}
+  },
+  "barca-ucl-8": {
+    "checked": "2026-12-10T13:31:33.977030+00:00",
+    "source": "https://www.laliga.com/en-GB/clubs/fc-barcelona/next-matches",
+    "start": "2027-01-27T20:00:00+00:00",
+    "matches": {}
+  },
+  "laliga-104785": {
+    "checked": "2026-12-10T13:31:33.977030+00:00",
+    "source": "https://www.laliga.com/en-GB/clubs/real-madrid/next-matches",
+    "start": "2027-01-27T20:00:00+00:00",
+    "matches": {}
+  },
+  "ucl-2027-md8-Paris Saint-Germain": {
+    "checked": "2026-12-10T13:31:33.977030+00:00",
+    "source": "https://www.uefa.com/uefachampionsleague/news/02a8-2174c9e9019d-f909a77bd77a-1000--2026-27-champions-league-all-the-league-phase-fixtures-and-results-a/",
+    "start": "2027-01-27T21:00:00+01:00",
+    "matches": {}
+  },
+  "juve-uel-8": {
+    "checked": "2026-12-10T13:31:33.977030+00:00",
+    "source": "https://www.juventus.com/en/news/articles/bianconeri-s-europa-league-calendar-confirmed-29-08-26?appview=true",
+    "start": "2027-01-28T21:00:00+01:00",
+    "matches": {}
+  },
+  "barca-liga-22": {
+    "checked": "2026-12-10T13:31:33.977030+00:00",
+    "source": "https://www.laliga.com/en-GB/clubs/fc-barcelona/next-matches",
+    "start": "2027-01-31",
+    "matches": {}
+  },
+  "real-liga-22": {
+    "checked": "2026-12-10T13:31:33.977030+00:00",
+    "source": "https://www.laliga.com/en-GB/clubs/real-madrid/next-matches",
+    "start": "2027-01-31",
+    "matches": {}
+  },
+  "tff-317954": {
+    "checked": "2026-12-10T13:31:33.977030+00:00",
+    "source": "https://www.tff.org/Default.aspx?pageId=29&macId=317954",
+    "start": "2027-01-31",
+    "matches": {}
+  },
+  "ufc-336-main": {
+    "checked": "2026-12-10T13:31:33.977030+00:00",
+    "source": "https://www.ufc.com/event/ufc-336",
+    "start": "2027-01-31T02:00:00+00:00",
+    "matches": {}
+  },
+  "tff-317961": {
+    "checked": "2026-12-10T13:31:33.977030+00:00",
+    "source": "https://www.tff.org/Default.aspx?pageId=29&macId=317961",
+    "start": "2027-02-07",
+    "matches": {}
+  },
+  "wa-7249800": {
+    "checked": "2026-12-10T13:31:33.977030+00:00",
+    "source": "https://worldathletics.org/competition/calendar-results?startDate=2027-02-07&endDate=2027-02-07",
+    "start": "2027-02-07",
+    "matches": {}
+  },
+  "ufc-fight-night-february-06-2027-main": {
+    "checked": "2026-12-10T13:31:33.977030+00:00",
+    "source": "https://www.ufc.com/event/ufc-fight-night-february-06-2027",
+    "start": "2027-02-07T01:00:00+00:00",
+    "matches": {}
+  },
+  "wa-7245700": {
+    "checked": "2026-12-10T13:31:33.977030+00:00",
+    "source": "https://worldathletics.org/competition/calendar-results?startDate=2027-02-12&endDate=2027-02-13",
+    "start": "2027-02-13",
+    "matches": {}
+  },
+  "laliga-102488": {
+    "checked": "2026-12-10T13:31:33.977030+00:00",
+    "source": "https://www.laliga.com/en-GB/clubs/fc-barcelona/next-matches",
+    "start": "2027-02-14",
+    "matches": {}
+  },
+  "real-liga-24": {
+    "checked": "2026-12-10T13:31:33.977030+00:00",
+    "source": "https://www.laliga.com/en-GB/clubs/real-madrid/next-matches",
+    "start": "2027-02-14",
+    "matches": {}
+  },
+  "tff-317966": {
+    "checked": "2026-12-10T13:31:33.977030+00:00",
+    "source": "https://www.tff.org/Default.aspx?pageId=29&macId=317966",
+    "start": "2027-02-14",
+    "matches": {}
+  },
+  "wrc-wrc-rally-sweden-2027": {
+    "checked": "2026-12-10T13:31:33.977030+00:00",
+    "source": "https://www.wrc.com/en/calendar",
+    "start": "2027-02-18",
+    "matches": {},
+    "error": "HTTP Error 403: Forbidden"
+  },
+  "nba-allstar-27": {
+    "checked": "2026-12-10T13:31:33.977030+00:00",
+    "source": "https://pr.nba.com/2026-27-nba-regular-season-schedule/",
+    "start": "2027-02-19",
+    "matches": {}
+  },
+  "ufc-337-main": {
+    "checked": "2026-12-10T13:31:33.977030+00:00",
+    "source": "https://www.ufc.com/event/ufc-337",
+    "start": "2027-02-20T22:00:00+00:00",
+    "matches": {}
+  },
+  "barca-liga-25": {
+    "checked": "2026-12-10T13:31:33.977030+00:00",
+    "source": "https://www.laliga.com/en-GB/clubs/fc-barcelona/next-matches",
+    "start": "2027-02-21",
+    "matches": {}
+  },
+  "nascar-5700": {
+    "checked": "2026-12-10T13:31:33.977030+00:00",
+    "source": "https://cf.nascar.com/cacher/2027/race_list_basic.json",
+    "start": "2027-02-21",
+    "matches": {}
   }
 }
