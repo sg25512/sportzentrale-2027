@@ -26,15 +26,24 @@ def match(e,row):
         teams={x.get('homeAway'):names(x.get('team',{})) for x in comp.get('competitors',[])}
         if norm(e['home']) in teams.get('home',set()) and norm(e['away']) in teams.get('away',set()):return True
     return False
+def field(value,key):
+    return value.get(key,'') if isinstance(value,dict) else value if isinstance(value,str) else ''
 def broadcasts(row):
     for comp in row.get('competitions',[]):
-        for b in comp.get('geoBroadcasts',[]):
-            region=b.get('region',{}).get('id','')
-            market=b.get('market',{}).get('type','')
-            channel=b.get('media',{}).get('shortName')
-            # ESPN domestic market is US; international/unspecified not inferred.
-            if region in ('us','US') and market=='National' and channel:yield 'US',channel
+        if not isinstance(comp,dict):continue
+        for b in comp.get('geoBroadcasts') or []:
+            if not isinstance(b,dict):continue
+            region=field(b.get('region'),'id')
+            market=field(b.get('market'),'type')
+            channel=field(b.get('media'),'shortName')
+            if str(region).lower()=='us' and str(market).lower()=='national' and isinstance(channel,str) and channel.strip():
+                yield 'US',channel.strip()
+def self_test():
+    for region,market,media in [({'id':'us'},{'type':'National'},{'shortName':'Test TV'}),('us','National','Test TV')]:
+        assert list(broadcasts({'competitions':[{'geoBroadcasts':[{'region':region,'market':market,'media':media},'invalid',None]}]}))==[('US','Test TV')]
+    assert not list(broadcasts({'competitions':[{'geoBroadcasts':[{'region':'unknown','market':'National','media':'Test TV'}]}]}))
 def main():
+    self_test()
     path=ROOT/'data/events.json'
     events=json.loads(path.read_text())
     now=datetime.now(timezone.utc)
@@ -50,7 +59,7 @@ def main():
         for job,(url,rows,error) in zip(jobs,pool.map(fetch,jobs)):
             count=0
             for e in jobs[job]:
-                hits=[r for r in rows if match(e,r)]
+                hits=[r for r in rows if isinstance(r,dict) and match(e,r)]
                 if len(hits)!=1:continue
                 for code,channel in broadcasts(hits[0]):
                     b=e.setdefault('broadcast',{}).setdefault(code,[])
