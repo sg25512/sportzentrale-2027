@@ -1,0 +1,24 @@
+name: Sportkalender aktualisieren
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 */6 * * *'
+permissions:
+  contents: write
+concurrency:
+  group: sportkalender
+  cancel-in-progress: false
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/update_calendar.py
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add sportkalender.ics
+          if ! git diff --cached --quiet; then
+            git commit -m "Update sports calendar"
+            git push
+          fi
