@@ -52,5 +52,302 @@
     "sequence": 0,
     "source": "https://www.uefa.com/uefachampionsleague/news/02a6-20d57cfcd03e-407c22a7f465-1000--2026-27-champions-league-teams-dates-draws-format-final-/",
     "description": "Estadio Metropolitano, Madrid. Uhrzeit und TV DE/TR/UK/USA nicht verifiziert."
+  },
+  {
+    "id": "f1-2027-r1",
+    "title": "Formel 1: GP Bahrain",
+    "start": "2027-03-14",
+    "updated": "2026-12-10T12:00:00+01:00",
+    "sequence": 0,
+    "source": "https://www.fia.com/media-center/media_accreditation/Formula%20One%20World%20Championship",
+    "description": "Offiziell veröffentlichter Renntermin. Uhrzeit folgt. TV DE/TR/UK/USA noch nicht verifiziert."
+  },
+  {
+    "id": "f1-2027-r2",
+    "title": "Formel 1: GP Saudi-Arabien",
+    "start": "2027-03-21",
+    "updated": "2026-12-10T12:00:00+01:00",
+    "sequence": 0,
+    "source": "https://www.fia.com/media-center/media_accreditation/Formula%20One%20World%20Championship",
+    "description": "Offiziell veröffentlichter Renntermin. Uhrzeit folgt. TV DE/TR/UK/USA noch nicht verifiziert."
+  },
+  {
+    "id": "f1-2027-r3",
+    "title": "Formel 1: GP Australien",
+    "start": "2027-04-04",
+    "updated": "2026-12-10T12:00:00+01:00",
+    "sequence": 0,
+    "source": "https://www.fia.com/media-center/media_accreditation/Formula%20One%20World%20Championship",
+    "description": "Offiziell veröffentlichter Renntermin. Uhrzeit folgt. TV DE/TR/UK/USA noch nicht verifiziert."
+  },
+  {
+    "id": "f1-2027-r4",
+    "title": "Formel 1: GP Japan",
+    "start": "2027-04-11",
+    "updated": "2026-12-10T12:00:00+01:00",
+    "sequence": 0,
+    "source": "https://www.fia.com/media-center/media_accreditation/Formula%20One%20World%20Championship",
+    "description": "Offiziell veröffentlichter Renntermin. Uhrzeit folgt. TV DE/TR/UK/USA noch nicht verifiziert."
+  },
+  {
+    "id": "f1-2027-r5",
+    "title": "Formel 1: GP China",
+    "start": "2027-04-18",
+    "updated": "2026-12-10T12:00:00+01:00",
+    "sequence": 0,
+    "source": "https://www.fia.com/media-center/media_accreditation/Formula%20One%20World%20Championship",
+    "description": "Offiziell veröffentlichter Renntermin. Uhrzeit folgt. TV DE/TR/UK/USA noch nicht verifiziert."
+  },
+  {
+    "id": "f1-2027-r6",
+    "title": "Formel 1: GP Miami",
+    "start": "2027-05-02",
+    "updated": "2026-12-10T12:00:00+01:00",
+    "sequence": 0,
+    "source": "https://www.fia.com/media-center/media_accreditation/Formula%20One%20World%20Championship",
+    "description": "Offiziell veröffentlichter Renntermin. Uhrzeit folgt. TV DE/TR/UK/USA noch nicht verifiziert."
+  },
+  {
+    "id": "f1-2027-r7",
+    "title": "Formel 1: GP Kanada",
+    "start": "2027-05-23",
+    "updated": "2026-12-10T12:00:00+01:00",
+    "sequence": 0,
+    "source": "https://www.fia.com/media-center/media_accreditation/Formula%20One%20World%20Championship",
+    "description": "Offiziell veröffentlichter Renntermin. Uhrzeit folgt. TV DE/TR/UK/USA noch nicht verifiziert."
+  },
+  {
+    "id": "f1-2027-r8",
+    "title": "Formel 1: GP Monaco",
+    "start": "2027-06-06",
+    "updated": "2026-12-10T12:00:00+01:00",
+    "sequence": 0,
+    "source": "https://www.fia.com/media-center/media_accreditation/Formula%20One%20World%20Championship",
+    "description": "Offiziell veröffentlichter Renntermin. Uhrzeit folgt. TV DE/TR/UK/USA noch nicht verifiziert."
+  },
+  {
+    "id": "f1-2027-r9",
+    "title": "Formel 1: GP Portugal",
+    "start": "2027-06-20",
+    "updated": "2026-12-10T12:00:00+01:00",
+    "sequence": 0,
+    "source": "https://www.fia.com/media-center/media_accreditation/Formula%20One%20World%20Championship",
+    "description": "Offiziell veröffentlichter Renntermin. Uhrzeit folgt. TV DE/TR/UK/USA noch nicht verifiziert."
+  },
+  {
+    "id": "f1-2027-r10",
+    "title": "Formel 1: GP Großbritannien",
+    "start": "2027-07-04",
+    "updated": "2026-12-10T12:00:00+01:00",
+    "sequence": 0,
+    "source": "https://www.fia.com/media-center/media_accreditation/Formula%20One%20World%20Championship",
+    "description": "Offiziell veröffentlichter Renntermin. Uhrzeit folgt. TV DE/TR/UK/USA noch nicht verifiziert."
+  },
+  {
+    "id": "f1-2027-r11",
+    "title": "Formel 1: GP Österreich",
+    "start": "2027-07-11",
+    "updated": "2026-12-10T12:00:00+01:00",
+    "sequence": 0,
+    "source": "https://www.fia.com/media-center/media_accreditation/Formula%20One%20World%20Championship",
+    "description": "Offiziell veröffentlichter Renntermin. Uhrzeit folgt. TV DE/TR/UK/USA noch nicht verifiziert."
+  },
+  {
+    "id": "f1-2027-r12",
+    "title": "Formel 1: GP Belgien",
+    "start": "2027-07-25",
+    "updated": "2026-12-10T12:00:00+01:00",
+    "sequence": 0,
+    "source": "https://www.fia.com/media-center/media_accreditation/Formula%20One%20World%20Championship",
+    "description": "Offiziell veröffentlichter Renntermin. Uhrzeit folgt. TV DE/TR/UK/USA noch nicht verifiziert."
+  },
+  {
+    "id": "f1-2027-r13",
+    "title": "Formel 1: GP Ungarn",
+    "start": "2027-08-01",
+    "updated": "2026-12-10T12:00:00+01:00",
+    "sequence": 0,
+    "source": "https://www.fia.com/media-center/media_accreditation/Formula%20One%20World%20Championship",
+    "description": "Offiziell veröffentlichter Renntermin. Uhrzeit folgt. TV DE/TR/UK/USA noch nicht verifiziert."
+  },
+  {
+    "id": "f1-2027-r14",
+    "title": "Formel 1: GP Italien",
+    "start": "2027-09-05",
+    "updated": "2026-12-10T12:00:00+01:00",
+    "sequence": 0,
+    "source": "https://www.fia.com/media-center/media_accreditation/Formula%20One%20World%20Championship",
+    "description": "Offiziell veröffentlichter Renntermin. Uhrzeit folgt. TV DE/TR/UK/USA noch nicht verifiziert."
+  },
+  {
+    "id": "f1-2027-r15",
+    "title": "Formel 1: GP Spanien",
+    "start": "2027-09-12",
+    "updated": "2026-12-10T12:00:00+01:00",
+    "sequence": 0,
+    "source": "https://www.fia.com/media-center/media_accreditation/Formula%20One%20World%20Championship",
+    "description": "Offiziell veröffentlichter Renntermin. Uhrzeit folgt. TV DE/TR/UK/USA noch nicht verifiziert."
+  },
+  {
+    "id": "f1-2027-r16",
+    "title": "Formel 1: GP Aserbaidschan",
+    "start": "2027-09-26",
+    "updated": "2026-12-10T12:00:00+01:00",
+    "sequence": 0,
+    "source": "https://www.fia.com/media-center/media_accreditation/Formula%20One%20World%20Championship",
+    "description": "Offiziell veröffentlichter Renntermin. Uhrzeit folgt. TV DE/TR/UK/USA noch nicht verifiziert."
+  },
+  {
+    "id": "f1-2027-r17",
+    "title": "Formel 1: GP Türkei",
+    "start": "2027-10-03",
+    "updated": "2026-12-10T12:00:00+01:00",
+    "sequence": 0,
+    "source": "https://www.fia.com/media-center/media_accreditation/Formula%20One%20World%20Championship",
+    "description": "Offiziell veröffentlichter Renntermin. Uhrzeit folgt. TV DE/TR/UK/USA noch nicht verifiziert."
+  },
+  {
+    "id": "f1-2027-r18",
+    "title": "Formel 1: GP Singapur",
+    "start": "2027-10-10",
+    "updated": "2026-12-10T12:00:00+01:00",
+    "sequence": 0,
+    "source": "https://www.fia.com/media-center/media_accreditation/Formula%20One%20World%20Championship",
+    "description": "Offiziell veröffentlichter Renntermin. Uhrzeit folgt. TV DE/TR/UK/USA noch nicht verifiziert."
+  },
+  {
+    "id": "f1-2027-r19",
+    "title": "Formel 1: GP USA",
+    "start": "2027-10-24",
+    "updated": "2026-12-10T12:00:00+01:00",
+    "sequence": 0,
+    "source": "https://www.fia.com/media-center/media_accreditation/Formula%20One%20World%20Championship",
+    "description": "Offiziell veröffentlichter Renntermin. Uhrzeit folgt. TV DE/TR/UK/USA noch nicht verifiziert."
+  },
+  {
+    "id": "f1-2027-r20",
+    "title": "Formel 1: GP Mexiko",
+    "start": "2027-10-31",
+    "updated": "2026-12-10T12:00:00+01:00",
+    "sequence": 0,
+    "source": "https://www.fia.com/media-center/media_accreditation/Formula%20One%20World%20Championship",
+    "description": "Offiziell veröffentlichter Renntermin. Uhrzeit folgt. TV DE/TR/UK/USA noch nicht verifiziert."
+  },
+  {
+    "id": "f1-2027-r21",
+    "title": "Formel 1: GP São Paulo",
+    "start": "2027-11-07",
+    "updated": "2026-12-10T12:00:00+01:00",
+    "sequence": 0,
+    "source": "https://www.fia.com/media-center/media_accreditation/Formula%20One%20World%20Championship",
+    "description": "Offiziell veröffentlichter Renntermin. Uhrzeit folgt. TV DE/TR/UK/USA noch nicht verifiziert."
+  },
+  {
+    "id": "f1-2027-r22",
+    "title": "Formel 1: GP Las Vegas",
+    "start": "2027-11-20",
+    "updated": "2026-12-10T12:00:00+01:00",
+    "sequence": 0,
+    "source": "https://www.fia.com/media-center/media_accreditation/Formula%20One%20World%20Championship",
+    "description": "Offiziell veröffentlichter Renntermin. Uhrzeit folgt. TV DE/TR/UK/USA noch nicht verifiziert."
+  },
+  {
+    "id": "f1-2027-r23",
+    "title": "Formel 1: GP Katar",
+    "start": "2027-12-05",
+    "updated": "2026-12-10T12:00:00+01:00",
+    "sequence": 0,
+    "source": "https://www.fia.com/media-center/media_accreditation/Formula%20One%20World%20Championship",
+    "description": "Offiziell veröffentlichter Renntermin. Uhrzeit folgt. TV DE/TR/UK/USA noch nicht verifiziert."
+  },
+  {
+    "id": "f1-2027-r24",
+    "title": "Formel 1: GP Abu Dhabi",
+    "start": "2027-12-12",
+    "updated": "2026-12-10T12:00:00+01:00",
+    "sequence": 0,
+    "source": "https://www.fia.com/media-center/media_accreditation/Formula%20One%20World%20Championship",
+    "description": "Offiziell veröffentlichter Renntermin. Uhrzeit folgt. TV DE/TR/UK/USA noch nicht verifiziert."
+  },
+  {
+    "id": "wec-2027-r1",
+    "title": "WEC: Katar 1812 km",
+    "start": "2027-03-27",
+    "updated": "2026-12-10T12:00:00+01:00",
+    "sequence": 0,
+    "source": "https://www.fiawec.com/en/news/new-manufacturers-and-models-highlight-2027-fia-wec-entry-list/13993",
+    "description": "Offiziell veröffentlichter Renntermin. Uhrzeit folgt. TV DE/TR/UK/USA noch nicht verifiziert."
+  },
+  {
+    "id": "wec-2027-r2",
+    "title": "WEC: 6 Stunden Imola",
+    "start": "2027-04-11",
+    "updated": "2026-12-10T12:00:00+01:00",
+    "sequence": 0,
+    "source": "https://www.fiawec.com/en/news/new-manufacturers-and-models-highlight-2027-fia-wec-entry-list/13993",
+    "description": "Offiziell veröffentlichter Renntermin. Uhrzeit folgt. TV DE/TR/UK/USA noch nicht verifiziert."
+  },
+  {
+    "id": "wec-2027-r3",
+    "title": "WEC: 6 Stunden Silverstone",
+    "start": "2027-04-25",
+    "updated": "2026-12-10T12:00:00+01:00",
+    "sequence": 0,
+    "source": "https://www.fiawec.com/en/news/new-manufacturers-and-models-highlight-2027-fia-wec-entry-list/13993",
+    "description": "Offiziell veröffentlichter Renntermin. Uhrzeit folgt. TV DE/TR/UK/USA noch nicht verifiziert."
+  },
+  {
+    "id": "wec-2027-r4",
+    "title": "WEC: 6 Stunden Spa",
+    "start": "2027-05-15",
+    "updated": "2026-12-10T12:00:00+01:00",
+    "sequence": 0,
+    "source": "https://www.fiawec.com/en/news/new-manufacturers-and-models-highlight-2027-fia-wec-entry-list/13993",
+    "description": "Offiziell veröffentlichter Renntermin. Uhrzeit folgt. TV DE/TR/UK/USA noch nicht verifiziert."
+  },
+  {
+    "id": "wec-2027-r5",
+    "title": "WEC: 24 Stunden Le Mans (Start)",
+    "start": "2027-06-12",
+    "updated": "2026-12-10T12:00:00+01:00",
+    "sequence": 0,
+    "source": "https://www.fiawec.com/en/news/new-manufacturers-and-models-highlight-2027-fia-wec-entry-list/13993",
+    "description": "Offiziell veröffentlichter Renntermin. Uhrzeit folgt. TV DE/TR/UK/USA noch nicht verifiziert."
+  },
+  {
+    "id": "wec-2027-r6",
+    "title": "WEC: 6 Stunden São Paulo",
+    "start": "2027-07-11",
+    "updated": "2026-12-10T12:00:00+01:00",
+    "sequence": 0,
+    "source": "https://www.fiawec.com/en/news/new-manufacturers-and-models-highlight-2027-fia-wec-entry-list/13993",
+    "description": "Offiziell veröffentlichter Renntermin. Uhrzeit folgt. TV DE/TR/UK/USA noch nicht verifiziert."
+  },
+  {
+    "id": "wec-2027-r7",
+    "title": "WEC: Lone Star Le Mans",
+    "start": "2027-09-12",
+    "updated": "2026-12-10T12:00:00+01:00",
+    "sequence": 0,
+    "source": "https://www.fiawec.com/en/news/new-manufacturers-and-models-highlight-2027-fia-wec-entry-list/13993",
+    "description": "Offiziell veröffentlichter Renntermin. Uhrzeit folgt. TV DE/TR/UK/USA noch nicht verifiziert."
+  },
+  {
+    "id": "wec-2027-r8",
+    "title": "WEC: 6 Stunden Fuji",
+    "start": "2027-09-26",
+    "updated": "2026-12-10T12:00:00+01:00",
+    "sequence": 0,
+    "source": "https://www.fiawec.com/en/news/new-manufacturers-and-models-highlight-2027-fia-wec-entry-list/13993",
+    "description": "Offiziell veröffentlichter Renntermin. Uhrzeit folgt. TV DE/TR/UK/USA noch nicht verifiziert."
+  },
+  {
+    "id": "wec-2027-r9",
+    "title": "WEC: 8 Stunden Bahrain",
+    "start": "2027-11-06",
+    "updated": "2026-12-10T12:00:00+01:00",
+    "sequence": 0,
+    "source": "https://www.fiawec.com/en/news/new-manufacturers-and-models-highlight-2027-fia-wec-entry-list/13993",
+    "description": "Offiziell veröffentlichter Renntermin. Uhrzeit folgt. TV DE/TR/UK/USA noch nicht verifiziert."
   }
 ]
