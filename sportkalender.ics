@@ -72,4 +72,367 @@ DESCRIPTION:Estadio Metropolitano\, Madrid. Uhrzeit und TV DE/TR/UK/USA nic
 URL:https://www.uefa.com/uefachampionsleague/news/02a6-20d57cfcd03e-407c22a
  7f465-1000--2026-27-champions-league-teams-dates-draws-format-final-/
 END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r1@sportzentrale-2027
+DTSTAMP:20261210T110000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270314
+SUMMARY:Formel 1: GP Bahrain
+DESCRIPTION:Offiziell veröffentlichter Renntermin. Uhrzeit folgt. TV DE/TR
+ /UK/USA noch nicht verifiziert.
+URL:https://www.fia.com/media-center/media_accreditation/Formula%20One%20Wo
+ rld%20Championship
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r2@sportzentrale-2027
+DTSTAMP:20261210T110000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270321
+SUMMARY:Formel 1: GP Saudi-Arabien
+DESCRIPTION:Offiziell veröffentlichter Renntermin. Uhrzeit folgt. TV DE/TR
+ /UK/USA noch nicht verifiziert.
+URL:https://www.fia.com/media-center/media_accreditation/Formula%20One%20Wo
+ rld%20Championship
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r3@sportzentrale-2027
+DTSTAMP:20261210T110000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270404
+SUMMARY:Formel 1: GP Australien
+DESCRIPTION:Offiziell veröffentlichter Renntermin. Uhrzeit folgt. TV DE/TR
+ /UK/USA noch nicht verifiziert.
+URL:https://www.fia.com/media-center/media_accreditation/Formula%20One%20Wo
+ rld%20Championship
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r4@sportzentrale-2027
+DTSTAMP:20261210T110000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270411
+SUMMARY:Formel 1: GP Japan
+DESCRIPTION:Offiziell veröffentlichter Renntermin. Uhrzeit folgt. TV DE/TR
+ /UK/USA noch nicht verifiziert.
+URL:https://www.fia.com/media-center/media_accreditation/Formula%20One%20Wo
+ rld%20Championship
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r5@sportzentrale-2027
+DTSTAMP:20261210T110000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270418
+SUMMARY:Formel 1: GP China
+DESCRIPTION:Offiziell veröffentlichter Renntermin. Uhrzeit folgt. TV DE/TR
+ /UK/USA noch nicht verifiziert.
+URL:https://www.fia.com/media-center/media_accreditation/Formula%20One%20Wo
+ rld%20Championship
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r6@sportzentrale-2027
+DTSTAMP:20261210T110000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270502
+SUMMARY:Formel 1: GP Miami
+DESCRIPTION:Offiziell veröffentlichter Renntermin. Uhrzeit folgt. TV DE/TR
+ /UK/USA noch nicht verifiziert.
+URL:https://www.fia.com/media-center/media_accreditation/Formula%20One%20Wo
+ rld%20Championship
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r7@sportzentrale-2027
+DTSTAMP:20261210T110000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270523
+SUMMARY:Formel 1: GP Kanada
+DESCRIPTION:Offiziell veröffentlichter Renntermin. Uhrzeit folgt. TV DE/TR
+ /UK/USA noch nicht verifiziert.
+URL:https://www.fia.com/media-center/media_accreditation/Formula%20One%20Wo
+ rld%20Championship
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r8@sportzentrale-2027
+DTSTAMP:20261210T110000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270606
+SUMMARY:Formel 1: GP Monaco
+DESCRIPTION:Offiziell veröffentlichter Renntermin. Uhrzeit folgt. TV DE/TR
+ /UK/USA noch nicht verifiziert.
+URL:https://www.fia.com/media-center/media_accreditation/Formula%20One%20Wo
+ rld%20Championship
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r9@sportzentrale-2027
+DTSTAMP:20261210T110000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270620
+SUMMARY:Formel 1: GP Portugal
+DESCRIPTION:Offiziell veröffentlichter Renntermin. Uhrzeit folgt. TV DE/TR
+ /UK/USA noch nicht verifiziert.
+URL:https://www.fia.com/media-center/media_accreditation/Formula%20One%20Wo
+ rld%20Championship
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r10@sportzentrale-2027
+DTSTAMP:20261210T110000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270704
+SUMMARY:Formel 1: GP Großbritannien
+DESCRIPTION:Offiziell veröffentlichter Renntermin. Uhrzeit folgt. TV DE/TR
+ /UK/USA noch nicht verifiziert.
+URL:https://www.fia.com/media-center/media_accreditation/Formula%20One%20Wo
+ rld%20Championship
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r11@sportzentrale-2027
+DTSTAMP:20261210T110000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270711
+SUMMARY:Formel 1: GP Österreich
+DESCRIPTION:Offiziell veröffentlichter Renntermin. Uhrzeit folgt. TV DE/TR
+ /UK/USA noch nicht verifiziert.
+URL:https://www.fia.com/media-center/media_accreditation/Formula%20One%20Wo
+ rld%20Championship
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r12@sportzentrale-2027
+DTSTAMP:20261210T110000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270725
+SUMMARY:Formel 1: GP Belgien
+DESCRIPTION:Offiziell veröffentlichter Renntermin. Uhrzeit folgt. TV DE/TR
+ /UK/USA noch nicht verifiziert.
+URL:https://www.fia.com/media-center/media_accreditation/Formula%20One%20Wo
+ rld%20Championship
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r13@sportzentrale-2027
+DTSTAMP:20261210T110000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270801
+SUMMARY:Formel 1: GP Ungarn
+DESCRIPTION:Offiziell veröffentlichter Renntermin. Uhrzeit folgt. TV DE/TR
+ /UK/USA noch nicht verifiziert.
+URL:https://www.fia.com/media-center/media_accreditation/Formula%20One%20Wo
+ rld%20Championship
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r14@sportzentrale-2027
+DTSTAMP:20261210T110000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270905
+SUMMARY:Formel 1: GP Italien
+DESCRIPTION:Offiziell veröffentlichter Renntermin. Uhrzeit folgt. TV DE/TR
+ /UK/USA noch nicht verifiziert.
+URL:https://www.fia.com/media-center/media_accreditation/Formula%20One%20Wo
+ rld%20Championship
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r15@sportzentrale-2027
+DTSTAMP:20261210T110000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270912
+SUMMARY:Formel 1: GP Spanien
+DESCRIPTION:Offiziell veröffentlichter Renntermin. Uhrzeit folgt. TV DE/TR
+ /UK/USA noch nicht verifiziert.
+URL:https://www.fia.com/media-center/media_accreditation/Formula%20One%20Wo
+ rld%20Championship
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r16@sportzentrale-2027
+DTSTAMP:20261210T110000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270926
+SUMMARY:Formel 1: GP Aserbaidschan
+DESCRIPTION:Offiziell veröffentlichter Renntermin. Uhrzeit folgt. TV DE/TR
+ /UK/USA noch nicht verifiziert.
+URL:https://www.fia.com/media-center/media_accreditation/Formula%20One%20Wo
+ rld%20Championship
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r17@sportzentrale-2027
+DTSTAMP:20261210T110000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271003
+SUMMARY:Formel 1: GP Türkei
+DESCRIPTION:Offiziell veröffentlichter Renntermin. Uhrzeit folgt. TV DE/TR
+ /UK/USA noch nicht verifiziert.
+URL:https://www.fia.com/media-center/media_accreditation/Formula%20One%20Wo
+ rld%20Championship
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r18@sportzentrale-2027
+DTSTAMP:20261210T110000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271010
+SUMMARY:Formel 1: GP Singapur
+DESCRIPTION:Offiziell veröffentlichter Renntermin. Uhrzeit folgt. TV DE/TR
+ /UK/USA noch nicht verifiziert.
+URL:https://www.fia.com/media-center/media_accreditation/Formula%20One%20Wo
+ rld%20Championship
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r19@sportzentrale-2027
+DTSTAMP:20261210T110000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271024
+SUMMARY:Formel 1: GP USA
+DESCRIPTION:Offiziell veröffentlichter Renntermin. Uhrzeit folgt. TV DE/TR
+ /UK/USA noch nicht verifiziert.
+URL:https://www.fia.com/media-center/media_accreditation/Formula%20One%20Wo
+ rld%20Championship
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r20@sportzentrale-2027
+DTSTAMP:20261210T110000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271031
+SUMMARY:Formel 1: GP Mexiko
+DESCRIPTION:Offiziell veröffentlichter Renntermin. Uhrzeit folgt. TV DE/TR
+ /UK/USA noch nicht verifiziert.
+URL:https://www.fia.com/media-center/media_accreditation/Formula%20One%20Wo
+ rld%20Championship
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r21@sportzentrale-2027
+DTSTAMP:20261210T110000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271107
+SUMMARY:Formel 1: GP São Paulo
+DESCRIPTION:Offiziell veröffentlichter Renntermin. Uhrzeit folgt. TV DE/TR
+ /UK/USA noch nicht verifiziert.
+URL:https://www.fia.com/media-center/media_accreditation/Formula%20One%20Wo
+ rld%20Championship
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r22@sportzentrale-2027
+DTSTAMP:20261210T110000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271120
+SUMMARY:Formel 1: GP Las Vegas
+DESCRIPTION:Offiziell veröffentlichter Renntermin. Uhrzeit folgt. TV DE/TR
+ /UK/USA noch nicht verifiziert.
+URL:https://www.fia.com/media-center/media_accreditation/Formula%20One%20Wo
+ rld%20Championship
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r23@sportzentrale-2027
+DTSTAMP:20261210T110000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271205
+SUMMARY:Formel 1: GP Katar
+DESCRIPTION:Offiziell veröffentlichter Renntermin. Uhrzeit folgt. TV DE/TR
+ /UK/USA noch nicht verifiziert.
+URL:https://www.fia.com/media-center/media_accreditation/Formula%20One%20Wo
+ rld%20Championship
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r24@sportzentrale-2027
+DTSTAMP:20261210T110000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271212
+SUMMARY:Formel 1: GP Abu Dhabi
+DESCRIPTION:Offiziell veröffentlichter Renntermin. Uhrzeit folgt. TV DE/TR
+ /UK/USA noch nicht verifiziert.
+URL:https://www.fia.com/media-center/media_accreditation/Formula%20One%20Wo
+ rld%20Championship
+END:VEVENT
+BEGIN:VEVENT
+UID:wec-2027-r1@sportzentrale-2027
+DTSTAMP:20261210T110000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270327
+SUMMARY:WEC: Katar 1812 km
+DESCRIPTION:Offiziell veröffentlichter Renntermin. Uhrzeit folgt. TV DE/TR
+ /UK/USA noch nicht verifiziert.
+URL:https://www.fiawec.com/en/news/new-manufacturers-and-models-highlight-2
+ 027-fia-wec-entry-list/13993
+END:VEVENT
+BEGIN:VEVENT
+UID:wec-2027-r2@sportzentrale-2027
+DTSTAMP:20261210T110000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270411
+SUMMARY:WEC: 6 Stunden Imola
+DESCRIPTION:Offiziell veröffentlichter Renntermin. Uhrzeit folgt. TV DE/TR
+ /UK/USA noch nicht verifiziert.
+URL:https://www.fiawec.com/en/news/new-manufacturers-and-models-highlight-2
+ 027-fia-wec-entry-list/13993
+END:VEVENT
+BEGIN:VEVENT
+UID:wec-2027-r3@sportzentrale-2027
+DTSTAMP:20261210T110000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270425
+SUMMARY:WEC: 6 Stunden Silverstone
+DESCRIPTION:Offiziell veröffentlichter Renntermin. Uhrzeit folgt. TV DE/TR
+ /UK/USA noch nicht verifiziert.
+URL:https://www.fiawec.com/en/news/new-manufacturers-and-models-highlight-2
+ 027-fia-wec-entry-list/13993
+END:VEVENT
+BEGIN:VEVENT
+UID:wec-2027-r4@sportzentrale-2027
+DTSTAMP:20261210T110000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270515
+SUMMARY:WEC: 6 Stunden Spa
+DESCRIPTION:Offiziell veröffentlichter Renntermin. Uhrzeit folgt. TV DE/TR
+ /UK/USA noch nicht verifiziert.
+URL:https://www.fiawec.com/en/news/new-manufacturers-and-models-highlight-2
+ 027-fia-wec-entry-list/13993
+END:VEVENT
+BEGIN:VEVENT
+UID:wec-2027-r5@sportzentrale-2027
+DTSTAMP:20261210T110000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270612
+SUMMARY:WEC: 24 Stunden Le Mans (Start)
+DESCRIPTION:Offiziell veröffentlichter Renntermin. Uhrzeit folgt. TV DE/TR
+ /UK/USA noch nicht verifiziert.
+URL:https://www.fiawec.com/en/news/new-manufacturers-and-models-highlight-2
+ 027-fia-wec-entry-list/13993
+END:VEVENT
+BEGIN:VEVENT
+UID:wec-2027-r6@sportzentrale-2027
+DTSTAMP:20261210T110000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270711
+SUMMARY:WEC: 6 Stunden São Paulo
+DESCRIPTION:Offiziell veröffentlichter Renntermin. Uhrzeit folgt. TV DE/TR
+ /UK/USA noch nicht verifiziert.
+URL:https://www.fiawec.com/en/news/new-manufacturers-and-models-highlight-2
+ 027-fia-wec-entry-list/13993
+END:VEVENT
+BEGIN:VEVENT
+UID:wec-2027-r7@sportzentrale-2027
+DTSTAMP:20261210T110000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270912
+SUMMARY:WEC: Lone Star Le Mans
+DESCRIPTION:Offiziell veröffentlichter Renntermin. Uhrzeit folgt. TV DE/TR
+ /UK/USA noch nicht verifiziert.
+URL:https://www.fiawec.com/en/news/new-manufacturers-and-models-highlight-2
+ 027-fia-wec-entry-list/13993
+END:VEVENT
+BEGIN:VEVENT
+UID:wec-2027-r8@sportzentrale-2027
+DTSTAMP:20261210T110000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270926
+SUMMARY:WEC: 6 Stunden Fuji
+DESCRIPTION:Offiziell veröffentlichter Renntermin. Uhrzeit folgt. TV DE/TR
+ /UK/USA noch nicht verifiziert.
+URL:https://www.fiawec.com/en/news/new-manufacturers-and-models-highlight-2
+ 027-fia-wec-entry-list/13993
+END:VEVENT
+BEGIN:VEVENT
+UID:wec-2027-r9@sportzentrale-2027
+DTSTAMP:20261210T110000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271106
+SUMMARY:WEC: 8 Stunden Bahrain
+DESCRIPTION:Offiziell veröffentlichter Renntermin. Uhrzeit folgt. TV DE/TR
+ /UK/USA noch nicht verifiziert.
+URL:https://www.fiawec.com/en/news/new-manufacturers-and-models-highlight-2
+ 027-fia-wec-entry-list/13993
+END:VEVENT
 END:VCALENDAR
