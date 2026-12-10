@@ -50,9 +50,15 @@ def refresh(prefixes=()):
         for key,future in futures.items():
             try:
                 rows=future.result()
+                if not rows:
+                    status[key]={**status.get(key,{}),'checked':now,'count':0,'warning':'Keine Termine geliefert; Vollständigkeit nicht bestätigt'}
+                    continue
                 status[key]={'checked':now,'success':now,'count':len(rows)}
                 for e in rows:
                     if e['start'][:10] < (today-timedelta(days=1)).isoformat():continue
+                    if not e.get('source','').startswith('https://') or not e.get('title') or not e.get('areas'):
+                        raise ValueError('Unvollständiger Quelldatensatz')
+                    datetime.fromisoformat(e['start'])
                     ident=aliases.get(e['id'],e['id'])
                     e.update(id=ident,adapter=key)
                     baseline=updates.get(ident,existing.get(ident,{}))
