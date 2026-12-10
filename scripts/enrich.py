@@ -2,7 +2,7 @@
 import json,re,time,os
 from datetime import datetime,timezone
 from urllib.request import Request,urlopen
-from urllib.parse import urlparse
+from urllib.parse import urlparse, urlencode, parse_qs, unquote
 from pathlib import Path
 from update_calendar import personal_events
 from sources import simple
@@ -11,6 +11,18 @@ LABELS={'DE':'Germany|Deutschland','TR':'Turkey|Türkiye|Türkei','GB':'United K
 def get(url):
     with urlopen(Request(url,headers={'User-Agent':'Sportzentrale calendar research'}),timeout=12) as r:
         return r.read(2000000).decode('utf-8','replace')
+# Search results are discovery only; never use snippets as evidence.
+DOMAINS={'DE':('sky.de','sport.sky.de','dazn.com','sport1.de','zdf.de','sportschau.de','rtl.de'),'TR':('trtspor.com.tr','beinsports.com.tr','ssportplus.com'),'GB':('skysports.com','tntsports.co.uk','bbc.co.uk','itv.com'),'US':('espn.com','nbcsports.com','foxsports.com','cbssports.com')}
+def discover(e,code):
+    query=e['title']+' '+e['start'][:10]+' live TV '+ ' OR '.join('site:'+d for d in DOMAINS[code])
+    raw=get('https://www.google.com/search?'+urlencode({'q':query,'num':5}))
+    urls=[]
+    for href in re.findall(r'href=["\']([^"\']+)["\']',raw):
+        href=href.replace('&amp;','&')
+        if href.startswith('/url?'):href=parse_qs(urlparse(href).query).get('q',[''])[0]
+        p=urlparse(href)
+        if p.scheme=='https' and any(p.hostname==d or (p.hostname or '').endswith('.'+d) for d in DOMAINS[code]) and href not in urls:urls.append(href)
+    return urls[:2]
 def extract(text,code):
     label=LABELS[code]
     for pattern in [rf"(?:in\s+)?(?:{label})\s+on\s+([^.;]+)",rf"(?:live\s+)?(?:on|auf)\s+([^.;]+?)\s+in\s+(?:{label})"]:
@@ -32,6 +44,7 @@ def main():
     selected=personal_events(events)
     deadline=time.monotonic()+240
     checked=found=0
+    search_errors=search_pages=0
     pages={}
     for e in sorted(selected,key=lambda e:(cache.get(e['id'],{}).get('checked',''),e['start'])):
         if time.monotonic()>deadline or checked>=20:break
@@ -63,6 +76,33 @@ def main():
                     break
                 if entry['matches']:break
         except Exception as exc:entry['error']=str(exc)
+        # Supplement organizer pages with broadcaster-domain discovery.
+        for code in LABELS:
+            if time.monotonic()>deadline or code in entry['matches'] or e.get('tv',{}).get(code):continue
+            try:
+                candidates=discover(e,code)
+                for candidate in candidates:
+                    if time.monotonic()>deadline:break
+                    if candidate not in pages:pages[candidate]=get(candidate)
+                    search_pages+=1
+                    text=simple(re.sub(r'<(script|style)\b[^>]*>.*?</\1>',' ',pages[candidate],flags=re.S|re.I))
+                    day=datetime.fromisoformat(e['start'][:10])
+                    dates=[day.strftime('%Y-%m-%d'),day.strftime('%d.%m.%Y'),day.strftime('%B %d, %Y'),day.strftime('%d %B %Y')]
+                    names=[e['home'],e['away']] if e.get('home') and e.get('away') else [e['title'].split(' · ')[0]]
+                    for d in dates:
+                        for m in re.finditer(re.escape(d),text,re.I):
+                            window=text[max(0,m.start()-450):m.end()+450]
+                            if not all(n.lower() in window.lower() for n in names):continue
+                            result=extract(window,code)
+                            if result:
+                                v,ev=result
+                                entry['matches'][code]={'channel':v,'source':candidate,'evidence':ev,'access':'Einzeltermin: Quellenbeleg'}
+                                break
+                        if code in entry['matches']:break
+                    if code in entry['matches']:break
+            except Exception as exc:
+                search_errors+=1
+                entry.setdefault('search_errors',{})[code]=str(exc)
         old=cache.get(e['id'],{})
         if old.get('start')==e['start'] and old.get('source')==url:
             entry['matches']={**old.get('matches',{}),**entry['matches']}
@@ -77,5 +117,5 @@ def main():
             e['broadcast']=b;e['updated']=now;e['sequence']=e.get('sequence',0)+1;found+=1
     cachepath.write_text(json.dumps(cache,ensure_ascii=False,indent=2))
     path.write_text(json.dumps(events,ensure_ascii=False,indent=2)+'\n')
-    print(f'Enrichment: {checked} checked, {found} changed')
+    print(f'Enrichment: {checked} checked, {found} changed; broadcaster pages={search_pages}, search errors={search_errors}, AI={bool(os.getenv("LOCAL_AI"))}')
 if __name__=='__main__':main()
