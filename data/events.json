@@ -1,1 +1,56 @@
-[]
+[
+  {
+    "id": "ucl-2027-league-7",
+    "title": "Champions League: Ligaphase 7",
+    "start": "2027-01-19",
+    "updated": "2026-12-10T11:33:00+01:00",
+    "sequence": 0,
+    "source": "https://www.uefa.com/uefachampionsleague/news/02a6-20d57cfcd03e-407c22a7f465-1000--2026-27-champions-league-teams-dates-draws-format-final-/",
+    "description": "Rahmentermin. Uhrzeit und TV DE/TR/UK/USA nicht verifiziert."
+  },
+  {
+    "id": "ucl-2027-league-7b",
+    "title": "Champions League: Ligaphase 7",
+    "start": "2027-01-20",
+    "updated": "2026-12-10T11:33:00+01:00",
+    "sequence": 0,
+    "source": "https://www.uefa.com/uefachampionsleague/news/02a6-20d57cfcd03e-407c22a7f465-1000--2026-27-champions-league-teams-dates-draws-format-final-/",
+    "description": "Rahmentermin. Uhrzeit und TV DE/TR/UK/USA nicht verifiziert."
+  },
+  {
+    "id": "ucl-2027-league-8",
+    "title": "Champions League: Ligaphase 8",
+    "start": "2027-01-27",
+    "updated": "2026-12-10T11:33:00+01:00",
+    "sequence": 0,
+    "source": "https://www.uefa.com/uefachampionsleague/news/02a6-20d57cfcd03e-407c22a7f465-1000--2026-27-champions-league-teams-dates-draws-format-final-/",
+    "description": "Rahmentermin. Uhrzeit und TV DE/TR/UK/USA nicht verifiziert."
+  },
+  {
+    "id": "ucl-2027-draw-playoff",
+    "title": "Champions League: Auslosung Play-offs",
+    "start": "2027-01-29",
+    "updated": "2026-12-10T11:33:00+01:00",
+    "sequence": 0,
+    "source": "https://www.uefa.com/uefachampionsleague/news/02a6-20d57cfcd03e-407c22a7f465-1000--2026-27-champions-league-teams-dates-draws-format-final-/",
+    "description": "Rahmentermin. Uhrzeit und TV DE/TR/UK/USA nicht verifiziert."
+  },
+  {
+    "id": "ucl-2027-draw-ko",
+    "title": "Champions League: Auslosung K.-o.-Phase",
+    "start": "2027-02-26",
+    "updated": "2026-12-10T11:33:00+01:00",
+    "sequence": 0,
+    "source": "https://www.uefa.com/uefachampionsleague/news/02a6-20d57cfcd03e-407c22a7f465-1000--2026-27-champions-league-teams-dates-draws-format-final-/",
+    "description": "Rahmentermin. Uhrzeit und TV DE/TR/UK/USA nicht verifiziert."
+  },
+  {
+    "id": "ucl-2027-final",
+    "title": "Champions League: Finale",
+    "start": "2027-06-05",
+    "updated": "2026-12-10T11:33:00+01:00",
+    "sequence": 0,
+    "source": "https://www.uefa.com/uefachampionsleague/news/02a6-20d57cfcd03e-407c22a7f465-1000--2026-27-champions-league-teams-dates-draws-format-final-/",
+    "description": "Estadio Metropolitano, Madrid. Uhrzeit und TV DE/TR/UK/USA nicht verifiziert."
+  }
+]
