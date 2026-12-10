@@ -24,7 +24,7 @@ jobs:
       - uses: actions/checkout@v4
       - name: Öffentliche Spielpläne abrufen
         run: |
-          command -v pdftotext || (sudo apt-get update -qq && sudo apt-get install -y poppler-utils)
+          command -v pdftotext || (sudo apt-get update -qq && sudo apt-get install -y poppler-utils) || echo '::warning::PDF-Parser nicht verfügbar; übrige Quellen werden weiter verarbeitet'
           python3 -m py_compile scripts/*.py
           python3 scripts/refresh.py
           python3 scripts/bulletin.py
