@@ -243,3 +243,34 @@ def nba_day(day):
             if day==date(2026,12,11) and 'cup' in str(g.get('gameLabel','')+' '+g.get('info','')).lower():uid='nba-cup-26-final';area=15;areas=[15]
             source='https://www.nba.com/game/'+g['gameId']
             yield event(uid,h+' – '+a,g['gameTimeUtc'],source,areas,'Basketball','NBA '+g['seasonType'],home=h,away=a,season=g['seasonYear'],description=g.get('gameLabel') or '')
+
+
+# Official public NBA schedule feed, independent of the HTML games page.
+def nba_feed():
+    url="https://cdn.nba.com/static/json/staticData/scheduleLeagueV2_1.json"
+    league=json.loads(fetch(url))['leagueSchedule']
+    year=int(league['seasonYear'][:4])
+    for day in league['gameDates']:
+        for g in day['games']:
+            gid=str(g['gameId'])
+            area={'001':13,'002':14,'003':19,'004':17,'005':16,'006':15}.get(gid[:3])
+            if not area:continue
+            h,a=g['homeTeam'],g['awayTeam']
+            if not h.get('teamId') or not a.get('teamId'):continue
+            home=' '.join(filter(None,[h.get('teamCity'),h.get('teamName')]))
+            away=' '.join(filter(None,[a.get('teamCity'),a.get('teamName')]))
+            if not home or not away:continue
+            raw=g.get('gameDateTimeUTC')
+            if not raw:continue
+            start=datetime.fromisoformat(raw.replace('Z','+00:00'))
+            if start.tzinfo is None:continue
+            label=' '.join(str(g.get(k) or '') for k in ('gameLabel','gameSubLabel','seriesText'))
+            areas=[area]
+            if area==17 and re.search(r'\bNBA Finals\b',label,re.I):areas.append(18)
+            if area==14 and re.search(r'\bNBA Cup\b',label,re.I):areas.append(15)
+            uid=f"nba-{year}-{int(gid[-5:])}" if area==14 else 'nba-game-'+gid
+            yield event(uid,home+' – '+away,start.isoformat(),url,areas,'Basketball','NBA',home=home,away=away,season=league['seasonYear'],location=', '.join(filter(None,[g.get('arenaName'),g.get('arenaCity')])),description=label.strip())
+
+_previous_extra_jobs=extra_jobs
+def extra_jobs(today):
+    return {**_previous_extra_jobs(today),'NBA offizieller JSON-Spielplan':nba_feed}
