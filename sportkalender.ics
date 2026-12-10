@@ -75,364 +75,809 @@ END:VEVENT
 BEGIN:VEVENT
 UID:f1-2027-r1@sportzentrale-2027
 DTSTAMP:20261210T110000Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20270314
+LAST-MODIFIED:20261210T110000Z
+SEQUENCE:1
+DTSTART:20270314T150000Z
 SUMMARY:Formel 1: GP Bahrain
-DESCRIPTION:Offiziell veröffentlichter Renntermin. Uhrzeit folgt. TV DE/TR
- /UK/USA noch nicht verifiziert.
-URL:https://www.fia.com/media-center/media_accreditation/Formula%20One%20Wo
- rld%20Championship
+DESCRIPTION:Rennstart 18:00 Ortszeit. TV noch offen.
+URL:https://www.formula1.com/en/latest/article/official-grand-prix-start-ti
+ mes-for-2027-f1-season-confirmed.1rQfmyNMmlfKoSXqRXuP6G
 END:VEVENT
 BEGIN:VEVENT
 UID:f1-2027-r2@sportzentrale-2027
 DTSTAMP:20261210T110000Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20270321
+LAST-MODIFIED:20261210T110000Z
+SEQUENCE:1
+DTSTART:20270321T180000Z
 SUMMARY:Formel 1: GP Saudi-Arabien
-DESCRIPTION:Offiziell veröffentlichter Renntermin. Uhrzeit folgt. TV DE/TR
- /UK/USA noch nicht verifiziert.
-URL:https://www.fia.com/media-center/media_accreditation/Formula%20One%20Wo
- rld%20Championship
+DESCRIPTION:Rennstart 21:00 Ortszeit. TV noch offen.
+URL:https://www.formula1.com/en/latest/article/official-grand-prix-start-ti
+ mes-for-2027-f1-season-confirmed.1rQfmyNMmlfKoSXqRXuP6G
 END:VEVENT
 BEGIN:VEVENT
 UID:f1-2027-r3@sportzentrale-2027
 DTSTAMP:20261210T110000Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20270404
+LAST-MODIFIED:20261210T110000Z
+SEQUENCE:1
+DTSTART:20270404T050000Z
 SUMMARY:Formel 1: GP Australien
-DESCRIPTION:Offiziell veröffentlichter Renntermin. Uhrzeit folgt. TV DE/TR
- /UK/USA noch nicht verifiziert.
-URL:https://www.fia.com/media-center/media_accreditation/Formula%20One%20Wo
- rld%20Championship
+DESCRIPTION:Rennstart 15:00 Ortszeit. TV noch offen.
+URL:https://www.formula1.com/en/latest/article/official-grand-prix-start-ti
+ mes-for-2027-f1-season-confirmed.1rQfmyNMmlfKoSXqRXuP6G
 END:VEVENT
 BEGIN:VEVENT
 UID:f1-2027-r4@sportzentrale-2027
 DTSTAMP:20261210T110000Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20270411
+LAST-MODIFIED:20261210T110000Z
+SEQUENCE:1
+DTSTART:20270411T060000Z
 SUMMARY:Formel 1: GP Japan
-DESCRIPTION:Offiziell veröffentlichter Renntermin. Uhrzeit folgt. TV DE/TR
- /UK/USA noch nicht verifiziert.
-URL:https://www.fia.com/media-center/media_accreditation/Formula%20One%20Wo
- rld%20Championship
+DESCRIPTION:Rennstart 15:00 Ortszeit. TV noch offen.
+URL:https://www.formula1.com/en/latest/article/official-grand-prix-start-ti
+ mes-for-2027-f1-season-confirmed.1rQfmyNMmlfKoSXqRXuP6G
 END:VEVENT
 BEGIN:VEVENT
 UID:f1-2027-r5@sportzentrale-2027
 DTSTAMP:20261210T110000Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20270418
+LAST-MODIFIED:20261210T110000Z
+SEQUENCE:1
+DTSTART:20270418T070000Z
 SUMMARY:Formel 1: GP China
-DESCRIPTION:Offiziell veröffentlichter Renntermin. Uhrzeit folgt. TV DE/TR
- /UK/USA noch nicht verifiziert.
-URL:https://www.fia.com/media-center/media_accreditation/Formula%20One%20Wo
- rld%20Championship
+DESCRIPTION:Rennstart 15:00 Ortszeit. TV noch offen.
+URL:https://www.formula1.com/en/latest/article/official-grand-prix-start-ti
+ mes-for-2027-f1-season-confirmed.1rQfmyNMmlfKoSXqRXuP6G
 END:VEVENT
 BEGIN:VEVENT
 UID:f1-2027-r6@sportzentrale-2027
 DTSTAMP:20261210T110000Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20270502
+LAST-MODIFIED:20261210T110000Z
+SEQUENCE:1
+DTSTART:20270502T200000Z
 SUMMARY:Formel 1: GP Miami
-DESCRIPTION:Offiziell veröffentlichter Renntermin. Uhrzeit folgt. TV DE/TR
- /UK/USA noch nicht verifiziert.
-URL:https://www.fia.com/media-center/media_accreditation/Formula%20One%20Wo
- rld%20Championship
+DESCRIPTION:Rennstart 16:00 Ortszeit. TV noch offen.
+URL:https://www.formula1.com/en/latest/article/official-grand-prix-start-ti
+ mes-for-2027-f1-season-confirmed.1rQfmyNMmlfKoSXqRXuP6G
 END:VEVENT
 BEGIN:VEVENT
 UID:f1-2027-r7@sportzentrale-2027
 DTSTAMP:20261210T110000Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20270523
+LAST-MODIFIED:20261210T110000Z
+SEQUENCE:1
+DTSTART:20270523T190000Z
 SUMMARY:Formel 1: GP Kanada
-DESCRIPTION:Offiziell veröffentlichter Renntermin. Uhrzeit folgt. TV DE/TR
- /UK/USA noch nicht verifiziert.
-URL:https://www.fia.com/media-center/media_accreditation/Formula%20One%20Wo
- rld%20Championship
+DESCRIPTION:Rennstart 15:00 Ortszeit. TV noch offen.
+URL:https://www.formula1.com/en/latest/article/official-grand-prix-start-ti
+ mes-for-2027-f1-season-confirmed.1rQfmyNMmlfKoSXqRXuP6G
 END:VEVENT
 BEGIN:VEVENT
 UID:f1-2027-r8@sportzentrale-2027
 DTSTAMP:20261210T110000Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20270606
+LAST-MODIFIED:20261210T110000Z
+SEQUENCE:1
+DTSTART:20270606T130000Z
 SUMMARY:Formel 1: GP Monaco
-DESCRIPTION:Offiziell veröffentlichter Renntermin. Uhrzeit folgt. TV DE/TR
- /UK/USA noch nicht verifiziert.
-URL:https://www.fia.com/media-center/media_accreditation/Formula%20One%20Wo
- rld%20Championship
+DESCRIPTION:Rennstart 15:00 Ortszeit. TV noch offen.
+URL:https://www.formula1.com/en/latest/article/official-grand-prix-start-ti
+ mes-for-2027-f1-season-confirmed.1rQfmyNMmlfKoSXqRXuP6G
 END:VEVENT
 BEGIN:VEVENT
 UID:f1-2027-r9@sportzentrale-2027
 DTSTAMP:20261210T110000Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20270620
+LAST-MODIFIED:20261210T110000Z
+SEQUENCE:1
+DTSTART:20270620T140000Z
 SUMMARY:Formel 1: GP Portugal
-DESCRIPTION:Offiziell veröffentlichter Renntermin. Uhrzeit folgt. TV DE/TR
- /UK/USA noch nicht verifiziert.
-URL:https://www.fia.com/media-center/media_accreditation/Formula%20One%20Wo
- rld%20Championship
+DESCRIPTION:Rennstart 15:00 Ortszeit. TV noch offen.
+URL:https://www.formula1.com/en/latest/article/official-grand-prix-start-ti
+ mes-for-2027-f1-season-confirmed.1rQfmyNMmlfKoSXqRXuP6G
 END:VEVENT
 BEGIN:VEVENT
 UID:f1-2027-r10@sportzentrale-2027
 DTSTAMP:20261210T110000Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20270704
+LAST-MODIFIED:20261210T110000Z
+SEQUENCE:1
+DTSTART:20270704T140000Z
 SUMMARY:Formel 1: GP Großbritannien
-DESCRIPTION:Offiziell veröffentlichter Renntermin. Uhrzeit folgt. TV DE/TR
- /UK/USA noch nicht verifiziert.
-URL:https://www.fia.com/media-center/media_accreditation/Formula%20One%20Wo
- rld%20Championship
+DESCRIPTION:Rennstart 15:00 Ortszeit. TV noch offen.
+URL:https://www.formula1.com/en/latest/article/official-grand-prix-start-ti
+ mes-for-2027-f1-season-confirmed.1rQfmyNMmlfKoSXqRXuP6G
 END:VEVENT
 BEGIN:VEVENT
 UID:f1-2027-r11@sportzentrale-2027
 DTSTAMP:20261210T110000Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20270711
+LAST-MODIFIED:20261210T110000Z
+SEQUENCE:1
+DTSTART:20270711T130000Z
 SUMMARY:Formel 1: GP Österreich
-DESCRIPTION:Offiziell veröffentlichter Renntermin. Uhrzeit folgt. TV DE/TR
- /UK/USA noch nicht verifiziert.
-URL:https://www.fia.com/media-center/media_accreditation/Formula%20One%20Wo
- rld%20Championship
+DESCRIPTION:Rennstart 15:00 Ortszeit. TV noch offen.
+URL:https://www.formula1.com/en/latest/article/official-grand-prix-start-ti
+ mes-for-2027-f1-season-confirmed.1rQfmyNMmlfKoSXqRXuP6G
 END:VEVENT
 BEGIN:VEVENT
 UID:f1-2027-r12@sportzentrale-2027
 DTSTAMP:20261210T110000Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20270725
+LAST-MODIFIED:20261210T110000Z
+SEQUENCE:1
+DTSTART:20270725T130000Z
 SUMMARY:Formel 1: GP Belgien
-DESCRIPTION:Offiziell veröffentlichter Renntermin. Uhrzeit folgt. TV DE/TR
- /UK/USA noch nicht verifiziert.
-URL:https://www.fia.com/media-center/media_accreditation/Formula%20One%20Wo
- rld%20Championship
+DESCRIPTION:Rennstart 15:00 Ortszeit. TV noch offen.
+URL:https://www.formula1.com/en/latest/article/official-grand-prix-start-ti
+ mes-for-2027-f1-season-confirmed.1rQfmyNMmlfKoSXqRXuP6G
 END:VEVENT
 BEGIN:VEVENT
 UID:f1-2027-r13@sportzentrale-2027
 DTSTAMP:20261210T110000Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20270801
+LAST-MODIFIED:20261210T110000Z
+SEQUENCE:1
+DTSTART:20270801T130000Z
 SUMMARY:Formel 1: GP Ungarn
-DESCRIPTION:Offiziell veröffentlichter Renntermin. Uhrzeit folgt. TV DE/TR
- /UK/USA noch nicht verifiziert.
-URL:https://www.fia.com/media-center/media_accreditation/Formula%20One%20Wo
- rld%20Championship
+DESCRIPTION:Rennstart 15:00 Ortszeit. TV noch offen.
+URL:https://www.formula1.com/en/latest/article/official-grand-prix-start-ti
+ mes-for-2027-f1-season-confirmed.1rQfmyNMmlfKoSXqRXuP6G
 END:VEVENT
 BEGIN:VEVENT
 UID:f1-2027-r14@sportzentrale-2027
 DTSTAMP:20261210T110000Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20270905
+LAST-MODIFIED:20261210T110000Z
+SEQUENCE:1
+DTSTART:20270905T130000Z
 SUMMARY:Formel 1: GP Italien
-DESCRIPTION:Offiziell veröffentlichter Renntermin. Uhrzeit folgt. TV DE/TR
- /UK/USA noch nicht verifiziert.
-URL:https://www.fia.com/media-center/media_accreditation/Formula%20One%20Wo
- rld%20Championship
+DESCRIPTION:Rennstart 15:00 Ortszeit. TV noch offen.
+URL:https://www.formula1.com/en/latest/article/official-grand-prix-start-ti
+ mes-for-2027-f1-season-confirmed.1rQfmyNMmlfKoSXqRXuP6G
 END:VEVENT
 BEGIN:VEVENT
 UID:f1-2027-r15@sportzentrale-2027
 DTSTAMP:20261210T110000Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20270912
+LAST-MODIFIED:20261210T110000Z
+SEQUENCE:1
+DTSTART:20270912T130000Z
 SUMMARY:Formel 1: GP Spanien
-DESCRIPTION:Offiziell veröffentlichter Renntermin. Uhrzeit folgt. TV DE/TR
- /UK/USA noch nicht verifiziert.
-URL:https://www.fia.com/media-center/media_accreditation/Formula%20One%20Wo
- rld%20Championship
+DESCRIPTION:Rennstart 15:00 Ortszeit. TV noch offen.
+URL:https://www.formula1.com/en/latest/article/official-grand-prix-start-ti
+ mes-for-2027-f1-season-confirmed.1rQfmyNMmlfKoSXqRXuP6G
 END:VEVENT
 BEGIN:VEVENT
 UID:f1-2027-r16@sportzentrale-2027
 DTSTAMP:20261210T110000Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20270926
+LAST-MODIFIED:20261210T110000Z
+SEQUENCE:1
+DTSTART:20270926T110000Z
 SUMMARY:Formel 1: GP Aserbaidschan
-DESCRIPTION:Offiziell veröffentlichter Renntermin. Uhrzeit folgt. TV DE/TR
- /UK/USA noch nicht verifiziert.
-URL:https://www.fia.com/media-center/media_accreditation/Formula%20One%20Wo
- rld%20Championship
+DESCRIPTION:Rennstart 15:00 Ortszeit. TV noch offen.
+URL:https://www.formula1.com/en/latest/article/official-grand-prix-start-ti
+ mes-for-2027-f1-season-confirmed.1rQfmyNMmlfKoSXqRXuP6G
 END:VEVENT
 BEGIN:VEVENT
 UID:f1-2027-r17@sportzentrale-2027
 DTSTAMP:20261210T110000Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20271003
+LAST-MODIFIED:20261210T110000Z
+SEQUENCE:1
+DTSTART:20271003T120000Z
 SUMMARY:Formel 1: GP Türkei
-DESCRIPTION:Offiziell veröffentlichter Renntermin. Uhrzeit folgt. TV DE/TR
- /UK/USA noch nicht verifiziert.
-URL:https://www.fia.com/media-center/media_accreditation/Formula%20One%20Wo
- rld%20Championship
+DESCRIPTION:Rennstart 15:00 Ortszeit. TV noch offen.
+URL:https://www.formula1.com/en/latest/article/official-grand-prix-start-ti
+ mes-for-2027-f1-season-confirmed.1rQfmyNMmlfKoSXqRXuP6G
 END:VEVENT
 BEGIN:VEVENT
 UID:f1-2027-r18@sportzentrale-2027
 DTSTAMP:20261210T110000Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20271010
+LAST-MODIFIED:20261210T110000Z
+SEQUENCE:1
+DTSTART:20271010T120000Z
 SUMMARY:Formel 1: GP Singapur
-DESCRIPTION:Offiziell veröffentlichter Renntermin. Uhrzeit folgt. TV DE/TR
- /UK/USA noch nicht verifiziert.
-URL:https://www.fia.com/media-center/media_accreditation/Formula%20One%20Wo
- rld%20Championship
+DESCRIPTION:Rennstart 20:00 Ortszeit. TV noch offen.
+URL:https://www.formula1.com/en/latest/article/official-grand-prix-start-ti
+ mes-for-2027-f1-season-confirmed.1rQfmyNMmlfKoSXqRXuP6G
 END:VEVENT
 BEGIN:VEVENT
 UID:f1-2027-r19@sportzentrale-2027
 DTSTAMP:20261210T110000Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20271024
+LAST-MODIFIED:20261210T110000Z
+SEQUENCE:1
+DTSTART:20271024T200000Z
 SUMMARY:Formel 1: GP USA
-DESCRIPTION:Offiziell veröffentlichter Renntermin. Uhrzeit folgt. TV DE/TR
- /UK/USA noch nicht verifiziert.
-URL:https://www.fia.com/media-center/media_accreditation/Formula%20One%20Wo
- rld%20Championship
+DESCRIPTION:Rennstart 15:00 Ortszeit. TV noch offen.
+URL:https://www.formula1.com/en/latest/article/official-grand-prix-start-ti
+ mes-for-2027-f1-season-confirmed.1rQfmyNMmlfKoSXqRXuP6G
 END:VEVENT
 BEGIN:VEVENT
 UID:f1-2027-r20@sportzentrale-2027
 DTSTAMP:20261210T110000Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20271031
+LAST-MODIFIED:20261210T110000Z
+SEQUENCE:1
+DTSTART:20271031T200000Z
 SUMMARY:Formel 1: GP Mexiko
-DESCRIPTION:Offiziell veröffentlichter Renntermin. Uhrzeit folgt. TV DE/TR
- /UK/USA noch nicht verifiziert.
-URL:https://www.fia.com/media-center/media_accreditation/Formula%20One%20Wo
- rld%20Championship
+DESCRIPTION:Rennstart 14:00 Ortszeit. TV noch offen.
+URL:https://www.formula1.com/en/latest/article/official-grand-prix-start-ti
+ mes-for-2027-f1-season-confirmed.1rQfmyNMmlfKoSXqRXuP6G
 END:VEVENT
 BEGIN:VEVENT
 UID:f1-2027-r21@sportzentrale-2027
 DTSTAMP:20261210T110000Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20271107
+LAST-MODIFIED:20261210T110000Z
+SEQUENCE:1
+DTSTART:20271107T170000Z
 SUMMARY:Formel 1: GP São Paulo
-DESCRIPTION:Offiziell veröffentlichter Renntermin. Uhrzeit folgt. TV DE/TR
- /UK/USA noch nicht verifiziert.
-URL:https://www.fia.com/media-center/media_accreditation/Formula%20One%20Wo
- rld%20Championship
+DESCRIPTION:Rennstart 14:00 Ortszeit. TV noch offen.
+URL:https://www.formula1.com/en/latest/article/official-grand-prix-start-ti
+ mes-for-2027-f1-season-confirmed.1rQfmyNMmlfKoSXqRXuP6G
 END:VEVENT
 BEGIN:VEVENT
 UID:f1-2027-r22@sportzentrale-2027
 DTSTAMP:20261210T110000Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20271120
+LAST-MODIFIED:20261210T110000Z
+SEQUENCE:1
+DTSTART:20271121T040000Z
 SUMMARY:Formel 1: GP Las Vegas
-DESCRIPTION:Offiziell veröffentlichter Renntermin. Uhrzeit folgt. TV DE/TR
- /UK/USA noch nicht verifiziert.
-URL:https://www.fia.com/media-center/media_accreditation/Formula%20One%20Wo
- rld%20Championship
+DESCRIPTION:Rennstart 20:00 Ortszeit. TV noch offen.
+URL:https://www.formula1.com/en/latest/article/official-grand-prix-start-ti
+ mes-for-2027-f1-season-confirmed.1rQfmyNMmlfKoSXqRXuP6G
 END:VEVENT
 BEGIN:VEVENT
 UID:f1-2027-r23@sportzentrale-2027
 DTSTAMP:20261210T110000Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20271205
+LAST-MODIFIED:20261210T110000Z
+SEQUENCE:1
+DTSTART:20271205T160000Z
 SUMMARY:Formel 1: GP Katar
-DESCRIPTION:Offiziell veröffentlichter Renntermin. Uhrzeit folgt. TV DE/TR
- /UK/USA noch nicht verifiziert.
-URL:https://www.fia.com/media-center/media_accreditation/Formula%20One%20Wo
- rld%20Championship
+DESCRIPTION:Rennstart 19:00 Ortszeit. TV noch offen.
+URL:https://www.formula1.com/en/latest/article/official-grand-prix-start-ti
+ mes-for-2027-f1-season-confirmed.1rQfmyNMmlfKoSXqRXuP6G
 END:VEVENT
 BEGIN:VEVENT
 UID:f1-2027-r24@sportzentrale-2027
 DTSTAMP:20261210T110000Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20271212
+LAST-MODIFIED:20261210T110000Z
+SEQUENCE:1
+DTSTART:20271212T130000Z
 SUMMARY:Formel 1: GP Abu Dhabi
-DESCRIPTION:Offiziell veröffentlichter Renntermin. Uhrzeit folgt. TV DE/TR
- /UK/USA noch nicht verifiziert.
-URL:https://www.fia.com/media-center/media_accreditation/Formula%20One%20Wo
- rld%20Championship
+DESCRIPTION:Rennstart 17:00 Ortszeit. TV noch offen.
+URL:https://www.formula1.com/en/latest/article/official-grand-prix-start-ti
+ mes-for-2027-f1-season-confirmed.1rQfmyNMmlfKoSXqRXuP6G
 END:VEVENT
 BEGIN:VEVENT
 UID:wec-2027-r1@sportzentrale-2027
 DTSTAMP:20261210T110000Z
-SEQUENCE:0
+LAST-MODIFIED:20261210T110000Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270327
 SUMMARY:WEC: Katar 1812 km
 DESCRIPTION:Offiziell veröffentlichter Renntermin. Uhrzeit folgt. TV DE/TR
  /UK/USA noch nicht verifiziert.
-URL:https://www.fiawec.com/en/news/new-manufacturers-and-models-highlight-2
- 027-fia-wec-entry-list/13993
+URL:https://www.fiawec.com/en/news/fia-wec-reveals-nine-round-2027-calendar
+ -as-series-expands/13598
 END:VEVENT
 BEGIN:VEVENT
 UID:wec-2027-r2@sportzentrale-2027
 DTSTAMP:20261210T110000Z
-SEQUENCE:0
+LAST-MODIFIED:20261210T110000Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270411
 SUMMARY:WEC: 6 Stunden Imola
 DESCRIPTION:Offiziell veröffentlichter Renntermin. Uhrzeit folgt. TV DE/TR
  /UK/USA noch nicht verifiziert.
-URL:https://www.fiawec.com/en/news/new-manufacturers-and-models-highlight-2
- 027-fia-wec-entry-list/13993
+URL:https://www.fiawec.com/en/news/fia-wec-reveals-nine-round-2027-calendar
+ -as-series-expands/13598
 END:VEVENT
 BEGIN:VEVENT
 UID:wec-2027-r3@sportzentrale-2027
 DTSTAMP:20261210T110000Z
-SEQUENCE:0
+LAST-MODIFIED:20261210T110000Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270425
 SUMMARY:WEC: 6 Stunden Silverstone
 DESCRIPTION:Offiziell veröffentlichter Renntermin. Uhrzeit folgt. TV DE/TR
  /UK/USA noch nicht verifiziert.
-URL:https://www.fiawec.com/en/news/new-manufacturers-and-models-highlight-2
- 027-fia-wec-entry-list/13993
+URL:https://www.fiawec.com/en/news/fia-wec-reveals-nine-round-2027-calendar
+ -as-series-expands/13598
 END:VEVENT
 BEGIN:VEVENT
 UID:wec-2027-r4@sportzentrale-2027
 DTSTAMP:20261210T110000Z
-SEQUENCE:0
+LAST-MODIFIED:20261210T110000Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270515
 SUMMARY:WEC: 6 Stunden Spa
 DESCRIPTION:Offiziell veröffentlichter Renntermin. Uhrzeit folgt. TV DE/TR
  /UK/USA noch nicht verifiziert.
-URL:https://www.fiawec.com/en/news/new-manufacturers-and-models-highlight-2
- 027-fia-wec-entry-list/13993
+URL:https://www.fiawec.com/en/news/fia-wec-reveals-nine-round-2027-calendar
+ -as-series-expands/13598
 END:VEVENT
 BEGIN:VEVENT
 UID:wec-2027-r5@sportzentrale-2027
 DTSTAMP:20261210T110000Z
-SEQUENCE:0
+LAST-MODIFIED:20261210T110000Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270612
 SUMMARY:WEC: 24 Stunden Le Mans (Start)
 DESCRIPTION:Offiziell veröffentlichter Renntermin. Uhrzeit folgt. TV DE/TR
  /UK/USA noch nicht verifiziert.
-URL:https://www.fiawec.com/en/news/new-manufacturers-and-models-highlight-2
- 027-fia-wec-entry-list/13993
+URL:https://www.fiawec.com/en/news/fia-wec-reveals-nine-round-2027-calendar
+ -as-series-expands/13598
 END:VEVENT
 BEGIN:VEVENT
 UID:wec-2027-r6@sportzentrale-2027
 DTSTAMP:20261210T110000Z
-SEQUENCE:0
+LAST-MODIFIED:20261210T110000Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270711
 SUMMARY:WEC: 6 Stunden São Paulo
 DESCRIPTION:Offiziell veröffentlichter Renntermin. Uhrzeit folgt. TV DE/TR
  /UK/USA noch nicht verifiziert.
-URL:https://www.fiawec.com/en/news/new-manufacturers-and-models-highlight-2
- 027-fia-wec-entry-list/13993
+URL:https://www.fiawec.com/en/news/fia-wec-reveals-nine-round-2027-calendar
+ -as-series-expands/13598
 END:VEVENT
 BEGIN:VEVENT
 UID:wec-2027-r7@sportzentrale-2027
 DTSTAMP:20261210T110000Z
-SEQUENCE:0
+LAST-MODIFIED:20261210T110000Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270912
 SUMMARY:WEC: Lone Star Le Mans
 DESCRIPTION:Offiziell veröffentlichter Renntermin. Uhrzeit folgt. TV DE/TR
  /UK/USA noch nicht verifiziert.
-URL:https://www.fiawec.com/en/news/new-manufacturers-and-models-highlight-2
- 027-fia-wec-entry-list/13993
+URL:https://www.fiawec.com/en/news/fia-wec-reveals-nine-round-2027-calendar
+ -as-series-expands/13598
 END:VEVENT
 BEGIN:VEVENT
 UID:wec-2027-r8@sportzentrale-2027
 DTSTAMP:20261210T110000Z
-SEQUENCE:0
+LAST-MODIFIED:20261210T110000Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270926
 SUMMARY:WEC: 6 Stunden Fuji
 DESCRIPTION:Offiziell veröffentlichter Renntermin. Uhrzeit folgt. TV DE/TR
  /UK/USA noch nicht verifiziert.
-URL:https://www.fiawec.com/en/news/new-manufacturers-and-models-highlight-2
- 027-fia-wec-entry-list/13993
+URL:https://www.fiawec.com/en/news/fia-wec-reveals-nine-round-2027-calendar
+ -as-series-expands/13598
 END:VEVENT
 BEGIN:VEVENT
 UID:wec-2027-r9@sportzentrale-2027
 DTSTAMP:20261210T110000Z
-SEQUENCE:0
+LAST-MODIFIED:20261210T110000Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20271106
 SUMMARY:WEC: 8 Stunden Bahrain
 DESCRIPTION:Offiziell veröffentlichter Renntermin. Uhrzeit folgt. TV DE/TR
  /UK/USA noch nicht verifiziert.
-URL:https://www.fiawec.com/en/news/new-manufacturers-and-models-highlight-2
- 027-fia-wec-entry-list/13993
+URL:https://www.fiawec.com/en/news/fia-wec-reveals-nine-round-2027-calendar
+ -as-series-expands/13598
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r1-qualifying@sportzentrale-2027
+DTSTAMP:20261210T110000Z
+LAST-MODIFIED:20261210T110000Z
+SEQUENCE:0
+DTSTART:20270313T160000Z
+SUMMARY:Formel 1: GP Bahrain – Qualifying
+DESCRIPTION:Qualifying 19:00 Ortszeit. TV noch offen.
+URL:https://www.formula1.com/en/latest/article/official-grand-prix-start-ti
+ mes-for-2027-f1-season-confirmed.1rQfmyNMmlfKoSXqRXuP6G
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r1-sprint@sportzentrale-2027
+DTSTAMP:20261210T110000Z
+LAST-MODIFIED:20261210T110000Z
+SEQUENCE:0
+DTSTART:20270313T120000Z
+SUMMARY:Formel 1: GP Bahrain – Sprint
+DESCRIPTION:Sprint 15:00 Ortszeit. TV noch offen.
+URL:https://www.formula1.com/en/latest/article/official-grand-prix-start-ti
+ mes-for-2027-f1-season-confirmed.1rQfmyNMmlfKoSXqRXuP6G
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r2-qualifying@sportzentrale-2027
+DTSTAMP:20261210T110000Z
+LAST-MODIFIED:20261210T110000Z
+SEQUENCE:0
+DTSTART:20270320T170000Z
+SUMMARY:Formel 1: GP Saudi-Arabien – Qualifying
+DESCRIPTION:Qualifying 20:00 Ortszeit. TV noch offen.
+URL:https://www.formula1.com/en/latest/article/official-grand-prix-start-ti
+ mes-for-2027-f1-season-confirmed.1rQfmyNMmlfKoSXqRXuP6G
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r3-qualifying@sportzentrale-2027
+DTSTAMP:20261210T110000Z
+LAST-MODIFIED:20261210T110000Z
+SEQUENCE:0
+DTSTART:20270403T060000Z
+SUMMARY:Formel 1: GP Australien – Qualifying
+DESCRIPTION:Qualifying 16:00 Ortszeit. TV noch offen.
+URL:https://www.formula1.com/en/latest/article/official-grand-prix-start-ti
+ mes-for-2027-f1-season-confirmed.1rQfmyNMmlfKoSXqRXuP6G
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r3-sprint@sportzentrale-2027
+DTSTAMP:20261210T110000Z
+LAST-MODIFIED:20261210T110000Z
+SEQUENCE:0
+DTSTART:20270403T020000Z
+SUMMARY:Formel 1: GP Australien – Sprint
+DESCRIPTION:Sprint 12:00 Ortszeit. TV noch offen.
+URL:https://www.formula1.com/en/latest/article/official-grand-prix-start-ti
+ mes-for-2027-f1-season-confirmed.1rQfmyNMmlfKoSXqRXuP6G
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r4-qualifying@sportzentrale-2027
+DTSTAMP:20261210T110000Z
+LAST-MODIFIED:20261210T110000Z
+SEQUENCE:0
+DTSTART:20270410T060000Z
+SUMMARY:Formel 1: GP Japan – Qualifying
+DESCRIPTION:Qualifying 15:00 Ortszeit. TV noch offen.
+URL:https://www.formula1.com/en/latest/article/official-grand-prix-start-ti
+ mes-for-2027-f1-season-confirmed.1rQfmyNMmlfKoSXqRXuP6G
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r4-sprint@sportzentrale-2027
+DTSTAMP:20261210T110000Z
+LAST-MODIFIED:20261210T110000Z
+SEQUENCE:0
+DTSTART:20270410T020000Z
+SUMMARY:Formel 1: GP Japan – Sprint
+DESCRIPTION:Sprint 11:00 Ortszeit. TV noch offen.
+URL:https://www.formula1.com/en/latest/article/official-grand-prix-start-ti
+ mes-for-2027-f1-season-confirmed.1rQfmyNMmlfKoSXqRXuP6G
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r5-qualifying@sportzentrale-2027
+DTSTAMP:20261210T110000Z
+LAST-MODIFIED:20261210T110000Z
+SEQUENCE:0
+DTSTART:20270417T080000Z
+SUMMARY:Formel 1: GP China – Qualifying
+DESCRIPTION:Qualifying 16:00 Ortszeit. TV noch offen.
+URL:https://www.formula1.com/en/latest/article/official-grand-prix-start-ti
+ mes-for-2027-f1-season-confirmed.1rQfmyNMmlfKoSXqRXuP6G
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r6-qualifying@sportzentrale-2027
+DTSTAMP:20261210T110000Z
+LAST-MODIFIED:20261210T110000Z
+SEQUENCE:0
+DTSTART:20270501T200000Z
+SUMMARY:Formel 1: GP Miami – Qualifying
+DESCRIPTION:Qualifying 16:00 Ortszeit. TV noch offen.
+URL:https://www.formula1.com/en/latest/article/official-grand-prix-start-ti
+ mes-for-2027-f1-season-confirmed.1rQfmyNMmlfKoSXqRXuP6G
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r7-qualifying@sportzentrale-2027
+DTSTAMP:20261210T110000Z
+LAST-MODIFIED:20261210T110000Z
+SEQUENCE:0
+DTSTART:20270522T200000Z
+SUMMARY:Formel 1: GP Kanada – Qualifying
+DESCRIPTION:Qualifying 16:00 Ortszeit. TV noch offen.
+URL:https://www.formula1.com/en/latest/article/official-grand-prix-start-ti
+ mes-for-2027-f1-season-confirmed.1rQfmyNMmlfKoSXqRXuP6G
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r7-sprint@sportzentrale-2027
+DTSTAMP:20261210T110000Z
+LAST-MODIFIED:20261210T110000Z
+SEQUENCE:0
+DTSTART:20270522T160000Z
+SUMMARY:Formel 1: GP Kanada – Sprint
+DESCRIPTION:Sprint 12:00 Ortszeit. TV noch offen.
+URL:https://www.formula1.com/en/latest/article/official-grand-prix-start-ti
+ mes-for-2027-f1-season-confirmed.1rQfmyNMmlfKoSXqRXuP6G
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r8-qualifying@sportzentrale-2027
+DTSTAMP:20261210T110000Z
+LAST-MODIFIED:20261210T110000Z
+SEQUENCE:0
+DTSTART:20270605T140000Z
+SUMMARY:Formel 1: GP Monaco – Qualifying
+DESCRIPTION:Qualifying 16:00 Ortszeit. TV noch offen.
+URL:https://www.formula1.com/en/latest/article/official-grand-prix-start-ti
+ mes-for-2027-f1-season-confirmed.1rQfmyNMmlfKoSXqRXuP6G
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r8-sprint@sportzentrale-2027
+DTSTAMP:20261210T110000Z
+LAST-MODIFIED:20261210T110000Z
+SEQUENCE:0
+DTSTART:20270605T100000Z
+SUMMARY:Formel 1: GP Monaco – Sprint
+DESCRIPTION:Sprint 12:00 Ortszeit. TV noch offen.
+URL:https://www.formula1.com/en/latest/article/official-grand-prix-start-ti
+ mes-for-2027-f1-season-confirmed.1rQfmyNMmlfKoSXqRXuP6G
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r9-qualifying@sportzentrale-2027
+DTSTAMP:20261210T110000Z
+LAST-MODIFIED:20261210T110000Z
+SEQUENCE:0
+DTSTART:20270619T150000Z
+SUMMARY:Formel 1: GP Portugal – Qualifying
+DESCRIPTION:Qualifying 16:00 Ortszeit. TV noch offen.
+URL:https://www.formula1.com/en/latest/article/official-grand-prix-start-ti
+ mes-for-2027-f1-season-confirmed.1rQfmyNMmlfKoSXqRXuP6G
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r10-qualifying@sportzentrale-2027
+DTSTAMP:20261210T110000Z
+LAST-MODIFIED:20261210T110000Z
+SEQUENCE:0
+DTSTART:20270703T150000Z
+SUMMARY:Formel 1: GP Großbritannien – Qualifying
+DESCRIPTION:Qualifying 16:00 Ortszeit. TV noch offen.
+URL:https://www.formula1.com/en/latest/article/official-grand-prix-start-ti
+ mes-for-2027-f1-season-confirmed.1rQfmyNMmlfKoSXqRXuP6G
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r10-sprint@sportzentrale-2027
+DTSTAMP:20261210T110000Z
+LAST-MODIFIED:20261210T110000Z
+SEQUENCE:0
+DTSTART:20270703T110000Z
+SUMMARY:Formel 1: GP Großbritannien – Sprint
+DESCRIPTION:Sprint 12:00 Ortszeit. TV noch offen.
+URL:https://www.formula1.com/en/latest/article/official-grand-prix-start-ti
+ mes-for-2027-f1-season-confirmed.1rQfmyNMmlfKoSXqRXuP6G
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r11-qualifying@sportzentrale-2027
+DTSTAMP:20261210T110000Z
+LAST-MODIFIED:20261210T110000Z
+SEQUENCE:0
+DTSTART:20270710T140000Z
+SUMMARY:Formel 1: GP Österreich – Qualifying
+DESCRIPTION:Qualifying 16:00 Ortszeit. TV noch offen.
+URL:https://www.formula1.com/en/latest/article/official-grand-prix-start-ti
+ mes-for-2027-f1-season-confirmed.1rQfmyNMmlfKoSXqRXuP6G
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r12-qualifying@sportzentrale-2027
+DTSTAMP:20261210T110000Z
+LAST-MODIFIED:20261210T110000Z
+SEQUENCE:0
+DTSTART:20270724T140000Z
+SUMMARY:Formel 1: GP Belgien – Qualifying
+DESCRIPTION:Qualifying 16:00 Ortszeit. TV noch offen.
+URL:https://www.formula1.com/en/latest/article/official-grand-prix-start-ti
+ mes-for-2027-f1-season-confirmed.1rQfmyNMmlfKoSXqRXuP6G
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r13-qualifying@sportzentrale-2027
+DTSTAMP:20261210T110000Z
+LAST-MODIFIED:20261210T110000Z
+SEQUENCE:0
+DTSTART:20270731T140000Z
+SUMMARY:Formel 1: GP Ungarn – Qualifying
+DESCRIPTION:Qualifying 16:00 Ortszeit. TV noch offen.
+URL:https://www.formula1.com/en/latest/article/official-grand-prix-start-ti
+ mes-for-2027-f1-season-confirmed.1rQfmyNMmlfKoSXqRXuP6G
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r14-qualifying@sportzentrale-2027
+DTSTAMP:20261210T110000Z
+LAST-MODIFIED:20261210T110000Z
+SEQUENCE:0
+DTSTART:20270904T140000Z
+SUMMARY:Formel 1: GP Italien – Qualifying
+DESCRIPTION:Qualifying 16:00 Ortszeit. TV noch offen.
+URL:https://www.formula1.com/en/latest/article/official-grand-prix-start-ti
+ mes-for-2027-f1-season-confirmed.1rQfmyNMmlfKoSXqRXuP6G
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r14-sprint@sportzentrale-2027
+DTSTAMP:20261210T110000Z
+LAST-MODIFIED:20261210T110000Z
+SEQUENCE:0
+DTSTART:20270904T100000Z
+SUMMARY:Formel 1: GP Italien – Sprint
+DESCRIPTION:Sprint 12:00 Ortszeit. TV noch offen.
+URL:https://www.formula1.com/en/latest/article/official-grand-prix-start-ti
+ mes-for-2027-f1-season-confirmed.1rQfmyNMmlfKoSXqRXuP6G
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r15-qualifying@sportzentrale-2027
+DTSTAMP:20261210T110000Z
+LAST-MODIFIED:20261210T110000Z
+SEQUENCE:0
+DTSTART:20270911T140000Z
+SUMMARY:Formel 1: GP Spanien – Qualifying
+DESCRIPTION:Qualifying 16:00 Ortszeit. TV noch offen.
+URL:https://www.formula1.com/en/latest/article/official-grand-prix-start-ti
+ mes-for-2027-f1-season-confirmed.1rQfmyNMmlfKoSXqRXuP6G
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r16-qualifying@sportzentrale-2027
+DTSTAMP:20261210T110000Z
+LAST-MODIFIED:20261210T110000Z
+SEQUENCE:0
+DTSTART:20270925T120000Z
+SUMMARY:Formel 1: GP Aserbaidschan – Qualifying
+DESCRIPTION:Qualifying 16:00 Ortszeit. TV noch offen.
+URL:https://www.formula1.com/en/latest/article/official-grand-prix-start-ti
+ mes-for-2027-f1-season-confirmed.1rQfmyNMmlfKoSXqRXuP6G
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r17-qualifying@sportzentrale-2027
+DTSTAMP:20261210T110000Z
+LAST-MODIFIED:20261210T110000Z
+SEQUENCE:0
+DTSTART:20271002T130000Z
+SUMMARY:Formel 1: GP Türkei – Qualifying
+DESCRIPTION:Qualifying 16:00 Ortszeit. TV noch offen.
+URL:https://www.formula1.com/en/latest/article/official-grand-prix-start-ti
+ mes-for-2027-f1-season-confirmed.1rQfmyNMmlfKoSXqRXuP6G
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r18-qualifying@sportzentrale-2027
+DTSTAMP:20261210T110000Z
+LAST-MODIFIED:20261210T110000Z
+SEQUENCE:0
+DTSTART:20271009T130000Z
+SUMMARY:Formel 1: GP Singapur – Qualifying
+DESCRIPTION:Qualifying 21:00 Ortszeit. TV noch offen.
+URL:https://www.formula1.com/en/latest/article/official-grand-prix-start-ti
+ mes-for-2027-f1-season-confirmed.1rQfmyNMmlfKoSXqRXuP6G
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r19-qualifying@sportzentrale-2027
+DTSTAMP:20261210T110000Z
+LAST-MODIFIED:20261210T110000Z
+SEQUENCE:0
+DTSTART:20271023T210000Z
+SUMMARY:Formel 1: GP USA – Qualifying
+DESCRIPTION:Qualifying 16:00 Ortszeit. TV noch offen.
+URL:https://www.formula1.com/en/latest/article/official-grand-prix-start-ti
+ mes-for-2027-f1-season-confirmed.1rQfmyNMmlfKoSXqRXuP6G
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r20-qualifying@sportzentrale-2027
+DTSTAMP:20261210T110000Z
+LAST-MODIFIED:20261210T110000Z
+SEQUENCE:0
+DTSTART:20271030T210000Z
+SUMMARY:Formel 1: GP Mexiko – Qualifying
+DESCRIPTION:Qualifying 15:00 Ortszeit. TV noch offen.
+URL:https://www.formula1.com/en/latest/article/official-grand-prix-start-ti
+ mes-for-2027-f1-season-confirmed.1rQfmyNMmlfKoSXqRXuP6G
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r21-qualifying@sportzentrale-2027
+DTSTAMP:20261210T110000Z
+LAST-MODIFIED:20261210T110000Z
+SEQUENCE:0
+DTSTART:20271106T180000Z
+SUMMARY:Formel 1: GP São Paulo – Qualifying
+DESCRIPTION:Qualifying 15:00 Ortszeit. TV noch offen.
+URL:https://www.formula1.com/en/latest/article/official-grand-prix-start-ti
+ mes-for-2027-f1-season-confirmed.1rQfmyNMmlfKoSXqRXuP6G
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r21-sprint@sportzentrale-2027
+DTSTAMP:20261210T110000Z
+LAST-MODIFIED:20261210T110000Z
+SEQUENCE:0
+DTSTART:20271106T140000Z
+SUMMARY:Formel 1: GP São Paulo – Sprint
+DESCRIPTION:Sprint 11:00 Ortszeit. TV noch offen.
+URL:https://www.formula1.com/en/latest/article/official-grand-prix-start-ti
+ mes-for-2027-f1-season-confirmed.1rQfmyNMmlfKoSXqRXuP6G
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r22-qualifying@sportzentrale-2027
+DTSTAMP:20261210T110000Z
+LAST-MODIFIED:20261210T110000Z
+SEQUENCE:0
+DTSTART:20271120T040000Z
+SUMMARY:Formel 1: GP Las Vegas – Qualifying
+DESCRIPTION:Qualifying 20:00 Ortszeit. TV noch offen.
+URL:https://www.formula1.com/en/latest/article/official-grand-prix-start-ti
+ mes-for-2027-f1-season-confirmed.1rQfmyNMmlfKoSXqRXuP6G
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r23-qualifying@sportzentrale-2027
+DTSTAMP:20261210T110000Z
+LAST-MODIFIED:20261210T110000Z
+SEQUENCE:0
+DTSTART:20271204T180000Z
+SUMMARY:Formel 1: GP Katar – Qualifying
+DESCRIPTION:Qualifying 21:00 Ortszeit. TV noch offen.
+URL:https://www.formula1.com/en/latest/article/official-grand-prix-start-ti
+ mes-for-2027-f1-season-confirmed.1rQfmyNMmlfKoSXqRXuP6G
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r23-sprint@sportzentrale-2027
+DTSTAMP:20261210T110000Z
+LAST-MODIFIED:20261210T110000Z
+SEQUENCE:0
+DTSTART:20271204T140000Z
+SUMMARY:Formel 1: GP Katar – Sprint
+DESCRIPTION:Sprint 17:00 Ortszeit. TV noch offen.
+URL:https://www.formula1.com/en/latest/article/official-grand-prix-start-ti
+ mes-for-2027-f1-season-confirmed.1rQfmyNMmlfKoSXqRXuP6G
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r24-qualifying@sportzentrale-2027
+DTSTAMP:20261210T110000Z
+LAST-MODIFIED:20261210T110000Z
+SEQUENCE:0
+DTSTART:20271211T140000Z
+SUMMARY:Formel 1: GP Abu Dhabi – Qualifying
+DESCRIPTION:Qualifying 18:00 Ortszeit. TV noch offen.
+URL:https://www.formula1.com/en/latest/article/official-grand-prix-start-ti
+ mes-for-2027-f1-season-confirmed.1rQfmyNMmlfKoSXqRXuP6G
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-2027-r24-sprint@sportzentrale-2027
+DTSTAMP:20261210T110000Z
+LAST-MODIFIED:20261210T110000Z
+SEQUENCE:0
+DTSTART:20271211T100000Z
+SUMMARY:Formel 1: GP Abu Dhabi – Sprint
+DESCRIPTION:Sprint 14:00 Ortszeit. TV noch offen.
+URL:https://www.formula1.com/en/latest/article/official-grand-prix-start-ti
+ mes-for-2027-f1-season-confirmed.1rQfmyNMmlfKoSXqRXuP6G
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-test-2027-02-24@sportzentrale-2027
+DTSTAMP:20261210T110000Z
+LAST-MODIFIED:20261210T110000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270224
+SUMMARY:Formel 1: Vorsaisontest Bahrain
+DESCRIPTION:Testtag. Uhrzeit und TV noch offen.
+URL:https://www.formula1.com/en/racing/2027
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-test-2027-02-25@sportzentrale-2027
+DTSTAMP:20261210T110000Z
+LAST-MODIFIED:20261210T110000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270225
+SUMMARY:Formel 1: Vorsaisontest Bahrain
+DESCRIPTION:Testtag. Uhrzeit und TV noch offen.
+URL:https://www.formula1.com/en/racing/2027
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-test-2027-02-26@sportzentrale-2027
+DTSTAMP:20261210T110000Z
+LAST-MODIFIED:20261210T110000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270226
+SUMMARY:Formel 1: Vorsaisontest Bahrain
+DESCRIPTION:Testtag. Uhrzeit und TV noch offen.
+URL:https://www.formula1.com/en/racing/2027
+END:VEVENT
+BEGIN:VEVENT
+UID:f1-test-2027-02-27@sportzentrale-2027
+DTSTAMP:20261210T110000Z
+LAST-MODIFIED:20261210T110000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270227
+SUMMARY:Formel 1: Vorsaisontest Bahrain
+DESCRIPTION:Testtag. Uhrzeit und TV noch offen.
+URL:https://www.formula1.com/en/racing/2027
+END:VEVENT
+BEGIN:VEVENT
+UID:wec-test-2027-03-21@sportzentrale-2027
+DTSTAMP:20261210T110000Z
+LAST-MODIFIED:20261210T110000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270321
+SUMMARY:WEC: Prologue Katar
+DESCRIPTION:Testtag. Uhrzeit und TV noch offen.
+URL:https://www.fiawec.com/en/news/fia-wec-reveals-nine-round-2027-calendar
+ -as-series-expands/13598
+END:VEVENT
+BEGIN:VEVENT
+UID:wec-test-2027-03-22@sportzentrale-2027
+DTSTAMP:20261210T110000Z
+LAST-MODIFIED:20261210T110000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270322
+SUMMARY:WEC: Prologue Katar
+DESCRIPTION:Testtag. Uhrzeit und TV noch offen.
+URL:https://www.fiawec.com/en/news/fia-wec-reveals-nine-round-2027-calendar
+ -as-series-expands/13598
 END:VEVENT
 END:VCALENDAR
