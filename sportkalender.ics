@@ -100,9 +100,9 @@ URL:https://www.tff.org/Default.aspx?pageId=29&macId=317911
 END:VEVENT
 BEGIN:VEVENT
 UID:wa-7181228@sportzentrale-2027
-DTSTAMP:20261210T115045Z
-LAST-MODIFIED:20261210T115045Z
-SEQUENCE:0
+DTSTAMP:20261211T051350Z
+LAST-MODIFIED:20261211T051350Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:32nd SPAR European Cross Country Championships
@@ -111,17 +111,17 @@ CATEGORIES:Leichtathletik,
 DESCRIPTION:Wettbewerb: \nAustragungsort: Park of Friendship\, Beograd (SRB
  )\nVeröffentlichter Veranstaltungszeitraum.\nUhrzeit noch offen – ganzt
  ägige Anzeige.\nAktuelle Veranstaltungsinformationen und Zeitplan:\nhttps
- ://worldathletics.org/competition/calendar-results?startDate=2026-12-13&en
- dDate=2026-12-15
+ ://worldathletics.org/competition/calendar-results?startDate=2026-12-11&en
+ dDate=2026-12-13
 URL:https://worldathletics.org/competition/calendar-results?startDate=2026-
- 12-13&endDate=2026-12-15
+ 12-11&endDate=2026-12-13
 LOCATION:Park of Friendship\, Beograd (SRB)
 END:VEVENT
 BEGIN:VEVENT
 UID:ufc-335-main@sportzentrale-2027
-DTSTAMP:20261210T171604Z
-LAST-MODIFIED:20261210T171604Z
-SEQUENCE:56
+DTSTAMP:20261211T051350Z
+LAST-MODIFIED:20261211T051350Z
+SEQUENCE:58
 DTSTART:20261213T020000Z
 SUMMARY:Oliveira vs Lopes · Main Card
 STATUS:CONFIRMED
@@ -205,9 +205,9 @@ LOCATION:Municipal Adolfo Suárez\, Madrid
 END:VEVENT
 BEGIN:VEVENT
 UID:wa-7246635@sportzentrale-2027
-DTSTAMP:20261210T115045Z
-LAST-MODIFIED:20261210T115045Z
-SEQUENCE:0
+DTSTAMP:20261211T051350Z
+LAST-MODIFIED:20261211T051350Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Puerto Rican Cross Country Championships
@@ -216,10 +216,10 @@ CATEGORIES:Leichtathletik,
 DESCRIPTION:Wettbewerb: \nAustragungsort: Punta Salinas\, Toa Baja (PUR)\nV
  eröffentlichter Veranstaltungszeitraum.\nUhrzeit noch offen – ganztägi
  ge Anzeige.\nAktuelle Veranstaltungsinformationen und Zeitplan:\nhttps://w
- orldathletics.org/competition/calendar-results?startDate=2026-12-19&endDat
- e=2026-12-20
+ orldathletics.org/competition/calendar-results?startDate=2026-12-17&endDat
+ e=2026-12-19
 URL:https://worldathletics.org/competition/calendar-results?startDate=2026-
- 12-19&endDate=2026-12-20
+ 12-17&endDate=2026-12-19
 LOCATION:Punta Salinas\, Toa Baja (PUR)
 END:VEVENT
 BEGIN:VEVENT
@@ -361,6 +361,22 @@ DESCRIPTION:Wettbewerb: LALIGA EA SPORTS\nPhase / Spieltag: 18\nSaison: Sea
  //www.laliga.com/en-GB/clubs/real-madrid/next-matches
 URL:https://www.laliga.com/en-GB/clubs/real-madrid/next-matches
 LOCATION:Bernabéu\, Madrid
+END:VEVENT
+BEGIN:VEVENT
+UID:juve-2027-Bologna-Juventus-Juventus-Spielplan@sportzentrale-2027
+DTSTAMP:20261211T051350Z
+LAST-MODIFIED:20261211T051350Z
+SEQUENCE:0
+DTSTART:20270103T194500Z
+SUMMARY:★ Bologna – Juventus
+STATUS:CONFIRMED
+CATEGORIES:Fußball,Juventus-Spielplan
+DESCRIPTION:Wettbewerb: Juventus-Spielplan\nAustragungsort: Stadio Renato D
+ all'Ara\nBeginn (Berlin): 03.01.2027 20:45 CET\nAktuelle Veranstaltungsinf
+ ormationen und Zeitplan:\nhttps://www.juventus.com/en/teams/first-team-men
+ /fixtures-results/
+URL:https://www.juventus.com/en/teams/first-team-men/fixtures-results/
+LOCATION:Stadio Renato Dall'Ara
 END:VEVENT
 BEGIN:VEVENT
 UID:juve-2627-seriea-17@sportzentrale-2027
@@ -759,9 +775,9 @@ LOCATION:Estadio de Vallecas\, Madrid
 END:VEVENT
 BEGIN:VEVENT
 UID:ufc-336-main@sportzentrale-2027
-DTSTAMP:20261210T171604Z
-LAST-MODIFIED:20261210T171604Z
-SEQUENCE:56
+DTSTAMP:20261211T051350Z
+LAST-MODIFIED:20261211T051350Z
+SEQUENCE:58
 DTSTART:20270131T020000Z
 SUMMARY:Van vs Kape · Main Card
 STATUS:CONFIRMED
@@ -826,9 +842,9 @@ LOCATION:Trikala (GRE)
 END:VEVENT
 BEGIN:VEVENT
 UID:ufc-fight-night-february-06-2027-main@sportzentrale-2027
-DTSTAMP:20261210T171604Z
-LAST-MODIFIED:20261210T171604Z
-SEQUENCE:56
+DTSTAMP:20261211T051350Z
+LAST-MODIFIED:20261211T051350Z
+SEQUENCE:58
 DTSTART:20270207T010000Z
 SUMMARY:Salkilld vs Saint Denis · Main Card
 STATUS:CONFIRMED
@@ -962,9 +978,9 @@ LOCATION:Uminonakamichi Seaside Park Cross Country Course\, Fukuoka (JPN)
 END:VEVENT
 BEGIN:VEVENT
 UID:ufc-337-main@sportzentrale-2027
-DTSTAMP:20261210T171604Z
-LAST-MODIFIED:20261210T171604Z
-SEQUENCE:56
+DTSTAMP:20261211T051350Z
+LAST-MODIFIED:20261211T051350Z
+SEQUENCE:58
 DTSTART:20270220T220000Z
 SUMMARY:TBD vs TBD · Main Card
 STATUS:CONFIRMED
