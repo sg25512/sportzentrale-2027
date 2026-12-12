@@ -6,22 +6,6 @@ METHOD:PUBLISH
 X-WR-CALNAME:Sportzentrale
 X-WR-TIMEZONE:Europe/Berlin
 BEGIN:VEVENT
-UID:juve-uel-6@sportzentrale-2027
-DTSTAMP:20261210T115247Z
-LAST-MODIFIED:20261210T115247Z
-SEQUENCE:1
-DTSTART:20261210T174500Z
-SUMMARY:★ Hapoel Be'er Sheva – Juventus
-STATUS:CONFIRMED
-CATEGORIES:Fußball,Europa League
-DESCRIPTION:Wettbewerb: Europa League\nAustragungsort: Arena Giulești\nBeg
- inn (Berlin): 10.12.2026 18:45 CET\nAktuelle Veranstaltungsinformationen u
- nd Zeitplan:\nhttps://www.juventus.com/en/teams/first-team-men/fixtures-re
- sults/
-URL:https://www.juventus.com/en/teams/first-team-men/fixtures-results/
-LOCATION:Arena Giulești
-END:VEVENT
-BEGIN:VEVENT
 UID:box-fury-joshua@sportzentrale-2027
 DTSTAMP:20261210T124023Z
 LAST-MODIFIED:20261210T124023Z
@@ -100,9 +84,9 @@ URL:https://www.tff.org/Default.aspx?pageId=29&macId=317911
 END:VEVENT
 BEGIN:VEVENT
 UID:wa-7181228@sportzentrale-2027
-DTSTAMP:20261211T051350Z
-LAST-MODIFIED:20261211T051350Z
-SEQUENCE:1
+DTSTAMP:20261212T045909Z
+LAST-MODIFIED:20261212T045909Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:32nd SPAR European Cross Country Championships
@@ -111,17 +95,17 @@ CATEGORIES:Leichtathletik,
 DESCRIPTION:Wettbewerb: \nAustragungsort: Park of Friendship\, Beograd (SRB
  )\nVeröffentlichter Veranstaltungszeitraum.\nUhrzeit noch offen – ganzt
  ägige Anzeige.\nAktuelle Veranstaltungsinformationen und Zeitplan:\nhttps
- ://worldathletics.org/competition/calendar-results?startDate=2026-12-11&en
- dDate=2026-12-13
+ ://worldathletics.org/competition/calendar-results?startDate=2026-12-12&en
+ dDate=2026-12-16
 URL:https://worldathletics.org/competition/calendar-results?startDate=2026-
- 12-11&endDate=2026-12-13
+ 12-12&endDate=2026-12-16
 LOCATION:Park of Friendship\, Beograd (SRB)
 END:VEVENT
 BEGIN:VEVENT
 UID:ufc-335-main@sportzentrale-2027
-DTSTAMP:20261211T170134Z
-LAST-MODIFIED:20261211T170134Z
-SEQUENCE:60
+DTSTAMP:20261212T045909Z
+LAST-MODIFIED:20261212T045909Z
+SEQUENCE:62
 DTSTART:20261213T020000Z
 SUMMARY:Oliveira vs Lopes · Main Card
 STATUS:CONFIRMED
@@ -775,9 +759,9 @@ LOCATION:Estadio de Vallecas\, Madrid
 END:VEVENT
 BEGIN:VEVENT
 UID:ufc-336-main@sportzentrale-2027
-DTSTAMP:20261211T170134Z
-LAST-MODIFIED:20261211T170134Z
-SEQUENCE:60
+DTSTAMP:20261212T045909Z
+LAST-MODIFIED:20261212T045909Z
+SEQUENCE:62
 DTSTART:20270131T020000Z
 SUMMARY:Van vs Kape · Main Card
 STATUS:CONFIRMED
@@ -842,9 +826,9 @@ LOCATION:Trikala (GRE)
 END:VEVENT
 BEGIN:VEVENT
 UID:ufc-fight-night-february-06-2027-main@sportzentrale-2027
-DTSTAMP:20261211T170134Z
-LAST-MODIFIED:20261211T170134Z
-SEQUENCE:60
+DTSTAMP:20261212T045909Z
+LAST-MODIFIED:20261212T045909Z
+SEQUENCE:62
 DTSTART:20270207T010000Z
 SUMMARY:Salkilld vs Saint Denis · Main Card
 STATUS:CONFIRMED
@@ -978,9 +962,9 @@ LOCATION:Uminonakamichi Seaside Park Cross Country Course\, Fukuoka (JPN)
 END:VEVENT
 BEGIN:VEVENT
 UID:ufc-337-main@sportzentrale-2027
-DTSTAMP:20261211T170134Z
-LAST-MODIFIED:20261211T170134Z
-SEQUENCE:60
+DTSTAMP:20261212T045909Z
+LAST-MODIFIED:20261212T045909Z
+SEQUENCE:62
 DTSTART:20270220T220000Z
 SUMMARY:TBD vs TBD · Main Card
 STATUS:CONFIRMED
@@ -1294,16 +1278,16 @@ LOCATION:Lusail International Circuit\, Doha
 END:VEVENT
 BEGIN:VEVENT
 UID:f1-2027-bahrain-sprint-qualifying@sportzentrale-2027
-DTSTAMP:20261210T160418Z
-LAST-MODIFIED:20261210T160418Z
-SEQUENCE:42
+DTSTAMP:20261212T045909Z
+LAST-MODIFIED:20261212T045909Z
+SEQUENCE:43
 DTSTART:20270312T153000Z
-DTEND:20270312T163000Z
+DTEND:20270312T161400Z
 SUMMARY:Sprint Qualifying - Bahrain Grand Prix
 STATUS:CONFIRMED
 CATEGORIES:Motorsport,Formel 1
 DESCRIPTION:Wettbewerb: Formel 1\nAustragungsort: Bahrain\nBeginn (Berlin):
-  12.03.2027 16:30 CET\nEnde (Berlin): 12.03.2027 17:30\nAktuelle Veranstal
+  12.03.2027 16:30 CET\nEnde (Berlin): 12.03.2027 17:14\nAktuelle Veranstal
  tungsinformationen und Zeitplan:\nhttps://www.formula1.com/en/racing/2027/
  bahrain
 URL:https://www.formula1.com/en/racing/2027/bahrain
@@ -1311,16 +1295,16 @@ LOCATION:Bahrain
 END:VEVENT
 BEGIN:VEVENT
 UID:f1-2027-r1-sprint@sportzentrale-2027
-DTSTAMP:20261210T160418Z
-LAST-MODIFIED:20261210T160418Z
-SEQUENCE:43
+DTSTAMP:20261212T045909Z
+LAST-MODIFIED:20261212T045909Z
+SEQUENCE:44
 DTSTART:20270313T120000Z
-DTEND:20270313T124400Z
+DTEND:20270313T130000Z
 SUMMARY:Sprint - Bahrain Grand Prix
 STATUS:CONFIRMED
 CATEGORIES:Motorsport,Formel 1
 DESCRIPTION:Wettbewerb: Formel 1\nAustragungsort: Bahrain\nBeginn (Berlin):
-  13.03.2027 13:00 CET\nEnde (Berlin): 13.03.2027 13:44\nAktuelle Veranstal
+  13.03.2027 13:00 CET\nEnde (Berlin): 13.03.2027 14:00\nAktuelle Veranstal
  tungsinformationen und Zeitplan:\nhttps://www.formula1.com/en/racing/2027/
  bahrain
 URL:https://www.formula1.com/en/racing/2027/bahrain
@@ -1707,16 +1691,16 @@ LOCATION:Autódromo Internacional de Goiânia – Ayrton Senna
 END:VEVENT
 BEGIN:VEVENT
 UID:f1-2027-australia-sprint-qualifying@sportzentrale-2027
-DTSTAMP:20261210T160418Z
-LAST-MODIFIED:20261210T160418Z
-SEQUENCE:42
+DTSTAMP:20261212T045909Z
+LAST-MODIFIED:20261212T045909Z
+SEQUENCE:43
 DTSTART:20270402T053000Z
-DTEND:20270402T063000Z
+DTEND:20270402T061400Z
 SUMMARY:Sprint Qualifying - Australian Grand Prix
 STATUS:CONFIRMED
 CATEGORIES:Motorsport,Formel 1
 DESCRIPTION:Wettbewerb: Formel 1\nAustragungsort: Melbourne\nBeginn (Berlin
- ): 02.04.2027 07:30 CEST\nEnde (Berlin): 02.04.2027 08:30\nAktuelle Verans
+ ): 02.04.2027 07:30 CEST\nEnde (Berlin): 02.04.2027 08:14\nAktuelle Verans
  taltungsinformationen und Zeitplan:\nhttps://www.formula1.com/en/racing/20
  27/australia
 URL:https://www.formula1.com/en/racing/2027/australia
@@ -1724,16 +1708,16 @@ LOCATION:Melbourne
 END:VEVENT
 BEGIN:VEVENT
 UID:f1-2027-r3-sprint@sportzentrale-2027
-DTSTAMP:20261210T160418Z
-LAST-MODIFIED:20261210T160418Z
-SEQUENCE:43
+DTSTAMP:20261212T045909Z
+LAST-MODIFIED:20261212T045909Z
+SEQUENCE:44
 DTSTART:20270403T010000Z
-DTEND:20270403T014400Z
+DTEND:20270403T020000Z
 SUMMARY:Sprint - Australian Grand Prix
 STATUS:CONFIRMED
 CATEGORIES:Motorsport,Formel 1
 DESCRIPTION:Wettbewerb: Formel 1\nAustragungsort: Melbourne\nBeginn (Berlin
- ): 03.04.2027 03:00 CEST\nEnde (Berlin): 03.04.2027 03:44\nAktuelle Verans
+ ): 03.04.2027 03:00 CEST\nEnde (Berlin): 03.04.2027 04:00\nAktuelle Verans
  taltungsinformationen und Zeitplan:\nhttps://www.formula1.com/en/racing/20
  27/australia
 URL:https://www.formula1.com/en/racing/2027/australia
@@ -1856,16 +1840,16 @@ LOCATION:Autódromo Oscar y Juan Gálvez\, CABA
 END:VEVENT
 BEGIN:VEVENT
 UID:f1-2027-japan-sprint-qualifying@sportzentrale-2027
-DTSTAMP:20261210T160418Z
-LAST-MODIFIED:20261210T160418Z
-SEQUENCE:42
+DTSTAMP:20261212T045909Z
+LAST-MODIFIED:20261212T045909Z
+SEQUENCE:43
 DTSTART:20270409T063000Z
-DTEND:20270409T073000Z
+DTEND:20270409T071400Z
 SUMMARY:Sprint Qualifying - Japanese Grand Prix
 STATUS:CONFIRMED
 CATEGORIES:Motorsport,Formel 1
 DESCRIPTION:Wettbewerb: Formel 1\nAustragungsort: Suzuka\nBeginn (Berlin): 
- 09.04.2027 08:30 CEST\nEnde (Berlin): 09.04.2027 09:30\nAktuelle Veranstal
+ 09.04.2027 08:30 CEST\nEnde (Berlin): 09.04.2027 09:14\nAktuelle Veranstal
  tungsinformationen und Zeitplan:\nhttps://www.formula1.com/en/racing/2027/
  japan
 URL:https://www.formula1.com/en/racing/2027/japan
@@ -1873,16 +1857,16 @@ LOCATION:Suzuka
 END:VEVENT
 BEGIN:VEVENT
 UID:f1-2027-r4-sprint@sportzentrale-2027
-DTSTAMP:20261210T160418Z
-LAST-MODIFIED:20261210T160418Z
-SEQUENCE:43
+DTSTAMP:20261212T045909Z
+LAST-MODIFIED:20261212T045909Z
+SEQUENCE:44
 DTSTART:20270410T020000Z
-DTEND:20270410T024400Z
+DTEND:20270410T030000Z
 SUMMARY:Sprint - Japanese Grand Prix
 STATUS:CONFIRMED
 CATEGORIES:Motorsport,Formel 1
 DESCRIPTION:Wettbewerb: Formel 1\nAustragungsort: Suzuka\nBeginn (Berlin): 
- 10.04.2027 04:00 CEST\nEnde (Berlin): 10.04.2027 04:44\nAktuelle Veranstal
+ 10.04.2027 04:00 CEST\nEnde (Berlin): 10.04.2027 05:00\nAktuelle Veranstal
  tungsinformationen und Zeitplan:\nhttps://www.formula1.com/en/racing/2027/
  japan
 URL:https://www.formula1.com/en/racing/2027/japan
@@ -2573,16 +2557,16 @@ URL:https://www.tff.org/Default.aspx?pageId=29&macId=318078
 END:VEVENT
 BEGIN:VEVENT
 UID:f1-2027-canada-sprint-qualifying@sportzentrale-2027
-DTSTAMP:20261210T160418Z
-LAST-MODIFIED:20261210T160418Z
-SEQUENCE:42
+DTSTAMP:20261212T045909Z
+LAST-MODIFIED:20261212T045909Z
+SEQUENCE:43
 DTSTART:20270521T203000Z
-DTEND:20270521T213000Z
+DTEND:20270521T211400Z
 SUMMARY:Sprint Qualifying - Canadian Grand Prix
 STATUS:CONFIRMED
 CATEGORIES:Motorsport,Formel 1
 DESCRIPTION:Wettbewerb: Formel 1\nAustragungsort: Montréal\nBeginn (Berlin
- ): 21.05.2027 22:30 CEST\nEnde (Berlin): 21.05.2027 23:30\nAktuelle Verans
+ ): 21.05.2027 22:30 CEST\nEnde (Berlin): 21.05.2027 23:14\nAktuelle Verans
  taltungsinformationen und Zeitplan:\nhttps://www.formula1.com/en/racing/20
  27/canada
 URL:https://www.formula1.com/en/racing/2027/canada
@@ -2609,16 +2593,16 @@ LOCATION:Egret Stadium\, Xiamen (CHN)
 END:VEVENT
 BEGIN:VEVENT
 UID:f1-2027-r7-sprint@sportzentrale-2027
-DTSTAMP:20261210T160418Z
-LAST-MODIFIED:20261210T160418Z
-SEQUENCE:43
+DTSTAMP:20261212T045909Z
+LAST-MODIFIED:20261212T045909Z
+SEQUENCE:44
 DTSTART:20270522T160000Z
-DTEND:20270522T164400Z
+DTEND:20270522T170000Z
 SUMMARY:Sprint - Canadian Grand Prix
 STATUS:CONFIRMED
 CATEGORIES:Motorsport,Formel 1
 DESCRIPTION:Wettbewerb: Formel 1\nAustragungsort: Montréal\nBeginn (Berlin
- ): 22.05.2027 18:00 CEST\nEnde (Berlin): 22.05.2027 18:44\nAktuelle Verans
+ ): 22.05.2027 18:00 CEST\nEnde (Berlin): 22.05.2027 19:00\nAktuelle Verans
  taltungsinformationen und Zeitplan:\nhttps://www.formula1.com/en/racing/20
  27/canada
 URL:https://www.formula1.com/en/racing/2027/canada
@@ -2898,16 +2882,16 @@ LOCATION:Japan
 END:VEVENT
 BEGIN:VEVENT
 UID:f1-2027-monaco-sprint-qualifying@sportzentrale-2027
-DTSTAMP:20261210T160418Z
-LAST-MODIFIED:20261210T160418Z
-SEQUENCE:42
+DTSTAMP:20261212T045909Z
+LAST-MODIFIED:20261212T045909Z
+SEQUENCE:43
 DTSTART:20270604T143000Z
-DTEND:20270604T153000Z
+DTEND:20270604T151400Z
 SUMMARY:Sprint Qualifying - Monaco Grand Prix
 STATUS:CONFIRMED
 CATEGORIES:Motorsport,Formel 1
 DESCRIPTION:Wettbewerb: Formel 1\nAustragungsort: Monte Carlo\nBeginn (Berl
- in): 04.06.2027 16:30 CEST\nEnde (Berlin): 04.06.2027 17:30\nAktuelle Vera
+ in): 04.06.2027 16:30 CEST\nEnde (Berlin): 04.06.2027 17:14\nAktuelle Vera
  nstaltungsinformationen und Zeitplan:\nhttps://www.formula1.com/en/racing/
  2027/monaco
 URL:https://www.formula1.com/en/racing/2027/monaco
@@ -2933,16 +2917,16 @@ LOCATION:Estadio Metropolitano\, Madrid
 END:VEVENT
 BEGIN:VEVENT
 UID:f1-2027-r8-sprint@sportzentrale-2027
-DTSTAMP:20261210T160418Z
-LAST-MODIFIED:20261210T160418Z
-SEQUENCE:43
+DTSTAMP:20261212T045909Z
+LAST-MODIFIED:20261212T045909Z
+SEQUENCE:44
 DTSTART:20270605T100000Z
-DTEND:20270605T104400Z
+DTEND:20270605T110000Z
 SUMMARY:Sprint - Monaco Grand Prix
 STATUS:CONFIRMED
 CATEGORIES:Motorsport,Formel 1
 DESCRIPTION:Wettbewerb: Formel 1\nAustragungsort: Monte Carlo\nBeginn (Berl
- in): 05.06.2027 12:00 CEST\nEnde (Berlin): 05.06.2027 12:44\nAktuelle Vera
+ in): 05.06.2027 12:00 CEST\nEnde (Berlin): 05.06.2027 13:00\nAktuelle Vera
  nstaltungsinformationen und Zeitplan:\nhttps://www.formula1.com/en/racing/
  2027/monaco
 URL:https://www.formula1.com/en/racing/2027/monaco
@@ -3247,16 +3231,16 @@ LOCATION:Stade Charléty\, Paris (FRA)
 END:VEVENT
 BEGIN:VEVENT
 UID:f1-2027-great-britain-sprint-qualifying@sportzentrale-2027
-DTSTAMP:20261210T160418Z
-LAST-MODIFIED:20261210T160418Z
-SEQUENCE:42
+DTSTAMP:20261212T045909Z
+LAST-MODIFIED:20261212T045909Z
+SEQUENCE:43
 DTSTART:20270702T153000Z
-DTEND:20270702T163000Z
+DTEND:20270702T161400Z
 SUMMARY:Sprint Qualifying - British Grand Prix
 STATUS:CONFIRMED
 CATEGORIES:Motorsport,Formel 1
 DESCRIPTION:Wettbewerb: Formel 1\nAustragungsort: Silverstone\nBeginn (Berl
- in): 02.07.2027 17:30 CEST\nEnde (Berlin): 02.07.2027 18:30\nAktuelle Vera
+ in): 02.07.2027 17:30 CEST\nEnde (Berlin): 02.07.2027 18:14\nAktuelle Vera
  nstaltungsinformationen und Zeitplan:\nhttps://www.formula1.com/en/racing/
  2027/great-britain
 URL:https://www.formula1.com/en/racing/2027/great-britain
@@ -3283,16 +3267,16 @@ LOCATION:Hayward Field\, Eugene\, OR (USA)
 END:VEVENT
 BEGIN:VEVENT
 UID:f1-2027-r10-sprint@sportzentrale-2027
-DTSTAMP:20261210T160418Z
-LAST-MODIFIED:20261210T160418Z
-SEQUENCE:43
+DTSTAMP:20261212T045909Z
+LAST-MODIFIED:20261212T045909Z
+SEQUENCE:44
 DTSTART:20270703T110000Z
-DTEND:20270703T114400Z
+DTEND:20270703T120000Z
 SUMMARY:Sprint - British Grand Prix
 STATUS:CONFIRMED
 CATEGORIES:Motorsport,Formel 1
 DESCRIPTION:Wettbewerb: Formel 1\nAustragungsort: Silverstone\nBeginn (Berl
- in): 03.07.2027 13:00 CEST\nEnde (Berlin): 03.07.2027 13:44\nAktuelle Vera
+ in): 03.07.2027 13:00 CEST\nEnde (Berlin): 03.07.2027 14:00\nAktuelle Vera
  nstaltungsinformationen und Zeitplan:\nhttps://www.formula1.com/en/racing/
  2027/great-britain
 URL:https://www.formula1.com/en/racing/2027/great-britain
@@ -3758,16 +3742,16 @@ LOCATION:Sydney (AUS)
 END:VEVENT
 BEGIN:VEVENT
 UID:f1-2027-italy-sprint-qualifying@sportzentrale-2027
-DTSTAMP:20261210T160418Z
-LAST-MODIFIED:20261210T160418Z
-SEQUENCE:42
+DTSTAMP:20261212T045909Z
+LAST-MODIFIED:20261212T045909Z
+SEQUENCE:43
 DTSTART:20270903T143000Z
-DTEND:20270903T153000Z
+DTEND:20270903T151400Z
 SUMMARY:Sprint Qualifying - Italian Grand Prix
 STATUS:CONFIRMED
 CATEGORIES:Motorsport,Formel 1
 DESCRIPTION:Wettbewerb: Formel 1\nAustragungsort: Monza\nBeginn (Berlin): 0
- 3.09.2027 16:30 CEST\nEnde (Berlin): 03.09.2027 17:30\nAktuelle Veranstalt
+ 3.09.2027 16:30 CEST\nEnde (Berlin): 03.09.2027 17:14\nAktuelle Veranstalt
  ungsinformationen und Zeitplan:\nhttps://www.formula1.com/en/racing/2027/i
  taly
 URL:https://www.formula1.com/en/racing/2027/italy
@@ -3796,16 +3780,16 @@ LOCATION:Suzuka
 END:VEVENT
 BEGIN:VEVENT
 UID:f1-2027-r14-sprint@sportzentrale-2027
-DTSTAMP:20261210T160418Z
-LAST-MODIFIED:20261210T160418Z
-SEQUENCE:43
+DTSTAMP:20261212T045909Z
+LAST-MODIFIED:20261212T045909Z
+SEQUENCE:44
 DTSTART:20270904T100000Z
-DTEND:20270904T104400Z
+DTEND:20270904T110000Z
 SUMMARY:Sprint - Italian Grand Prix
 STATUS:CONFIRMED
 CATEGORIES:Motorsport,Formel 1
 DESCRIPTION:Wettbewerb: Formel 1\nAustragungsort: Monza\nBeginn (Berlin): 0
- 4.09.2027 12:00 CEST\nEnde (Berlin): 04.09.2027 12:44\nAktuelle Veranstalt
+ 4.09.2027 12:00 CEST\nEnde (Berlin): 04.09.2027 13:00\nAktuelle Veranstalt
  ungsinformationen und Zeitplan:\nhttps://www.formula1.com/en/racing/2027/i
  taly
 URL:https://www.formula1.com/en/racing/2027/italy
@@ -4638,16 +4622,16 @@ LOCATION:Chile
 END:VEVENT
 BEGIN:VEVENT
 UID:f1-2027-brazil-sprint-qualifying@sportzentrale-2027
-DTSTAMP:20261210T160418Z
-LAST-MODIFIED:20261210T160418Z
-SEQUENCE:42
+DTSTAMP:20261212T045909Z
+LAST-MODIFIED:20261212T045909Z
+SEQUENCE:43
 DTSTART:20271105T183000Z
-DTEND:20271105T193000Z
+DTEND:20271105T191400Z
 SUMMARY:Sprint Qualifying - São Paulo Grand Prix
 STATUS:CONFIRMED
 CATEGORIES:Motorsport,Formel 1
 DESCRIPTION:Wettbewerb: Formel 1\nAustragungsort: São Paulo\nBeginn (Berli
- n): 05.11.2027 19:30 CET\nEnde (Berlin): 05.11.2027 20:30\nAktuelle Verans
+ n): 05.11.2027 19:30 CET\nEnde (Berlin): 05.11.2027 20:14\nAktuelle Verans
  taltungsinformationen und Zeitplan:\nhttps://www.formula1.com/en/racing/20
  27/brazil
 URL:https://www.formula1.com/en/racing/2027/brazil
@@ -4676,16 +4660,16 @@ LOCATION:Fuji
 END:VEVENT
 BEGIN:VEVENT
 UID:f1-2027-r21-sprint@sportzentrale-2027
-DTSTAMP:20261210T160418Z
-LAST-MODIFIED:20261210T160418Z
-SEQUENCE:43
+DTSTAMP:20261212T045909Z
+LAST-MODIFIED:20261212T045909Z
+SEQUENCE:44
 DTSTART:20271106T140000Z
-DTEND:20271106T144400Z
+DTEND:20271106T150000Z
 SUMMARY:Sprint - São Paulo Grand Prix
 STATUS:CONFIRMED
 CATEGORIES:Motorsport,Formel 1
 DESCRIPTION:Wettbewerb: Formel 1\nAustragungsort: São Paulo\nBeginn (Berli
- n): 06.11.2027 15:00 CET\nEnde (Berlin): 06.11.2027 15:44\nAktuelle Verans
+ n): 06.11.2027 15:00 CET\nEnde (Berlin): 06.11.2027 16:00\nAktuelle Verans
  taltungsinformationen und Zeitplan:\nhttps://www.formula1.com/en/racing/20
  27/brazil
 URL:https://www.formula1.com/en/racing/2027/brazil
@@ -4920,16 +4904,16 @@ LOCATION:Circuit Ricardo Tormo\, Cheste
 END:VEVENT
 BEGIN:VEVENT
 UID:f1-2027-qatar-sprint-qualifying@sportzentrale-2027
-DTSTAMP:20261210T160418Z
-LAST-MODIFIED:20261210T160418Z
-SEQUENCE:42
+DTSTAMP:20261212T045909Z
+LAST-MODIFIED:20261212T045909Z
+SEQUENCE:43
 DTSTART:20271203T173000Z
-DTEND:20271203T183000Z
+DTEND:20271203T181400Z
 SUMMARY:Sprint Qualifying - Qatar Grand Prix
 STATUS:CONFIRMED
 CATEGORIES:Motorsport,Formel 1
 DESCRIPTION:Wettbewerb: Formel 1\nAustragungsort: Lusail\nBeginn (Berlin): 
- 03.12.2027 18:30 CET\nEnde (Berlin): 03.12.2027 19:30\nAktuelle Veranstalt
+ 03.12.2027 18:30 CET\nEnde (Berlin): 03.12.2027 19:14\nAktuelle Veranstalt
  ungsinformationen und Zeitplan:\nhttps://www.formula1.com/en/racing/2027/q
  atar
 URL:https://www.formula1.com/en/racing/2027/qatar
@@ -4937,16 +4921,16 @@ LOCATION:Lusail
 END:VEVENT
 BEGIN:VEVENT
 UID:f1-2027-r23-sprint@sportzentrale-2027
-DTSTAMP:20261210T160418Z
-LAST-MODIFIED:20261210T160418Z
-SEQUENCE:43
+DTSTAMP:20261212T045909Z
+LAST-MODIFIED:20261212T045909Z
+SEQUENCE:44
 DTSTART:20271204T140000Z
-DTEND:20271204T144400Z
+DTEND:20271204T150000Z
 SUMMARY:Sprint - Qatar Grand Prix
 STATUS:CONFIRMED
 CATEGORIES:Motorsport,Formel 1
 DESCRIPTION:Wettbewerb: Formel 1\nAustragungsort: Lusail\nBeginn (Berlin): 
- 04.12.2027 15:00 CET\nEnde (Berlin): 04.12.2027 15:44\nAktuelle Veranstalt
+ 04.12.2027 15:00 CET\nEnde (Berlin): 04.12.2027 16:00\nAktuelle Veranstalt
  ungsinformationen und Zeitplan:\nhttps://www.formula1.com/en/racing/2027/q
  atar
 URL:https://www.formula1.com/en/racing/2027/qatar
@@ -4988,16 +4972,16 @@ LOCATION:Lusail
 END:VEVENT
 BEGIN:VEVENT
 UID:f1-2027-united-arab-emirates-sprint-qualifying@sportzentrale-2027
-DTSTAMP:20261210T160418Z
-LAST-MODIFIED:20261210T160418Z
-SEQUENCE:42
+DTSTAMP:20261212T045909Z
+LAST-MODIFIED:20261212T045909Z
+SEQUENCE:43
 DTSTART:20271210T133000Z
-DTEND:20271210T143000Z
+DTEND:20271210T141400Z
 SUMMARY:Sprint Qualifying - Abu Dhabi Grand Prix
 STATUS:CONFIRMED
 CATEGORIES:Motorsport,Formel 1
 DESCRIPTION:Wettbewerb: Formel 1\nAustragungsort: Yas Marina\nBeginn (Berli
- n): 10.12.2027 14:30 CET\nEnde (Berlin): 10.12.2027 15:30\nAktuelle Verans
+ n): 10.12.2027 14:30 CET\nEnde (Berlin): 10.12.2027 15:14\nAktuelle Verans
  taltungsinformationen und Zeitplan:\nhttps://www.formula1.com/en/racing/20
  27/united-arab-emirates
 URL:https://www.formula1.com/en/racing/2027/united-arab-emirates
@@ -5005,16 +4989,16 @@ LOCATION:Yas Marina
 END:VEVENT
 BEGIN:VEVENT
 UID:f1-2027-r24-sprint@sportzentrale-2027
-DTSTAMP:20261210T160418Z
-LAST-MODIFIED:20261210T160418Z
-SEQUENCE:43
+DTSTAMP:20261212T045909Z
+LAST-MODIFIED:20261212T045909Z
+SEQUENCE:44
 DTSTART:20271211T100000Z
-DTEND:20271211T104400Z
+DTEND:20271211T110000Z
 SUMMARY:Sprint - Abu Dhabi Grand Prix
 STATUS:CONFIRMED
 CATEGORIES:Motorsport,Formel 1
 DESCRIPTION:Wettbewerb: Formel 1\nAustragungsort: Yas Marina\nBeginn (Berli
- n): 11.12.2027 11:00 CET\nEnde (Berlin): 11.12.2027 11:44\nAktuelle Verans
+ n): 11.12.2027 11:00 CET\nEnde (Berlin): 11.12.2027 12:00\nAktuelle Verans
  taltungsinformationen und Zeitplan:\nhttps://www.formula1.com/en/racing/20
  27/united-arab-emirates
 URL:https://www.formula1.com/en/racing/2027/united-arab-emirates
