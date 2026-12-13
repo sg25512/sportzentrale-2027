@@ -6,38 +6,6 @@ METHOD:PUBLISH
 X-WR-CALNAME:Sportzentrale
 X-WR-TIMEZONE:Europe/Berlin
 BEGIN:VEVENT
-UID:box-fury-joshua@sportzentrale-2027
-DTSTAMP:20261210T124023Z
-LAST-MODIFIED:20261210T124023Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20261211
-SUMMARY:Fury vs Joshua
-STATUS:TENTATIVE
-CATEGORIES:Boxen,Matchroom Boxing
-DESCRIPTION:Wettbewerb: Matchroom Boxing\nAustragungsort: Principality Stad
- ium\, Cardiff\nUhrzeit noch offen – ganztägige Anzeige.\nAktuelle Veran
- staltungsinformationen und Zeitplan:\nhttps://www.matchroomboxing.com/even
- ts/
-URL:https://www.matchroomboxing.com/events/
-LOCATION:Principality Stadium\, Cardiff
-END:VEVENT
-BEGIN:VEVENT
-UID:nba-cup-26-final@sportzentrale-2027
-DTSTAMP:20261210T160418Z
-LAST-MODIFIED:20261210T160418Z
-SEQUENCE:1
-DTSTART;VALUE=DATE:20261211
-SUMMARY:NBA Cup · Finale
-STATUS:TENTATIVE
-CATEGORIES:Basketball,NBA Cup
-DESCRIPTION:Wettbewerb: NBA Cup\nAustragungsort: Hinkle Fieldhouse\, Indian
- apolis\nUhrzeit noch offen – ganztägige Anzeige.\nAktuelle Veranstaltun
- gsinformationen und Zeitplan:\nhttps://pr.nba.com/2026-27-nba-regular-seas
- on-schedule/
-URL:https://pr.nba.com/2026-27-nba-regular-season-schedule/
-LOCATION:Hinkle Fieldhouse\, Indianapolis
-END:VEVENT
-BEGIN:VEVENT
 UID:box-bivol-smith@sportzentrale-2027
 DTSTAMP:20261210T124023Z
 LAST-MODIFIED:20261210T124023Z
@@ -84,9 +52,9 @@ URL:https://www.tff.org/Default.aspx?pageId=29&macId=317911
 END:VEVENT
 BEGIN:VEVENT
 UID:wa-7181228@sportzentrale-2027
-DTSTAMP:20261212T045909Z
-LAST-MODIFIED:20261212T045909Z
-SEQUENCE:2
+DTSTAMP:20261213T054134Z
+LAST-MODIFIED:20261213T054134Z
+SEQUENCE:3
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:32nd SPAR European Cross Country Championships
@@ -95,17 +63,17 @@ CATEGORIES:Leichtathletik,
 DESCRIPTION:Wettbewerb: \nAustragungsort: Park of Friendship\, Beograd (SRB
  )\nVeröffentlichter Veranstaltungszeitraum.\nUhrzeit noch offen – ganzt
  ägige Anzeige.\nAktuelle Veranstaltungsinformationen und Zeitplan:\nhttps
- ://worldathletics.org/competition/calendar-results?startDate=2026-12-12&en
- dDate=2026-12-16
+ ://worldathletics.org/competition/calendar-results?startDate=2026-12-13&en
+ dDate=2026-12-17
 URL:https://worldathletics.org/competition/calendar-results?startDate=2026-
- 12-12&endDate=2026-12-16
+ 12-13&endDate=2026-12-17
 LOCATION:Park of Friendship\, Beograd (SRB)
 END:VEVENT
 BEGIN:VEVENT
 UID:ufc-335-main@sportzentrale-2027
-DTSTAMP:20261212T163635Z
-LAST-MODIFIED:20261212T163635Z
-SEQUENCE:64
+DTSTAMP:20261213T054134Z
+LAST-MODIFIED:20261213T054134Z
+SEQUENCE:66
 DTSTART:20261213T020000Z
 SUMMARY:Oliveira vs Lopes · Main Card
 STATUS:CONFIRMED
@@ -189,9 +157,9 @@ LOCATION:Municipal Adolfo Suárez\, Madrid
 END:VEVENT
 BEGIN:VEVENT
 UID:wa-7246635@sportzentrale-2027
-DTSTAMP:20261211T051350Z
-LAST-MODIFIED:20261211T051350Z
-SEQUENCE:1
+DTSTAMP:20261213T054134Z
+LAST-MODIFIED:20261213T054134Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Puerto Rican Cross Country Championships
@@ -200,10 +168,10 @@ CATEGORIES:Leichtathletik,
 DESCRIPTION:Wettbewerb: \nAustragungsort: Punta Salinas\, Toa Baja (PUR)\nV
  eröffentlichter Veranstaltungszeitraum.\nUhrzeit noch offen – ganztägi
  ge Anzeige.\nAktuelle Veranstaltungsinformationen und Zeitplan:\nhttps://w
- orldathletics.org/competition/calendar-results?startDate=2026-12-17&endDat
+ orldathletics.org/competition/calendar-results?startDate=2026-12-18&endDat
  e=2026-12-19
 URL:https://worldathletics.org/competition/calendar-results?startDate=2026-
- 12-17&endDate=2026-12-19
+ 12-18&endDate=2026-12-19
 LOCATION:Punta Salinas\, Toa Baja (PUR)
 END:VEVENT
 BEGIN:VEVENT
@@ -759,21 +727,21 @@ LOCATION:Estadio de Vallecas\, Madrid
 END:VEVENT
 BEGIN:VEVENT
 UID:ufc-336-main@sportzentrale-2027
-DTSTAMP:20261212T163635Z
-LAST-MODIFIED:20261212T163635Z
-SEQUENCE:64
-DTSTART:20270131T020000Z
+DTSTAMP:20261213T054134Z
+LAST-MODIFIED:20261213T054134Z
+SEQUENCE:66
+DTSTART:20270131T010000Z
 SUMMARY:Van vs Kape · Main Card
 STATUS:CONFIRMED
 CATEGORIES:MMA,UFC
 DESCRIPTION:Wettbewerb: UFC\nPhase / Spieltag: Main Card\nAustragungsort: S
  cotiabank Arena Toronto ON Canada\nKampfprogramm (Einzelkampfzeiten offen)
- :\nPrelims: 31.01. 01:00\nEarly Prelims: 30.01. 23:00\nJoshua Van – Mane
+ :\nPrelims: 31.01. 00:00\nEarly Prelims: 30.01. 22:00\nJoshua Van – Mane
  l Kape\nCarlos Prates – Michael Morales\nLance Gibson Jr. – Michael Jo
  hnson\nTanner Boser – José Montanha\nMarc-Andre Barriault – Tresean G
  ore\nGable Steveson – Terrance Chatman\nSerhiy Sidey – Louis Lee Scott
  \nCam Nelson – Sean Clancy Jr.\nJulien Leblanc – Vlasto Čepo\nBeginn 
- (Berlin): 31.01.2027 03:00 CET\nAktuelle Veranstaltungsinformationen und Z
+ (Berlin): 31.01.2027 02:00 CET\nAktuelle Veranstaltungsinformationen und Z
  eitplan:\nhttps://www.ufc.com/event/ufc-336
 URL:https://www.ufc.com/event/ufc-336
 LOCATION:Scotiabank Arena Toronto ON Canada
@@ -826,9 +794,9 @@ LOCATION:Trikala (GRE)
 END:VEVENT
 BEGIN:VEVENT
 UID:ufc-fight-night-february-06-2027-main@sportzentrale-2027
-DTSTAMP:20261212T163635Z
-LAST-MODIFIED:20261212T163635Z
-SEQUENCE:64
+DTSTAMP:20261213T054134Z
+LAST-MODIFIED:20261213T054134Z
+SEQUENCE:66
 DTSTART:20270207T010000Z
 SUMMARY:Salkilld vs Saint Denis · Main Card
 STATUS:CONFIRMED
@@ -836,10 +804,10 @@ CATEGORIES:MMA,UFC
 DESCRIPTION:Wettbewerb: UFC\nPhase / Spieltag: Main Card\nAustragungsort: A
  fterpay Arena Sydney Olympic Park NSW Australia\nKampfprogramm (Einzelkamp
  fzeiten offen):\nPrelims: 06.02. 23:00\nQuillan Salkilld – Benoît Saint
-  Denis\nBogdan Guskov – Robert Whittaker\nJonathan Micallef – Sam Patt
- erson\nMarwan Rahiki – JooSang Yoo\nKaan Ofli – Joanderson Brito\nBegi
- nn (Berlin): 07.02.2027 02:00 CET\nAktuelle Veranstaltungsinformationen un
- d Zeitplan:\nhttps://www.ufc.com/event/ufc-fight-night-february-06-2027
+  Denis\nBogdan Guskov – Robert Whittaker\nMarwan Rahiki – JooSang Yoo\
+ nKaan Ofli – Joanderson Brito\nBeginn (Berlin): 07.02.2027 02:00 CET\nAk
+ tuelle Veranstaltungsinformationen und Zeitplan:\nhttps://www.ufc.com/even
+ t/ufc-fight-night-february-06-2027
 URL:https://www.ufc.com/event/ufc-fight-night-february-06-2027
 LOCATION:Afterpay Arena Sydney Olympic Park NSW Australia
 END:VEVENT
@@ -961,23 +929,6 @@ URL:https://worldathletics.org/competition/calendar-results?startDate=2027-
 LOCATION:Uminonakamichi Seaside Park Cross Country Course\, Fukuoka (JPN)
 END:VEVENT
 BEGIN:VEVENT
-UID:ufc-337-main@sportzentrale-2027
-DTSTAMP:20261212T163635Z
-LAST-MODIFIED:20261212T163635Z
-SEQUENCE:64
-DTSTART:20270220T220000Z
-SUMMARY:TBD vs TBD · Main Card
-STATUS:CONFIRMED
-CATEGORIES:MMA,UFC
-DESCRIPTION:Wettbewerb: UFC\nPhase / Spieltag: Main Card\nAustragungsort: K
- ia Center Orlando \, FL United States\nKampfprogramm (Einzelkampfzeiten of
- fen):\nPrelims: 20.02. 21:00\nBeginn (Berlin): 20.02.2027 23:00 CET\nAktue
- lle Veranstaltungsinformationen und Zeitplan:\nhttps://www.ufc.com/event/u
- fc-337
-URL:https://www.ufc.com/event/ufc-337
-LOCATION:Kia Center Orlando \, FL United States
-END:VEVENT
-BEGIN:VEVENT
 UID:barca-liga-25@sportzentrale-2027
 DTSTAMP:20261210T115247Z
 LAST-MODIFIED:20261210T115247Z
@@ -1040,6 +991,23 @@ DESCRIPTION:Wettbewerb: Süper Lig\nPhase / Spieltag: 22\nLand: TR\nUhrzeit
   noch offen – ganztägige Anzeige.\nAktuelle Veranstaltungsinformationen
   und Zeitplan:\nhttps://www.tff.org/Default.aspx?pageId=29&macId=317979
 URL:https://www.tff.org/Default.aspx?pageId=29&macId=317979
+END:VEVENT
+BEGIN:VEVENT
+UID:ufc-337-main@sportzentrale-2027
+DTSTAMP:20261213T054134Z
+LAST-MODIFIED:20261213T054134Z
+SEQUENCE:66
+DTSTART:20270221T010000Z
+SUMMARY:TBD vs TBD · Main Card
+STATUS:CONFIRMED
+CATEGORIES:MMA,UFC
+DESCRIPTION:Wettbewerb: UFC\nPhase / Spieltag: Main Card\nAustragungsort: K
+ ia Center Orlando \, FL United States\nKampfprogramm (Einzelkampfzeiten of
+ fen):\nPrelims: 21.02. 00:00\nBeginn (Berlin): 21.02.2027 02:00 CET\nAktue
+ lle Veranstaltungsinformationen und Zeitplan:\nhttps://www.ufc.com/event/u
+ fc-337
+URL:https://www.ufc.com/event/ufc-337
+LOCATION:Kia Center Orlando \, FL United States
 END:VEVENT
 BEGIN:VEVENT
 UID:fiba27-ltu-tur@sportzentrale-2027
