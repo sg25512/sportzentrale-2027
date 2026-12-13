@@ -71,9 +71,9 @@ LOCATION:Park of Friendship\, Beograd (SRB)
 END:VEVENT
 BEGIN:VEVENT
 UID:ufc-335-main@sportzentrale-2027
-DTSTAMP:20261213T054134Z
-LAST-MODIFIED:20261213T054134Z
-SEQUENCE:66
+DTSTAMP:20261213T163614Z
+LAST-MODIFIED:20261213T163614Z
+SEQUENCE:68
 DTSTART:20261213T020000Z
 SUMMARY:Oliveira vs Lopes · Main Card
 STATUS:CONFIRMED
@@ -727,9 +727,9 @@ LOCATION:Estadio de Vallecas\, Madrid
 END:VEVENT
 BEGIN:VEVENT
 UID:ufc-336-main@sportzentrale-2027
-DTSTAMP:20261213T054134Z
-LAST-MODIFIED:20261213T054134Z
-SEQUENCE:66
+DTSTAMP:20261213T163614Z
+LAST-MODIFIED:20261213T163614Z
+SEQUENCE:68
 DTSTART:20270131T010000Z
 SUMMARY:Van vs Kape · Main Card
 STATUS:CONFIRMED
@@ -794,9 +794,9 @@ LOCATION:Trikala (GRE)
 END:VEVENT
 BEGIN:VEVENT
 UID:ufc-fight-night-february-06-2027-main@sportzentrale-2027
-DTSTAMP:20261213T054134Z
-LAST-MODIFIED:20261213T054134Z
-SEQUENCE:66
+DTSTAMP:20261213T163614Z
+LAST-MODIFIED:20261213T163614Z
+SEQUENCE:68
 DTSTART:20270207T010000Z
 SUMMARY:Salkilld vs Saint Denis · Main Card
 STATUS:CONFIRMED
@@ -804,10 +804,10 @@ CATEGORIES:MMA,UFC
 DESCRIPTION:Wettbewerb: UFC\nPhase / Spieltag: Main Card\nAustragungsort: A
  fterpay Arena Sydney Olympic Park NSW Australia\nKampfprogramm (Einzelkamp
  fzeiten offen):\nPrelims: 06.02. 23:00\nQuillan Salkilld – Benoît Saint
-  Denis\nBogdan Guskov – Robert Whittaker\nMarwan Rahiki – JooSang Yoo\
- nKaan Ofli – Joanderson Brito\nBeginn (Berlin): 07.02.2027 02:00 CET\nAk
- tuelle Veranstaltungsinformationen und Zeitplan:\nhttps://www.ufc.com/even
- t/ufc-fight-night-february-06-2027
+  Denis\nBogdan Guskov – Robert Whittaker\nJonathan Micallef – Sam Patt
+ erson\nMarwan Rahiki – JooSang Yoo\nKaan Ofli – Joanderson Brito\nBegi
+ nn (Berlin): 07.02.2027 02:00 CET\nAktuelle Veranstaltungsinformationen un
+ d Zeitplan:\nhttps://www.ufc.com/event/ufc-fight-night-february-06-2027
 URL:https://www.ufc.com/event/ufc-fight-night-february-06-2027
 LOCATION:Afterpay Arena Sydney Olympic Park NSW Australia
 END:VEVENT
@@ -994,9 +994,9 @@ URL:https://www.tff.org/Default.aspx?pageId=29&macId=317979
 END:VEVENT
 BEGIN:VEVENT
 UID:ufc-337-main@sportzentrale-2027
-DTSTAMP:20261213T054134Z
-LAST-MODIFIED:20261213T054134Z
-SEQUENCE:66
+DTSTAMP:20261213T163614Z
+LAST-MODIFIED:20261213T163614Z
+SEQUENCE:68
 DTSTART:20270221T010000Z
 SUMMARY:TBD vs TBD · Main Card
 STATUS:CONFIRMED
