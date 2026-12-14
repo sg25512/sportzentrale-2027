@@ -6,51 +6,6 @@ METHOD:PUBLISH
 X-WR-CALNAME:Sportzentrale
 X-WR-TIMEZONE:Europe/Berlin
 BEGIN:VEVENT
-UID:box-bivol-smith@sportzentrale-2027
-DTSTAMP:20261210T124023Z
-LAST-MODIFIED:20261210T124023Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20261212
-SUMMARY:Bivol vs Smith
-STATUS:TENTATIVE
-CATEGORIES:Boxen,Matchroom Boxing
-DESCRIPTION:Wettbewerb: Matchroom Boxing\nAustragungsort: UMMC Arena\, Jeka
- terinburg\nUhrzeit noch offen – ganztägige Anzeige.\nAktuelle Veranstal
- tungsinformationen und Zeitplan:\nhttps://www.matchroomboxing.com/events/
-URL:https://www.matchroomboxing.com/events/
-LOCATION:UMMC Arena\, Jekaterinburg
-END:VEVENT
-BEGIN:VEVENT
-UID:barca-liga-16@sportzentrale-2027
-DTSTAMP:20261210T115247Z
-LAST-MODIFIED:20261210T115247Z
-SEQUENCE:1
-DTSTART:20261212T173000Z
-SUMMARY:★ Málaga CF – FC Barcelona
-STATUS:CONFIRMED
-CATEGORIES:Fußball,LALIGA EA SPORTS
-DESCRIPTION:Wettbewerb: LALIGA EA SPORTS\nPhase / Spieltag: 16\nSaison: Sea
- son 2026/2027\nAustragungsort: La Rosaleda\, Málaga\nBeginn (Berlin): 12.
- 12.2026 18:30 CET\nAktuelle Veranstaltungsinformationen und Zeitplan:\nhtt
- ps://www.laliga.com/en-GB/clubs/fc-barcelona/next-matches
-URL:https://www.laliga.com/en-GB/clubs/fc-barcelona/next-matches
-LOCATION:La Rosaleda\, Málaga
-END:VEVENT
-BEGIN:VEVENT
-UID:tff-317911@sportzentrale-2027
-DTSTAMP:20261210T115045Z
-LAST-MODIFIED:20261210T115045Z
-SEQUENCE:0
-DTSTART:20261212T160000Z
-SUMMARY:★ EYÜPSPOR – GALATASARAY A.Ş.
-STATUS:CONFIRMED
-CATEGORIES:Fußball,Süper Lig
-DESCRIPTION:Wettbewerb: Süper Lig\nPhase / Spieltag: 15\nLand: TR\nBeginn 
- (Berlin): 12.12.2026 17:00 CET\nAktuelle Veranstaltungsinformationen und Z
- eitplan:\nhttps://www.tff.org/Default.aspx?pageId=29&macId=317911
-URL:https://www.tff.org/Default.aspx?pageId=29&macId=317911
-END:VEVENT
-BEGIN:VEVENT
 UID:wa-7181228@sportzentrale-2027
 DTSTAMP:20261213T054134Z
 LAST-MODIFIED:20261213T054134Z
@@ -71,24 +26,18 @@ LOCATION:Park of Friendship\, Beograd (SRB)
 END:VEVENT
 BEGIN:VEVENT
 UID:ufc-335-main@sportzentrale-2027
-DTSTAMP:20261213T163614Z
-LAST-MODIFIED:20261213T163614Z
-SEQUENCE:68
+DTSTAMP:20261214T052353Z
+LAST-MODIFIED:20261214T052353Z
+SEQUENCE:70
 DTSTART:20261213T020000Z
 SUMMARY:Oliveira vs Lopes · Main Card
 STATUS:CONFIRMED
 CATEGORIES:MMA,UFC
 DESCRIPTION:Wettbewerb: UFC\nPhase / Spieltag: Main Card\nAustragungsort: T
  -Mobile Arena Las Vegas \, NV United States\nKampfprogramm (Einzelkampfzei
- ten offen):\nPrelims: 13.12. 01:00\nEarly Prelims: 12.12. 23:00\nCharles O
- liveira – Diego Lopes\nAlex Pereira – Sergei Pavlovich\nBrandon Moreno
-  – Charles Johnson\nKing Green – Jared Gordon\nDamian Pinas – Chris 
- Ewert\nKyler Phillips – Ethyn Ewing\nChase Hooper – Chris Padilla\nChr
- is Gutierrez – Cody Haddon\nQuentin Pasley – Junior Tafa\nJacqueline C
- avalcanti – Michelle Montague\nMalcolm Wellmaker – John Yannis\nAngela
-  Hill – Shanelle Dyer\nRoque Conceição – Nilson Rojas\nBeginn (Berli
- n): 13.12.2026 03:00 CET\nAktuelle Veranstaltungsinformationen und Zeitpla
- n:\nhttps://www.ufc.com/event/ufc-335
+ ten offen):\nPrelims: 13.12. 01:00\nBeginn (Berlin): 13.12.2026 03:00 CET\
+ nAktuelle Veranstaltungsinformationen und Zeitplan:\nhttps://www.ufc.com/e
+ vent/ufc-335
 URL:https://www.ufc.com/event/ufc-335
 LOCATION:T-Mobile Arena Las Vegas \, NV United States
 END:VEVENT
@@ -157,22 +106,22 @@ LOCATION:Municipal Adolfo Suárez\, Madrid
 END:VEVENT
 BEGIN:VEVENT
 UID:wa-7246635@sportzentrale-2027
-DTSTAMP:20261213T054134Z
-LAST-MODIFIED:20261213T054134Z
-SEQUENCE:2
+DTSTAMP:20261214T052353Z
+LAST-MODIFIED:20261214T052353Z
+SEQUENCE:3
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Puerto Rican Cross Country Championships
 STATUS:TENTATIVE
 CATEGORIES:Leichtathletik,
-DESCRIPTION:Wettbewerb: \nAustragungsort: Punta Salinas\, Toa Baja (PUR)\nV
- eröffentlichter Veranstaltungszeitraum.\nUhrzeit noch offen – ganztägi
- ge Anzeige.\nAktuelle Veranstaltungsinformationen und Zeitplan:\nhttps://w
- orldathletics.org/competition/calendar-results?startDate=2026-12-18&endDat
- e=2026-12-19
+DESCRIPTION:Wettbewerb: \nAustragungsort: UPR Rio Piedras\, San Juan (PUR)\
+ nVeröffentlichter Veranstaltungszeitraum.\nUhrzeit noch offen – ganztä
+ gige Anzeige.\nAktuelle Veranstaltungsinformationen und Zeitplan:\nhttps:/
+ /worldathletics.org/competition/calendar-results?startDate=2026-12-19&endD
+ ate=2026-12-20
 URL:https://worldathletics.org/competition/calendar-results?startDate=2026-
- 12-18&endDate=2026-12-19
-LOCATION:Punta Salinas\, Toa Baja (PUR)
+ 12-19&endDate=2026-12-20
+LOCATION:UPR Rio Piedras\, San Juan (PUR)
 END:VEVENT
 BEGIN:VEVENT
 UID:tff-317925@sportzentrale-2027
@@ -727,9 +676,9 @@ LOCATION:Estadio de Vallecas\, Madrid
 END:VEVENT
 BEGIN:VEVENT
 UID:ufc-336-main@sportzentrale-2027
-DTSTAMP:20261213T163614Z
-LAST-MODIFIED:20261213T163614Z
-SEQUENCE:68
+DTSTAMP:20261214T052353Z
+LAST-MODIFIED:20261214T052353Z
+SEQUENCE:70
 DTSTART:20270131T010000Z
 SUMMARY:Van vs Kape · Main Card
 STATUS:CONFIRMED
@@ -794,9 +743,9 @@ LOCATION:Trikala (GRE)
 END:VEVENT
 BEGIN:VEVENT
 UID:ufc-fight-night-february-06-2027-main@sportzentrale-2027
-DTSTAMP:20261213T163614Z
-LAST-MODIFIED:20261213T163614Z
-SEQUENCE:68
+DTSTAMP:20261214T052353Z
+LAST-MODIFIED:20261214T052353Z
+SEQUENCE:70
 DTSTART:20270207T010000Z
 SUMMARY:Salkilld vs Saint Denis · Main Card
 STATUS:CONFIRMED
@@ -994,18 +943,19 @@ URL:https://www.tff.org/Default.aspx?pageId=29&macId=317979
 END:VEVENT
 BEGIN:VEVENT
 UID:ufc-337-main@sportzentrale-2027
-DTSTAMP:20261213T163614Z
-LAST-MODIFIED:20261213T163614Z
-SEQUENCE:68
+DTSTAMP:20261214T052353Z
+LAST-MODIFIED:20261214T052353Z
+SEQUENCE:70
 DTSTART:20270221T010000Z
-SUMMARY:TBD vs TBD · Main Card
+SUMMARY:Strickland vs Imavov · Main Card
 STATUS:CONFIRMED
 CATEGORIES:MMA,UFC
 DESCRIPTION:Wettbewerb: UFC\nPhase / Spieltag: Main Card\nAustragungsort: K
  ia Center Orlando \, FL United States\nKampfprogramm (Einzelkampfzeiten of
- fen):\nPrelims: 21.02. 00:00\nBeginn (Berlin): 21.02.2027 02:00 CET\nAktue
- lle Veranstaltungsinformationen und Zeitplan:\nhttps://www.ufc.com/event/u
- fc-337
+ fen):\nPrelims: 21.02. 00:00\nSean Strickland – Nassourdine Imavov\nJorg
+ e Masvidal – Mike Perry\nBeginn (Berlin): 21.02.2027 02:00 CET\nAktuelle
+  Veranstaltungsinformationen und Zeitplan:\nhttps://www.ufc.com/event/ufc-
+ 337
 URL:https://www.ufc.com/event/ufc-337
 LOCATION:Kia Center Orlando \, FL United States
 END:VEVENT
@@ -2542,9 +2492,9 @@ LOCATION:Montréal
 END:VEVENT
 BEGIN:VEVENT
 UID:wa-7220875@sportzentrale-2027
-DTSTAMP:20261210T115045Z
-LAST-MODIFIED:20261210T115045Z
-SEQUENCE:0
+DTSTAMP:20261214T052353Z
+LAST-MODIFIED:20261214T052353Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270522
 DTEND;VALUE=DATE:20270523
 SUMMARY:Wanda Diamond League Xiamen
@@ -2554,9 +2504,9 @@ DESCRIPTION:Wettbewerb: Wanda Diamond League Meeting\nAustragungsort: Egret
   Stadium\, Xiamen (CHN)\nVeröffentlichter Veranstaltungszeitraum.\nUhrzei
  t noch offen – ganztägige Anzeige.\nAktuelle Veranstaltungsinformatione
  n und Zeitplan:\nhttps://worldathletics.org/competition/calendar-results?s
- tartDate=2027-05-17&endDate=2027-05-31
+ tartDate=2027-05-17&endDate=2027-05-24
 URL:https://worldathletics.org/competition/calendar-results?startDate=2027-
- 05-17&endDate=2027-05-31
+ 05-17&endDate=2027-05-24
 LOCATION:Egret Stadium\, Xiamen (CHN)
 END:VEVENT
 BEGIN:VEVENT
@@ -2660,9 +2610,9 @@ LOCATION:Montréal
 END:VEVENT
 BEGIN:VEVENT
 UID:wa-7220877@sportzentrale-2027
-DTSTAMP:20261210T115045Z
-LAST-MODIFIED:20261210T115045Z
-SEQUENCE:0
+DTSTAMP:20261214T052353Z
+LAST-MODIFIED:20261214T052353Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270527
 DTEND;VALUE=DATE:20270528
 SUMMARY:Golden Gala
@@ -2672,9 +2622,9 @@ DESCRIPTION:Wettbewerb: Wanda Diamond League Meeting\nAustragungsort: Stadi
  o Olimpico\, Roma (ITA)\nVeröffentlichter Veranstaltungszeitraum.\nUhrzei
  t noch offen – ganztägige Anzeige.\nAktuelle Veranstaltungsinformatione
  n und Zeitplan:\nhttps://worldathletics.org/competition/calendar-results?s
- tartDate=2027-05-17&endDate=2027-05-31
+ tartDate=2027-05-25&endDate=2027-05-31
 URL:https://worldathletics.org/competition/calendar-results?startDate=2027-
- 05-17&endDate=2027-05-31
+ 05-25&endDate=2027-05-31
 LOCATION:Stadio Olimpico\, Roma (ITA)
 END:VEVENT
 BEGIN:VEVENT
@@ -2797,9 +2747,9 @@ LOCATION:Bernabéu\, Madrid
 END:VEVENT
 BEGIN:VEVENT
 UID:wa-7220876@sportzentrale-2027
-DTSTAMP:20261210T115045Z
-LAST-MODIFIED:20261210T115045Z
-SEQUENCE:0
+DTSTAMP:20261214T052353Z
+LAST-MODIFIED:20261214T052353Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270530
 DTEND;VALUE=DATE:20270531
 SUMMARY:Meeting International Mohammed VI d'Athletisme de Rabat
@@ -2809,9 +2759,9 @@ DESCRIPTION:Wettbewerb: Wanda Diamond League Meeting\nAustragungsort: Compl
  exe Sportif Prince Moulay Abdellah\, Rabat (MAR)\nVeröffentlichter Verans
  taltungszeitraum.\nUhrzeit noch offen – ganztägige Anzeige.\nAktuelle V
  eranstaltungsinformationen und Zeitplan:\nhttps://worldathletics.org/compe
- tition/calendar-results?startDate=2027-05-17&endDate=2027-05-31
+ tition/calendar-results?startDate=2027-05-25&endDate=2027-05-31
 URL:https://worldathletics.org/competition/calendar-results?startDate=2027-
- 05-17&endDate=2027-05-31
+ 05-25&endDate=2027-05-31
 LOCATION:Complexe Sportif Prince Moulay Abdellah\, Rabat (MAR)
 END:VEVENT
 BEGIN:VEVENT
