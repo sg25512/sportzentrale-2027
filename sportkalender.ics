@@ -25,39 +25,6 @@ URL:https://worldathletics.org/competition/calendar-results?startDate=2026-
 LOCATION:Park of Friendship\, Beograd (SRB)
 END:VEVENT
 BEGIN:VEVENT
-UID:ufc-335-main@sportzentrale-2027
-DTSTAMP:20261214T170927Z
-LAST-MODIFIED:20261214T170927Z
-SEQUENCE:72
-DTSTART:20261213T020000Z
-SUMMARY:Oliveira vs Lopes · Main Card
-STATUS:CONFIRMED
-CATEGORIES:MMA,UFC
-DESCRIPTION:Wettbewerb: UFC\nPhase / Spieltag: Main Card\nAustragungsort: T
- -Mobile Arena Las Vegas \, NV United States\nKampfprogramm (Einzelkampfzei
- ten offen):\nPrelims: 13.12. 01:00\nBeginn (Berlin): 13.12.2026 03:00 CET\
- nAktuelle Veranstaltungsinformationen und Zeitplan:\nhttps://www.ufc.com/e
- vent/ufc-335
-URL:https://www.ufc.com/event/ufc-335
-LOCATION:T-Mobile Arena Las Vegas \, NV United States
-END:VEVENT
-BEGIN:VEVENT
-UID:real-liga-16@sportzentrale-2027
-DTSTAMP:20261210T115247Z
-LAST-MODIFIED:20261210T115247Z
-SEQUENCE:1
-DTSTART:20261213T200000Z
-SUMMARY:★ Real Madrid – CA Osasuna
-STATUS:CONFIRMED
-CATEGORIES:Fußball,LALIGA EA SPORTS
-DESCRIPTION:Wettbewerb: LALIGA EA SPORTS\nPhase / Spieltag: 16\nSaison: Sea
- son 2026/2027\nAustragungsort: Bernabéu\, Madrid\nBeginn (Berlin): 13.12.
- 2026 21:00 CET\nAktuelle Veranstaltungsinformationen und Zeitplan:\nhttps:
- //www.laliga.com/en-GB/clubs/real-madrid/next-matches
-URL:https://www.laliga.com/en-GB/clubs/real-madrid/next-matches
-LOCATION:Bernabéu\, Madrid
-END:VEVENT
-BEGIN:VEVENT
 UID:juve-2627-seriea-15@sportzentrale-2027
 DTSTAMP:20261210T160047Z
 LAST-MODIFIED:20261210T160047Z
@@ -294,6 +261,22 @@ DESCRIPTION:Wettbewerb: Serie A\nPhase / Spieltag: 17\nBeginn (Berlin): 03.
  i-dalla-giornata-tredici-alla-diciannove
 URL:https://www.juventus.com/it/news/articoli/serie-a-2026-27-anticipi-e-po
  sticipi-dalla-giornata-tredici-alla-diciannove
+END:VEVENT
+BEGIN:VEVENT
+UID:juve-2027-Juventus-Torino-Juventus-Spielplan@sportzentrale-2027
+DTSTAMP:20261215T051447Z
+LAST-MODIFIED:20261215T051447Z
+SEQUENCE:0
+DTSTART:20270106T113000Z
+SUMMARY:★ Juventus – Torino
+STATUS:CONFIRMED
+CATEGORIES:Fußball,Juventus-Spielplan
+DESCRIPTION:Wettbewerb: Juventus-Spielplan\nAustragungsort: Allianz Stadium
+ \nBeginn (Berlin): 06.01.2027 12:30 CET\nAktuelle Veranstaltungsinformatio
+ nen und Zeitplan:\nhttps://www.juventus.com/en/teams/first-team-men/fixtur
+ es-results/
+URL:https://www.juventus.com/en/teams/first-team-men/fixtures-results/
+LOCATION:Allianz Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:juve-2627-seriea-18@sportzentrale-2027
@@ -676,9 +659,9 @@ LOCATION:Estadio de Vallecas\, Madrid
 END:VEVENT
 BEGIN:VEVENT
 UID:ufc-336-main@sportzentrale-2027
-DTSTAMP:20261214T170927Z
-LAST-MODIFIED:20261214T170927Z
-SEQUENCE:72
+DTSTAMP:20261215T051447Z
+LAST-MODIFIED:20261215T051447Z
+SEQUENCE:74
 DTSTART:20270131T010000Z
 SUMMARY:Van vs Kape · Main Card
 STATUS:CONFIRMED
@@ -687,11 +670,11 @@ DESCRIPTION:Wettbewerb: UFC\nPhase / Spieltag: Main Card\nAustragungsort: S
  cotiabank Arena Toronto ON Canada\nKampfprogramm (Einzelkampfzeiten offen)
  :\nPrelims: 31.01. 00:00\nEarly Prelims: 30.01. 22:00\nJoshua Van – Mane
  l Kape\nCarlos Prates – Michael Morales\nLance Gibson Jr. – Michael Jo
- hnson\nTanner Boser – José Montanha\nGable Steveson – Terrance Chatma
- n\nSerhiy Sidey – Louis Lee Scott\nCam Nelson – Sean Clancy Jr.\nJulie
- n Leblanc – Vlasto Čepo\nBeginn (Berlin): 31.01.2027 02:00 CET\nAktuell
- e Veranstaltungsinformationen und Zeitplan:\nhttps://www.ufc.com/event/ufc
- -336
+ hnson\nTanner Boser – José Montanha\nMarc-Andre Barriault – Tresean G
+ ore\nGable Steveson – Terrance Chatman\nSerhiy Sidey – Louis Lee Scott
+ \nCam Nelson – Sean Clancy Jr.\nJulien Leblanc – Vlasto Čepo\nBeginn 
+ (Berlin): 31.01.2027 02:00 CET\nAktuelle Veranstaltungsinformationen und Z
+ eitplan:\nhttps://www.ufc.com/event/ufc-336
 URL:https://www.ufc.com/event/ufc-336
 LOCATION:Scotiabank Arena Toronto ON Canada
 END:VEVENT
@@ -743,9 +726,9 @@ LOCATION:Trikala (GRE)
 END:VEVENT
 BEGIN:VEVENT
 UID:ufc-fight-night-february-06-2027-main@sportzentrale-2027
-DTSTAMP:20261214T170927Z
-LAST-MODIFIED:20261214T170927Z
-SEQUENCE:72
+DTSTAMP:20261215T051447Z
+LAST-MODIFIED:20261215T051447Z
+SEQUENCE:74
 DTSTART:20270207T010000Z
 SUMMARY:Salkilld vs Saint Denis · Main Card
 STATUS:CONFIRMED
@@ -943,9 +926,9 @@ URL:https://www.tff.org/Default.aspx?pageId=29&macId=317979
 END:VEVENT
 BEGIN:VEVENT
 UID:ufc-337-main@sportzentrale-2027
-DTSTAMP:20261214T170927Z
-LAST-MODIFIED:20261214T170927Z
-SEQUENCE:72
+DTSTAMP:20261215T051447Z
+LAST-MODIFIED:20261215T051447Z
+SEQUENCE:74
 DTSTART:20270221T010000Z
 SUMMARY:Strickland vs Imavov · Main Card
 STATUS:CONFIRMED
