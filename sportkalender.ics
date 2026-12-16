@@ -279,38 +279,36 @@ URL:https://worldathletics.org/competition/calendar-results?startDate=2027-
 LOCATION:TBC (CHN)
 END:VEVENT
 BEGIN:VEVENT
-UID:barca-liga-19@sportzentrale-2027
-DTSTAMP:20261210T115247Z
-LAST-MODIFIED:20261210T115247Z
-SEQUENCE:1
-DTSTART;VALUE=DATE:20270110
-SUMMARY:★ CA Osasuna – FC Barcelona
-STATUS:TENTATIVE
-CATEGORIES:Fußball,LALIGA EA SPORTS
-DESCRIPTION:Wettbewerb: LALIGA EA SPORTS\nPhase / Spieltag: 19\nSaison: Sea
- son 2026/2027\nAustragungsort: Estadio El Sadar\, Pamplona\nOffizieller Sp
- ieltagsrahmen\, Anstoß offen.\nUhrzeit noch offen – ganztägige Anzeige
- .\nAktuelle Veranstaltungsinformationen und Zeitplan:\nhttps://www.laliga.
- com/en-GB/clubs/fc-barcelona/next-matches
-URL:https://www.laliga.com/en-GB/clubs/fc-barcelona/next-matches
-LOCATION:Estadio El Sadar\, Pamplona
-END:VEVENT
-BEGIN:VEVENT
 UID:real-liga-19@sportzentrale-2027
-DTSTAMP:20261210T115247Z
-LAST-MODIFIED:20261210T115247Z
-SEQUENCE:1
-DTSTART;VALUE=DATE:20270110
+DTSTAMP:20261216T161051Z
+LAST-MODIFIED:20261216T161051Z
+SEQUENCE:2
+DTSTART:20270109T200000Z
 SUMMARY:★ Real Madrid – Levante UD
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 CATEGORIES:Fußball,LALIGA EA SPORTS
 DESCRIPTION:Wettbewerb: LALIGA EA SPORTS\nPhase / Spieltag: 19\nSaison: Sea
- son 2026/2027\nAustragungsort: Bernabéu\, Madrid\nOffizieller Spieltagsra
- hmen\, Anstoß offen.\nUhrzeit noch offen – ganztägige Anzeige.\nAktuel
- le Veranstaltungsinformationen und Zeitplan:\nhttps://www.laliga.com/en-GB
- /clubs/real-madrid/next-matches
+ son 2026/2027\nAustragungsort: Bernabéu\, Madrid\nBeginn (Berlin): 09.01.
+ 2027 21:00 CET\nAktuelle Veranstaltungsinformationen und Zeitplan:\nhttps:
+ //www.laliga.com/en-GB/clubs/real-madrid/next-matches
 URL:https://www.laliga.com/en-GB/clubs/real-madrid/next-matches
 LOCATION:Bernabéu\, Madrid
+END:VEVENT
+BEGIN:VEVENT
+UID:barca-liga-19@sportzentrale-2027
+DTSTAMP:20261216T161051Z
+LAST-MODIFIED:20261216T161051Z
+SEQUENCE:2
+DTSTART:20270110T200000Z
+SUMMARY:★ CA Osasuna – FC Barcelona
+STATUS:CONFIRMED
+CATEGORIES:Fußball,LALIGA EA SPORTS
+DESCRIPTION:Wettbewerb: LALIGA EA SPORTS\nPhase / Spieltag: 19\nSaison: Sea
+ son 2026/2027\nAustragungsort: Estadio El Sadar\, Pamplona\nBeginn (Berlin
+ ): 10.01.2027 21:00 CET\nAktuelle Veranstaltungsinformationen und Zeitplan
+ :\nhttps://www.laliga.com/en-GB/clubs/fc-barcelona/next-matches
+URL:https://www.laliga.com/en-GB/clubs/fc-barcelona/next-matches
+LOCATION:Estadio El Sadar\, Pamplona
 END:VEVENT
 BEGIN:VEVENT
 UID:juve-2627-seriea-19@sportzentrale-2027
@@ -625,9 +623,9 @@ LOCATION:Estadio de Vallecas\, Madrid
 END:VEVENT
 BEGIN:VEVENT
 UID:ufc-336-main@sportzentrale-2027
-DTSTAMP:20261216T041556Z
-LAST-MODIFIED:20261216T041556Z
-SEQUENCE:78
+DTSTAMP:20261216T161051Z
+LAST-MODIFIED:20261216T161051Z
+SEQUENCE:80
 DTSTART:20270131T010000Z
 SUMMARY:Van vs Kape · Main Card
 STATUS:CONFIRMED
@@ -692,9 +690,9 @@ LOCATION:Trikala (GRE)
 END:VEVENT
 BEGIN:VEVENT
 UID:ufc-fight-night-february-06-2027-main@sportzentrale-2027
-DTSTAMP:20261216T041556Z
-LAST-MODIFIED:20261216T041556Z
-SEQUENCE:78
+DTSTAMP:20261216T161051Z
+LAST-MODIFIED:20261216T161051Z
+SEQUENCE:80
 DTSTART:20270207T010000Z
 SUMMARY:Salkilld vs Saint Denis · Main Card
 STATUS:CONFIRMED
@@ -892,9 +890,9 @@ URL:https://www.tff.org/Default.aspx?pageId=29&macId=317979
 END:VEVENT
 BEGIN:VEVENT
 UID:ufc-337-main@sportzentrale-2027
-DTSTAMP:20261216T041556Z
-LAST-MODIFIED:20261216T041556Z
-SEQUENCE:78
+DTSTAMP:20261216T161051Z
+LAST-MODIFIED:20261216T161051Z
+SEQUENCE:80
 DTSTART:20270221T010000Z
 SUMMARY:Strickland vs Imavov · Main Card
 STATUS:CONFIRMED
