@@ -6,40 +6,6 @@ METHOD:PUBLISH
 X-WR-CALNAME:Sportzentrale
 X-WR-TIMEZONE:Europe/Berlin
 BEGIN:VEVENT
-UID:wa-7181228@sportzentrale-2027
-DTSTAMP:20261213T054134Z
-LAST-MODIFIED:20261213T054134Z
-SEQUENCE:3
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
-SUMMARY:32nd SPAR European Cross Country Championships
-STATUS:TENTATIVE
-CATEGORIES:Leichtathletik,
-DESCRIPTION:Wettbewerb: \nAustragungsort: Park of Friendship\, Beograd (SRB
- )\nVeröffentlichter Veranstaltungszeitraum.\nUhrzeit noch offen – ganzt
- ägige Anzeige.\nAktuelle Veranstaltungsinformationen und Zeitplan:\nhttps
- ://worldathletics.org/competition/calendar-results?startDate=2026-12-13&en
- dDate=2026-12-17
-URL:https://worldathletics.org/competition/calendar-results?startDate=2026-
- 12-13&endDate=2026-12-17
-LOCATION:Park of Friendship\, Beograd (SRB)
-END:VEVENT
-BEGIN:VEVENT
-UID:juve-2627-seriea-15@sportzentrale-2027
-DTSTAMP:20261210T160047Z
-LAST-MODIFIED:20261210T160047Z
-SEQUENCE:18
-DTSTART:20261214T194500Z
-SUMMARY:★ Juventus – Monza
-STATUS:CONFIRMED
-CATEGORIES:Fußball,Serie A
-DESCRIPTION:Wettbewerb: Serie A\nAustragungsort: Allianz Stadium\nBeginn (B
- erlin): 14.12.2026 20:45 CET\nAktuelle Veranstaltungsinformationen und Zei
- tplan:\nhttps://www.juventus.com/en/teams/first-team-men/fixtures-results/
-URL:https://www.juventus.com/en/teams/first-team-men/fixtures-results/
-LOCATION:Allianz Stadium
-END:VEVENT
-BEGIN:VEVENT
 UID:barca-copa-r32@sportzentrale-2027
 DTSTAMP:20261210T115247Z
 LAST-MODIFIED:20261210T115247Z
@@ -659,9 +625,9 @@ LOCATION:Estadio de Vallecas\, Madrid
 END:VEVENT
 BEGIN:VEVENT
 UID:ufc-336-main@sportzentrale-2027
-DTSTAMP:20261215T170056Z
-LAST-MODIFIED:20261215T170056Z
-SEQUENCE:76
+DTSTAMP:20261216T041556Z
+LAST-MODIFIED:20261216T041556Z
+SEQUENCE:78
 DTSTART:20270131T010000Z
 SUMMARY:Van vs Kape · Main Card
 STATUS:CONFIRMED
@@ -669,9 +635,9 @@ CATEGORIES:MMA,UFC
 DESCRIPTION:Wettbewerb: UFC\nPhase / Spieltag: Main Card\nAustragungsort: S
  cotiabank Arena Toronto ON Canada\nKampfprogramm (Einzelkampfzeiten offen)
  :\nPrelims: 31.01. 00:00\nEarly Prelims: 30.01. 22:00\nJoshua Van – Mane
- l Kape\nCarlos Prates – Michael Morales\nLance Gibson Jr. – Michael Jo
- hnson\nTanner Boser – José Montanha\nMarc-Andre Barriault – Tresean G
- ore\nGable Steveson – Terrance Chatman\nSerhiy Sidey – Louis Lee Scott
+ l Kape\nCarlos Prates – Michael Morales\nGable Steveson – Terrance Cha
+ tman\nLance Gibson Jr. – Michael Johnson\nMarc-Andre Barriault – Trese
+ an Gore\nSerhiy Sidey – Louis Lee Scott\nTanner Boser – José Montanha
  \nCam Nelson – Sean Clancy Jr.\nJulien Leblanc – Vlasto Čepo\nBeginn 
  (Berlin): 31.01.2027 02:00 CET\nAktuelle Veranstaltungsinformationen und Z
  eitplan:\nhttps://www.ufc.com/event/ufc-336
@@ -726,9 +692,9 @@ LOCATION:Trikala (GRE)
 END:VEVENT
 BEGIN:VEVENT
 UID:ufc-fight-night-february-06-2027-main@sportzentrale-2027
-DTSTAMP:20261215T170056Z
-LAST-MODIFIED:20261215T170056Z
-SEQUENCE:76
+DTSTAMP:20261216T041556Z
+LAST-MODIFIED:20261216T041556Z
+SEQUENCE:78
 DTSTART:20270207T010000Z
 SUMMARY:Salkilld vs Saint Denis · Main Card
 STATUS:CONFIRMED
@@ -926,9 +892,9 @@ URL:https://www.tff.org/Default.aspx?pageId=29&macId=317979
 END:VEVENT
 BEGIN:VEVENT
 UID:ufc-337-main@sportzentrale-2027
-DTSTAMP:20261215T170056Z
-LAST-MODIFIED:20261215T170056Z
-SEQUENCE:76
+DTSTAMP:20261216T041556Z
+LAST-MODIFIED:20261216T041556Z
+SEQUENCE:78
 DTSTART:20270221T010000Z
 SUMMARY:Strickland vs Imavov · Main Card
 STATUS:CONFIRMED
@@ -936,9 +902,9 @@ CATEGORIES:MMA,UFC
 DESCRIPTION:Wettbewerb: UFC\nPhase / Spieltag: Main Card\nAustragungsort: K
  ia Center Orlando \, FL United States\nKampfprogramm (Einzelkampfzeiten of
  fen):\nPrelims: 21.02. 00:00\nSean Strickland – Nassourdine Imavov\nJorg
- e Masvidal – Mike Perry\nBeginn (Berlin): 21.02.2027 02:00 CET\nAktuelle
-  Veranstaltungsinformationen und Zeitplan:\nhttps://www.ufc.com/event/ufc-
- 337
+ e Masvidal – Mike Perry\nCharles Jourdain – Rob Font\nBeginn (Berlin):
+  21.02.2027 02:00 CET\nAktuelle Veranstaltungsinformationen und Zeitplan:\
+ nhttps://www.ufc.com/event/ufc-337
 URL:https://www.ufc.com/event/ufc-337
 LOCATION:Kia Center Orlando \, FL United States
 END:VEVENT
@@ -3715,11 +3681,11 @@ LOCATION:Monza
 END:VEVENT
 BEGIN:VEVENT
 UID:indy-2027-Laguna-Seca@sportzentrale-2027
-DTSTAMP:20261210T160418Z
-LAST-MODIFIED:20261210T160418Z
-SEQUENCE:1
+DTSTAMP:20261216T041556Z
+LAST-MODIFIED:20261216T041556Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20270905
-SUMMARY:WeatherTech Raceway Laguna Seca
+SUMMARY:INDYCAR Grand Prix of Monterey
 STATUS:TENTATIVE
 CATEGORIES:Motorsport,IndyCar
 DESCRIPTION:Wettbewerb: IndyCar\nAustragungsort: WeatherTech Raceway Laguna
