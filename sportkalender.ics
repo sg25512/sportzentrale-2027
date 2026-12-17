@@ -6,22 +6,6 @@ METHOD:PUBLISH
 X-WR-CALNAME:Sportzentrale
 X-WR-TIMEZONE:Europe/Berlin
 BEGIN:VEVENT
-UID:barca-copa-r32@sportzentrale-2027
-DTSTAMP:20261210T115247Z
-LAST-MODIFIED:20261210T115247Z
-SEQUENCE:1
-DTSTART:20261215T200000Z
-SUMMARY:★ Real Zaragoza – FC Barcelona
-STATUS:CONFIRMED
-CATEGORIES:Fußball,Copa del Rey
-DESCRIPTION:Wettbewerb: Copa del Rey\nPhase / Spieltag: 5\nSaison: Season 2
- 026/2027\nAustragungsort: Ibercaja Estadio\, Zaragoza\nBeginn (Berlin): 15
- .12.2026 21:00 CET\nAktuelle Veranstaltungsinformationen und Zeitplan:\nht
- tps://www.laliga.com/en-GB/clubs/fc-barcelona/next-matches
-URL:https://www.laliga.com/en-GB/clubs/fc-barcelona/next-matches
-LOCATION:Ibercaja Estadio\, Zaragoza
-END:VEVENT
-BEGIN:VEVENT
 UID:real-copa-r32@sportzentrale-2027
 DTSTAMP:20261210T160047Z
 LAST-MODIFIED:20261210T160047Z
@@ -623,9 +607,9 @@ LOCATION:Estadio de Vallecas\, Madrid
 END:VEVENT
 BEGIN:VEVENT
 UID:ufc-336-main@sportzentrale-2027
-DTSTAMP:20261216T161051Z
-LAST-MODIFIED:20261216T161051Z
-SEQUENCE:80
+DTSTAMP:20261217T041650Z
+LAST-MODIFIED:20261217T041650Z
+SEQUENCE:82
 DTSTART:20270131T010000Z
 SUMMARY:Van vs Kape · Main Card
 STATUS:CONFIRMED
@@ -690,9 +674,9 @@ LOCATION:Trikala (GRE)
 END:VEVENT
 BEGIN:VEVENT
 UID:ufc-fight-night-february-06-2027-main@sportzentrale-2027
-DTSTAMP:20261216T161051Z
-LAST-MODIFIED:20261216T161051Z
-SEQUENCE:80
+DTSTAMP:20261217T041650Z
+LAST-MODIFIED:20261217T041650Z
+SEQUENCE:82
 DTSTART:20270207T010000Z
 SUMMARY:Salkilld vs Saint Denis · Main Card
 STATUS:CONFIRMED
@@ -700,10 +684,12 @@ CATEGORIES:MMA,UFC
 DESCRIPTION:Wettbewerb: UFC\nPhase / Spieltag: Main Card\nAustragungsort: A
  fterpay Arena Sydney Olympic Park NSW Australia\nKampfprogramm (Einzelkamp
  fzeiten offen):\nPrelims: 06.02. 23:00\nQuillan Salkilld – Benoît Saint
-  Denis\nBogdan Guskov – Robert Whittaker\nJonathan Micallef – Sam Patt
- erson\nMarwan Rahiki – JooSang Yoo\nKaan Ofli – Joanderson Brito\nBegi
- nn (Berlin): 07.02.2027 02:00 CET\nAktuelle Veranstaltungsinformationen un
- d Zeitplan:\nhttps://www.ufc.com/event/ufc-fight-night-february-06-2027
+  Denis\nBogdan Guskov – Robert Whittaker\nModestas Bukauskas – Jimmy C
+ rute\nNina Milošević – Josiane Nunes\nBen Johnston – Preston La Gran
+ ge\nJonathan Micallef – Sam Patterson\nMarwan Rahiki – JooSang Yoo\nKa
+ an Ofli – Joanderson Brito\nBeginn (Berlin): 07.02.2027 02:00 CET\nAktue
+ lle Veranstaltungsinformationen und Zeitplan:\nhttps://www.ufc.com/event/u
+ fc-fight-night-february-06-2027
 URL:https://www.ufc.com/event/ufc-fight-night-february-06-2027
 LOCATION:Afterpay Arena Sydney Olympic Park NSW Australia
 END:VEVENT
@@ -890,19 +876,23 @@ URL:https://www.tff.org/Default.aspx?pageId=29&macId=317979
 END:VEVENT
 BEGIN:VEVENT
 UID:ufc-337-main@sportzentrale-2027
-DTSTAMP:20261216T161051Z
-LAST-MODIFIED:20261216T161051Z
-SEQUENCE:80
+DTSTAMP:20261217T041650Z
+LAST-MODIFIED:20261217T041650Z
+SEQUENCE:82
 DTSTART:20270221T010000Z
-SUMMARY:Strickland vs Imavov · Main Card
+SUMMARY:Strickland vs Imavov 2 · Main Card
 STATUS:CONFIRMED
 CATEGORIES:MMA,UFC
 DESCRIPTION:Wettbewerb: UFC\nPhase / Spieltag: Main Card\nAustragungsort: K
  ia Center Orlando \, FL United States\nKampfprogramm (Einzelkampfzeiten of
  fen):\nPrelims: 21.02. 00:00\nSean Strickland – Nassourdine Imavov\nJorg
- e Masvidal – Mike Perry\nCharles Jourdain – Rob Font\nBeginn (Berlin):
-  21.02.2027 02:00 CET\nAktuelle Veranstaltungsinformationen und Zeitplan:\
- nhttps://www.ufc.com/event/ufc-337
+ e Masvidal – Mike Perry\nCaio Borralho – Gregory Rodrigues\nAnthony Wi
+ nt – Allen Frye Jr.\nCharles Jourdain – Rob Font\nMaycee Barber – Ca
+ rli Judice\nRyan Gandra – Brunno Ferreira\nJéssica Andrade – Tina Bla
+ ck\nLuis Hernandez – Mickey Gall\nBilly Quarantillo – Adam Livingston\
+ nMike Davis – Richie Miranda\nBeginn (Berlin): 21.02.2027 02:00 CET\nAkt
+ uelle Veranstaltungsinformationen und Zeitplan:\nhttps://www.ufc.com/event
+ /ufc-337
 URL:https://www.ufc.com/event/ufc-337
 LOCATION:Kia Center Orlando \, FL United States
 END:VEVENT
