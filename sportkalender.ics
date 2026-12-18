@@ -213,6 +213,40 @@ URL:https://www.juventus.com/it/news/articoli/serie-a-2026-27-anticipi-e-po
  sticipi-dalla-giornata-tredici-alla-diciannove
 END:VEVENT
 BEGIN:VEVENT
+UID:laliga-105263@sportzentrale-2027
+DTSTAMP:20261218T161023Z
+LAST-MODIFIED:20261218T161023Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270106
+SUMMARY:★ CE Europa – Real Madrid
+STATUS:TENTATIVE
+CATEGORIES:Fußball,Copa del Rey
+DESCRIPTION:Wettbewerb: Copa del Rey\nPhase / Spieltag: 6\nSaison: Season 2
+ 026/2027\nAustragungsort: Camp Municipal de Futbol Nou Sardenya\, Barcelon
+ a\nOffizieller Spieltagsrahmen\, Anstoß offen.\nUhrzeit noch offen – ga
+ nztägige Anzeige.\nAktuelle Veranstaltungsinformationen und Zeitplan:\nht
+ tps://www.laliga.com/en-GB/clubs/real-madrid/next-matches
+URL:https://www.laliga.com/en-GB/clubs/real-madrid/next-matches
+LOCATION:Camp Municipal de Futbol Nou Sardenya\, Barcelona
+END:VEVENT
+BEGIN:VEVENT
+UID:laliga-105266@sportzentrale-2027
+DTSTAMP:20261218T161023Z
+LAST-MODIFIED:20261218T161023Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270106
+SUMMARY:★ Real Sporting – FC Barcelona
+STATUS:TENTATIVE
+CATEGORIES:Fußball,Copa del Rey
+DESCRIPTION:Wettbewerb: Copa del Rey\nPhase / Spieltag: 6\nSaison: Season 2
+ 026/2027\nAustragungsort: El Molinón-Enrique Castro "Quini"\, Gijón\nOff
+ izieller Spieltagsrahmen\, Anstoß offen.\nUhrzeit noch offen – ganztäg
+ ige Anzeige.\nAktuelle Veranstaltungsinformationen und Zeitplan:\nhttps://
+ www.laliga.com/en-GB/clubs/fc-barcelona/next-matches
+URL:https://www.laliga.com/en-GB/clubs/fc-barcelona/next-matches
+LOCATION:El Molinón-Enrique Castro "Quini"\, Gijón
+END:VEVENT
+BEGIN:VEVENT
 UID:juve-2027-Juventus-Torino-Juventus-Spielplan@sportzentrale-2027
 DTSTAMP:20261215T051447Z
 LAST-MODIFIED:20261215T051447Z
@@ -607,9 +641,9 @@ LOCATION:Estadio de Vallecas\, Madrid
 END:VEVENT
 BEGIN:VEVENT
 UID:ufc-336-main@sportzentrale-2027
-DTSTAMP:20261218T041922Z
-LAST-MODIFIED:20261218T041922Z
-SEQUENCE:86
+DTSTAMP:20261218T161023Z
+LAST-MODIFIED:20261218T161023Z
+SEQUENCE:88
 DTSTART:20270131T010000Z
 SUMMARY:Van vs Kape · Main Card
 STATUS:CONFIRMED
@@ -674,9 +708,9 @@ LOCATION:Trikala (GRE)
 END:VEVENT
 BEGIN:VEVENT
 UID:ufc-fight-night-february-06-2027-main@sportzentrale-2027
-DTSTAMP:20261218T041922Z
-LAST-MODIFIED:20261218T041922Z
-SEQUENCE:86
+DTSTAMP:20261218T161023Z
+LAST-MODIFIED:20261218T161023Z
+SEQUENCE:88
 DTSTART:20270207T010000Z
 SUMMARY:Salkilld vs Saint Denis · Main Card
 STATUS:CONFIRMED
@@ -876,9 +910,9 @@ URL:https://www.tff.org/Default.aspx?pageId=29&macId=317979
 END:VEVENT
 BEGIN:VEVENT
 UID:ufc-337-main@sportzentrale-2027
-DTSTAMP:20261218T041922Z
-LAST-MODIFIED:20261218T041922Z
-SEQUENCE:86
+DTSTAMP:20261218T161023Z
+LAST-MODIFIED:20261218T161023Z
+SEQUENCE:88
 DTSTART:20270221T010000Z
 SUMMARY:Strickland vs Imavov 2 · Main Card
 STATUS:CONFIRMED
