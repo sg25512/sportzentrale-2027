@@ -641,9 +641,9 @@ LOCATION:Estadio de Vallecas\, Madrid
 END:VEVENT
 BEGIN:VEVENT
 UID:ufc-336-main@sportzentrale-2027
-DTSTAMP:20261220T041427Z
-LAST-MODIFIED:20261220T041427Z
-SEQUENCE:94
+DTSTAMP:20261220T162030Z
+LAST-MODIFIED:20261220T162030Z
+SEQUENCE:96
 DTSTART:20270131T010000Z
 SUMMARY:Van vs Kape · Main Card
 STATUS:CONFIRMED
@@ -652,11 +652,11 @@ DESCRIPTION:Wettbewerb: UFC\nPhase / Spieltag: Main Card\nAustragungsort: S
  cotiabank Arena Toronto ON Canada\nKampfprogramm (Einzelkampfzeiten offen)
  :\nPrelims: 31.01. 00:00\nEarly Prelims: 30.01. 22:00\nJoshua Van – Mane
  l Kape\nCarlos Prates – Michael Morales\nGable Steveson – Terrance Cha
- tman\nLance Gibson Jr. – Michael Johnson\nMarc-Andre Barriault – Trese
- an Gore\nSerhiy Sidey – Louis Lee Scott\nTanner Boser – José Montanha
- \nCam Nelson – Sean Clancy Jr.\nJulien Leblanc – Vlasto Čepo\nBeginn 
- (Berlin): 31.01.2027 02:00 CET\nAktuelle Veranstaltungsinformationen und Z
- eitplan:\nhttps://www.ufc.com/event/ufc-336
+ tman\nLance Gibson Jr. – Michael Johnson\nMarc-André Barriault – Tres
+ ean Gore\nSerhiy Sidey – Louis Lee Scott\nTanner Boser – José Montanh
+ a\nCam Nelson – Sean Clancy Jr.\nJulien Leblanc – Vlasto Čepo\nBeginn
+  (Berlin): 31.01.2027 02:00 CET\nAktuelle Veranstaltungsinformationen und 
+ Zeitplan:\nhttps://www.ufc.com/event/ufc-336
 URL:https://www.ufc.com/event/ufc-336
 LOCATION:Scotiabank Arena Toronto ON Canada
 END:VEVENT
@@ -708,9 +708,9 @@ LOCATION:Trikala (GRE)
 END:VEVENT
 BEGIN:VEVENT
 UID:ufc-fight-night-february-06-2027-main@sportzentrale-2027
-DTSTAMP:20261220T041427Z
-LAST-MODIFIED:20261220T041427Z
-SEQUENCE:94
+DTSTAMP:20261220T162030Z
+LAST-MODIFIED:20261220T162030Z
+SEQUENCE:96
 DTSTART:20270207T010000Z
 SUMMARY:Salkilld vs Saint Denis · Main Card
 STATUS:CONFIRMED
@@ -910,9 +910,9 @@ URL:https://www.tff.org/Default.aspx?pageId=29&macId=317979
 END:VEVENT
 BEGIN:VEVENT
 UID:ufc-337-main@sportzentrale-2027
-DTSTAMP:20261220T041427Z
-LAST-MODIFIED:20261220T041427Z
-SEQUENCE:94
+DTSTAMP:20261220T162030Z
+LAST-MODIFIED:20261220T162030Z
+SEQUENCE:96
 DTSTART:20270221T010000Z
 SUMMARY:Strickland vs Imavov 2 · Main Card
 STATUS:CONFIRMED
