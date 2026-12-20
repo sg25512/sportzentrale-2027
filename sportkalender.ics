@@ -297,6 +297,22 @@ URL:https://www.laliga.com/en-GB/clubs/real-madrid/next-matches
 LOCATION:Bernabéu\, Madrid
 END:VEVENT
 BEGIN:VEVENT
+UID:juve-2027-Internazionale-Juventus-Juventus-Spielplan@sportzentrale-2027
+DTSTAMP:20261220T041427Z
+LAST-MODIFIED:20261220T041427Z
+SEQUENCE:0
+DTSTART:20270110T194500Z
+SUMMARY:★ Internazionale – Juventus
+STATUS:CONFIRMED
+CATEGORIES:Fußball,Juventus-Spielplan
+DESCRIPTION:Wettbewerb: Juventus-Spielplan\nAustragungsort: Stadio Giuseppe
+  Meazza\nBeginn (Berlin): 10.01.2027 20:45 CET\nAktuelle Veranstaltungsinf
+ ormationen und Zeitplan:\nhttps://www.juventus.com/en/teams/first-team-men
+ /fixtures-results/
+URL:https://www.juventus.com/en/teams/first-team-men/fixtures-results/
+LOCATION:Stadio Giuseppe Meazza
+END:VEVENT
+BEGIN:VEVENT
 UID:barca-liga-19@sportzentrale-2027
 DTSTAMP:20261216T161051Z
 LAST-MODIFIED:20261216T161051Z
@@ -625,9 +641,9 @@ LOCATION:Estadio de Vallecas\, Madrid
 END:VEVENT
 BEGIN:VEVENT
 UID:ufc-336-main@sportzentrale-2027
-DTSTAMP:20261219T160012Z
-LAST-MODIFIED:20261219T160012Z
-SEQUENCE:92
+DTSTAMP:20261220T041427Z
+LAST-MODIFIED:20261220T041427Z
+SEQUENCE:94
 DTSTART:20270131T010000Z
 SUMMARY:Van vs Kape · Main Card
 STATUS:CONFIRMED
@@ -692,9 +708,9 @@ LOCATION:Trikala (GRE)
 END:VEVENT
 BEGIN:VEVENT
 UID:ufc-fight-night-february-06-2027-main@sportzentrale-2027
-DTSTAMP:20261219T160012Z
-LAST-MODIFIED:20261219T160012Z
-SEQUENCE:92
+DTSTAMP:20261220T041427Z
+LAST-MODIFIED:20261220T041427Z
+SEQUENCE:94
 DTSTART:20270207T010000Z
 SUMMARY:Salkilld vs Saint Denis · Main Card
 STATUS:CONFIRMED
@@ -894,9 +910,9 @@ URL:https://www.tff.org/Default.aspx?pageId=29&macId=317979
 END:VEVENT
 BEGIN:VEVENT
 UID:ufc-337-main@sportzentrale-2027
-DTSTAMP:20261219T160012Z
-LAST-MODIFIED:20261219T160012Z
-SEQUENCE:92
+DTSTAMP:20261220T041427Z
+LAST-MODIFIED:20261220T041427Z
+SEQUENCE:94
 DTSTART:20270221T010000Z
 SUMMARY:Strickland vs Imavov 2 · Main Card
 STATUS:CONFIRMED
